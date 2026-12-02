@@ -1,5 +1,11 @@
 # Tool Offer Agent — from API docs to a buyer offer
 
+## Concordium Trusted Agents Hackathon · December Testnet Diagnose
+
+Machine callers can prepare a 52 CCD FAHCE Diagnose with a private server bearer and `POST /v1/checkouts`. Keep the same key and exact request to recover the private buyer link. In Agentverse, reply **Testnet link** when reviewing your draft. Confirm the account ending **Pbgt6n** in the Concordium extension, review the invoice and approve in your wallet. The owner sponsor pays the network fee. New Testnet reviews and claims run December 1–31, 2026 UTC. They close January 1, 2027 at 00:00 UTC. Existing invoices remain recoverable. [Machine checkout guide and December settlement proof](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md)
+
+This work supports deeper Concordium integration across Kingan Logic services.
+
 <!-- tool-offer-release:start -->
 Version: 1.4.9
 Release: 66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19

@@ -1,6 +1,8 @@
 """Wallet-approved FAHCE checkout bridge. No wallet keys or signing authority."""
 import hashlib
 import json
+import os
+import re
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.parse import urlsplit
 
@@ -45,6 +47,16 @@ def free_preflight(draft, documents, *, transport=None):
 
 
 class FahceCheckoutClient:
+    sponsored_buyer = "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n"
+    sponsored_origin = "https://tool-offer-diagnose-private.t-logandavis.workers.dev"
+
+    @classmethod
+    def sponsored_testnet(cls):
+        token = os.environ.get("TOOL_OFFER_TESTNET_DIAGNOSE_TOKEN", "")
+        if not re.fullmatch("[a-f0-9]{64}", token):
+            raise ValueError("Configure the private machine checkout bearer on the calling server.")
+        return cls(cls.sponsored_origin, token)
+
     def __init__(self, endpoint, token, transport=None):
         parsed = urlsplit(endpoint)
         if parsed.scheme != "https" or not parsed.netloc or parsed.path not in ("", "/") or parsed.query or parsed.fragment or not token:
@@ -85,6 +97,55 @@ class FahceCheckoutClient:
                 or result.get("url") != self.endpoint + "/checkout/" + checkout_key + "/#access=" + str(result.get("accessToken"))):
             raise RuntimeError("Checkout preparation binding mismatch. No payment requested.")
         return {**result, "draft_hash": fingerprint(draft)}
+
+    def prepare_sponsored_diagnose(self, request, checkout_key, *, buyer=None):
+        """Stage one native Testnet checkout for human wallet approval. Reuse the key on resume."""
+        from .concordium_report_parties import SELLER
+        BUYER = self.sponsored_buyer
+        if self.endpoint != self.sponsored_origin:
+            raise ValueError("The private Tool Offer Testnet Diagnose bridge is required.")
+        if buyer is not None and buyer != BUYER:
+            raise ValueError("BUYER_OUTSIDE_VERIFIER_PROFILE")
+        terms = {"buyer": BUYER, "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+                 "amount_microccd": "52000000", "recipient": SELLER,
+                 "sponsor": "4c7oWnX7vnmVyHUBNFotnoqvWiSsQEiJHV6iG2ArHU4knzQE3B",
+                 "input_sha256": fingerprint({"operation": "diagnose", "request": request})}
+        checkout = self._prepare_exact(request, fingerprint(terms), checkout_key,
+                                       options={"buyer": BUYER}, expected=terms)
+        return {**checkout, **terms}
+
+    def _prepare_exact(self, request, binding_hash, checkout_key, *, options=None, expected=None):
+        encoded = canonical_json(request)
+        if (not re.fullmatch(r"[a-f0-9]{64}", binding_hash)
+                or not re.fullmatch(r"[a-f0-9]{64}", checkout_key)
+                or len(encoded.encode()) > 524288):
+            raise ValueError("Invalid exact checkout binding.")
+        request = json.loads(encoded)
+        result = self._call("/v1/checkouts", self.token, {
+            "request": request, "draftHash": binding_hash, "checkoutKey": checkout_key, "exactInput": True, **(options or {})})
+        if (result.get("id") != checkout_key or result.get("draftHash") != binding_hash
+                or result.get("requestSha256") != fingerprint(request)
+                or result.get("exactInput") is not True
+                or any(result.get(k) != value for k, value in (expected or {}).items())
+                or not re.fullmatch(r"[a-f0-9]{64}", str(result.get("accessToken")))
+                or result.get("url") != self.endpoint + "/checkout/" + checkout_key + "/#access=" + result["accessToken"]):
+            raise RuntimeError("Exact checkout preparation mismatch. Preserve this identity; do not pay.")
+        return {key: result[key] for key in ("id", "draftHash", "requestSha256", "accessToken", "url", "exactInput")}
+
+    def status_exact(self, checkout, *, recover=False):
+        action = "recover" if recover else "status"
+        result = self._call("/checkout/" + checkout["id"] + "/api/" + action,
+                            checkout["accessToken"], {} if recover else None)
+        if "input_sha256" in checkout:
+            keys = ("buyer", "recipient", "network", "sponsor", "amount_microccd", "input_sha256", "id")
+            if any(result.get(key) != checkout[key] for key in keys):
+                raise RuntimeError("Sponsored Diagnose status belongs to a different checkout.")
+        if (result.get("requestSha256") != checkout["requestSha256"]
+                or result.get("draftHash") != checkout["draftHash"]
+                or result.get("exactInput") is not True
+                or result.get("representationRevision") is not None):
+            raise RuntimeError("Exact checkout input changed. Do not pay again.")
+        return result
 
     def status(self, checkout):
         result = self._call("/checkout/" + checkout["id"] + "/api/status", checkout["accessToken"])

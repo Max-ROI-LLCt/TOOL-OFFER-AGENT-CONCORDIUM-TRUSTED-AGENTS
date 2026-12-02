@@ -1,5 +1,7 @@
 # Discovery and synchronized release procedure
 
+**December Testnet Diagnose.** [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
+
 <!-- tool-offer-discovery:start -->
 ## For machines
 
