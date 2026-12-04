@@ -1,0 +1,290 @@
+{
+  "as_of_utc_date": "2026-12-03",
+  "operation": "Repair",
+  "prior_diagnose_invoice_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+  "expired_repair_attempt": {
+    "invoice_id": "519b4542-fd48-496c-8938-66bc0e3f941f",
+    "status": "EXPIRED",
+    "transaction_hash": null
+  },
+  "repair_invoice_id": "52b8554b-7267-4ea9-b55c-48c46064d22c",
+  "payment": {
+    "network": "Concordium Testnet",
+    "status": "finalized",
+    "outcome": "success",
+    "transaction_hash": "a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5",
+    "block_hash": "41676ee0166195f9c4d806b4c41e9bcaa83b66c567acc21f202efbde0813c455",
+    "block_height": 51634409,
+    "block_time_utc": "2026-12-03T19:59:00.605Z",
+    "service_amount_microccd": 52000000,
+    "buyer_network_fee_microccd": 4596697,
+    "invoice_memo_hex": "582090efee9060e9945dce06f94be99995b98e15c3abc81c96dba31a05eb9f9d2db5",
+    "buyer_history_id": 3311947,
+    "explorer": "https://ccdexplorer.io/testnet/transaction/a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5",
+    "wallet_proxy_url": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5",
+    "wallet_proxy_read_utc": "2026-12-03T20:14:01.541297Z",
+    "block_info_read_utc": "2026-12-03T20:15:09.747Z",
+    "verification": "Tool Offer hashed the original operation and request, then hashed the canonical original invoice. The public Testnet node confirmed the payment hash, memo, parties, amount, fee and finalized block within the invoice window."
+  },
+  "source_check": {
+    "url": "https://raw.githubusercontent.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/ff6edb3dbb0d43c2ab05b91a430577963ea14ab2/evidence/berlin-synthetic-source-2026-11-17.json",
+    "sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8",
+    "read_utc": "2026-12-03T20:13:57.977255Z",
+    "json_pointer": "/hourly/precipitation_probability/9",
+    "sample_time_utc": "2026-11-17T08:00:00Z",
+    "claim_id": "cl_00",
+    "claimed_percent": 80,
+    "synthetic_source_percent": 8
+  },
+  "fahce_report": {
+    "basis": "Redacted FAHCE account of the signed response and same-invoice recovery. Tool Offer has the reported digests only for Repair.",
+    "seller_handoff_sha256": "a76557dec247c891ad97328a545a2433e9e7b8a743a088e4a608b0040f326b6a",
+    "response_digest": "e3aba53ad578e7b61c4541088ce5803300c3bb5d838d27e21763cccdcdc13567",
+    "signed_receipt_sha256": "9132e5b4af698b215a34708f534a816b55ff23907550f921c6616e49448cd3fb",
+    "payment_admission": "VERIFIED",
+    "reproduced_diagnosis": "QUARANTINE",
+    "repair_response": {
+      "state": "HOLD",
+      "determination_status": "DETERMINATION_NOT_PRODUCED",
+      "reason": "HELD_OR_INVALID_REPAIR_PLAN",
+      "repair": null,
+      "billable": false,
+      "free_retry": true
+    },
+    "recovery": {
+      "invoice_id": "52b8554b-7267-4ea9-b55c-48c46064d22c",
+      "transaction_hash": "a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5",
+      "run_id": "43c9595a-4aeb-4a05-88f0-770a155ebe92"
+    }
+  },
+  "delivery": {
+    "signed_repaired_statement_delivered": false,
+    "accepted": false,
+    "automatic_execution_retry_allowed": false
+  },
+  "seller_reconciliation": {
+    "status": "CLOSED_SERVICE_AMOUNT_REFUNDED",
+    "service_amount_microccd": "52000000",
+    "refunded_microccd": "52000000",
+    "outstanding_service_microccd": "0",
+    "provenance": "SELLER_REPORTED"
+  },
+  "original_invoice": {
+    "amount_microccd": "52000000",
+    "created_at": "2026-12-03T19:57:34.537Z",
+    "expires_at": "2026-12-03T20:07:34.537Z",
+    "genesis_hash": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+    "input_sha256": "8fbb3629e75022de6f760c4cc5a1c6d6e4da0058d97be7b0058f6b0e5ed4fb1c",
+    "invoice_id": "52b8554b-7267-4ea9-b55c-48c46064d22c",
+    "network_id": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+    "payer": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+    "recipient": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+    "schema": "FAHCE_CCD_SELLER_INVOICE_V2"
+  },
+  "original_repair_request": {
+    "schema": "FAHCE_MACHINE_REQUEST_V1",
+    "candidate_output": "berlin_synthetic_precipitation_probability_20261117t080000z equals 80 percent.",
+    "evidence": [
+      {
+        "id": "berlin_hourly",
+        "kind": "document",
+        "source_label": "evidence/berlin-synthetic-source-2026-11-17.json @ ff6edb3dbb0d43c2ab05b91a430577963ea14ab2 | /hourly/precipitation_probability/9",
+        "text": "berlin_synthetic_precipitation_probability_20261117t080000z=8percent"
+      }
+    ],
+    "expected_output": "berlin_synthetic_precipitation_probability_20261117t080000z equals 8 percent."
+  },
+  "reconciliation_history": [
+    {
+      "status": "OPEN",
+      "service_amount_microccd": 52000000
+    },
+    {
+      "status": "CLOSED_SERVICE_AMOUNT_REFUNDED",
+      "service_amount_microccd": "52000000",
+      "refunded_microccd": "52000000",
+      "outstanding_service_microccd": "0",
+      "provenance": "SELLER_REPORTED"
+    }
+  ],
+  "refund_closure": {
+    "report": {
+      "block_hash": "33d14b5f3653e7ef62b6e08d62e72260e27c4688ed7eb212e12d3a35ce0bc16d",
+      "block_height": "51635903",
+      "explorer": "https://ccdexplorer.io/testnet/transaction/154065f7b72b4982209c0e68757604de4d015c1456f1e289000d6d43d0bfe97e",
+      "finalized_at": "2026-12-03T20:48:48.605Z",
+      "genesis_hash": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "independent_finalized_node_match": true,
+      "invoice_id": "52b8554b-7267-4ea9-b55c-48c46064d22c",
+      "network_id": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+      "original_buyer_fee_microccd": "4596697",
+      "original_invoice_sha256": "90efee9060e9945dce06f94be99995b98e15c3abc81c96dba31a05eb9f9d2db5",
+      "original_payment_explorer": "https://ccdexplorer.io/testnet/transaction/a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5",
+      "original_payment_hash": "a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5",
+      "original_receipt_sha256": "9132e5b4af698b215a34708f534a816b55ff23907550f921c6616e49448cd3fb",
+      "outstanding_service_microccd": "0",
+      "refund_hash": "154065f7b72b4982209c0e68757604de4d015c1456f1e289000d6d43d0bfe97e",
+      "refund_memo_hex": "5820f76d37319c6a0d4d5d02d7ee419fb5396d9998220f49c7c70ac5ab037c716f0f",
+      "refund_microccd": "52000000",
+      "response_hash": "e3aba53ad578e7b61c4541088ce5803300c3bb5d838d27e21763cccdcdc13567",
+      "same_invoice_closure_recovered": true,
+      "schema": "FAHCE_CCD_REFUND_CLOSURE_V1",
+      "seller_refund_fee_microccd": "4545706",
+      "source_receipt_nonbillable": true,
+      "state": "CLOSED_SERVICE_AMOUNT_REFUNDED"
+    },
+    "source_file_sha256": "9f32fbbb86f3768a94569c5eb4e69abbc13811f4f35f7cb52811350833fcb827",
+    "provenance": "SELLER_REPORTED",
+    "source_file_digest_basis": "FAHCE-supplied SHA-256 of the original export. The redacted JSON fields are transcribed and the source-file bytes are unavailable."
+  },
+  "refund_buyer_history_id": 3312091,
+  "refund_verification": {
+    "node": "grpc.testnet.concordium.com:20000",
+    "observations": {
+      "payment": "2026-12-03T21:01:13.231Z",
+      "refund": "2026-12-03T21:01:13.350Z"
+    },
+    "memo_binding": "Tool Offer matched the 34 on-chain bytes to refund_memo_hex in the FAHCE closure (CBOR 5820 plus 32 digest bytes). The closure names the original invoice ID and independently recomputed invoice SHA-256, original payment, response and receipt digests. The available evidence supplies no independent refund memo preimage. The invoice assignment and closure recovery are seller-reported.",
+    "settlement": "The public Testnet node returned finalized transferWithMemo summaries for both hashes, the Testnet genesis, block heights and slot times. The refund reversed the original payer and recipient and returned the full service amount. Each sender paid its own network fee."
+  },
+  "hosted_buyer_check": {
+    "observed_utc": "2026-12-03T21:08:20.190075+00:00",
+    "service": "tool-offer-diagnose-private",
+    "version": 30,
+    "version_id": "e26748c5-6e84-4741-86ac-f1dc604e4761",
+    "traffic_percent": 100,
+    "initial_status": "OPEN",
+    "http": [
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 404,
+        "error": "NOT_FOUND"
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 404,
+        "error": "NOT_FOUND"
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 409,
+        "error": "REPAIR_IMPORT_EVIDENCE_CONFLICT"
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 200
+      },
+      {
+        "method": "GET",
+        "path": "/checkout/{id}/api/status",
+        "http": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 404,
+        "error": "NOT_FOUND"
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 200
+      },
+      {
+        "method": "GET",
+        "path": "/checkout/{id}/api/status",
+        "http": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 200
+      },
+      {
+        "method": "POST",
+        "path": "/checkout/{id}/api/recover",
+        "http": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 200
+      },
+      {
+        "method": "POST",
+        "path": "/checkout/{id}/api/recover",
+        "http": 200
+      },
+      {
+        "method": "GET",
+        "path": "/checkout/{id}/api/status",
+        "http": 200
+      },
+      {
+        "method": "POST",
+        "path": "/v1/checkouts",
+        "http": 409,
+        "error": "REPAIR_IMPORT_EVIDENCE_CONFLICT"
+      },
+      {
+        "method": "POST",
+        "path": "/checkout/{id}/api/recover",
+        "http": 200
+      },
+      {
+        "method": "GET",
+        "path": "/checkout/{id}/api/review",
+        "http": 200
+      }
+    ],
+    "same_key_same_order_and_capability": true,
+    "repeat_recovery_equal": true,
+    "account_history": {
+      "cursor_exclusive": 3311946,
+      "observed_hashes_before_and_after": [
+        "a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5",
+        "154065f7b72b4982209c0e68757604de4d015c1456f1e289000d6d43d0bfe97e"
+      ],
+      "new_payments": 0,
+      "new_refunds": 0
+    },
+    "hosted_http_client": {
+      "wallet_prompts": 0,
+      "seller_execution_or_paid_verify_requests": 0
+    },
+    "instrumented_replay_of_serving_modules": {
+      "wallet_prompts": 0,
+      "new_payments": 0,
+      "new_refunds": 0,
+      "seller_dispatches": 0,
+      "paid_verify": 0,
+      "outbound_reads": 0
+    },
+    "diagnose_control": {
+      "invoice_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+      "paid_status_and_recovery_http": 200,
+      "receipt_provenance": "TOOL_OFFER_VERIFIED",
+      "determination": "QUARANTINE",
+      "matches_retained_signed_response": true
+    },
+    "live_review_browser": {
+      "utc": "2026-12-03T21:13:57.653648+00:00",
+      "revision": "e26748c5-6e84-4741-86ac-f1dc604e4761",
+      "requests": [
+        "GET /checkout/{id}/",
+        "GET /checkout-app.js",
+        "GET /checkout/{id}/api/review"
+      ],
+      "buttons": 0,
+      "wallet_provider_lookups": 0,
+      "anonymous_order_status": 404,
+      "anonymous_recovery": 404,
+      "served_script_sha256": "8cc4370730da0d2fe5ac8f1715cd22349fa43809007df7d55979f11adc10407a",
+      "text": "Repair invoice 52b8554b-7267-4ea9-b55c-48c46064d22c \u00b7 payment finalized\n\nFAHCE reported a held Repair. No signed repaired statement was delivered.\n\nSeller reconciliation closed. The 52 CCD refund finalized. Service amount outstanding: 0 CCD.\n\nPayment and receipt provenance"
+    }
+  }
+}

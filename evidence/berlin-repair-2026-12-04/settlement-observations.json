@@ -1,0 +1,22 @@
+{
+  "https://wallet-proxy.testnet.concordium.com/v0/accTransactions/3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n?from=3311946&limit=1&order=ascending": {
+    "read_utc": "2026-12-04T15:40:13.517565+00:00",
+    "response_utf8": "{\"count\":1,\"from\":3311946,\"limit\":1,\"order\":\"ascending\",\"transactions\":[{\"blockHash\":\"41676ee0166195f9c4d806b4c41e9bcaa83b66c567acc21f202efbde0813c455\",\"blockHeight\":51634409,\"blockTime\":1.796327940605e9,\"cost\":\"4596697\",\"details\":{\"description\":\"Transfer with a memo\",\"events\":[\"Transferred 52.000000 CCD from 3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n to 4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\"],\"outcome\":\"success\",\"transferAmount\":\"52000000\",\"transferDestination\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"transferSource\":\"3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n\",\"type\":\"transfer\"},\"energy\":537,\"id\":3311947,\"origin\":{\"type\":\"self\"},\"subtotal\":\"-52000000\",\"total\":\"-56596697\",\"transactionHash\":\"a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5\"}]}",
+    "sha256": "23b222dc3a5a2c2043a92690e7f819af3ef4da8668c90cbb73f85fe8fb757c79"
+  },
+  "https://wallet-proxy.testnet.concordium.com/v0/accTransactions/3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n?from=3312090&limit=1&order=ascending": {
+    "read_utc": "2026-12-04T15:40:13.587926+00:00",
+    "response_utf8": "{\"count\":1,\"from\":3312090,\"limit\":1,\"order\":\"ascending\",\"transactions\":[{\"blockHash\":\"33d14b5f3653e7ef62b6e08d62e72260e27c4688ed7eb212e12d3a35ce0bc16d\",\"blockHeight\":51635903,\"blockTime\":1.796330928605e9,\"details\":{\"description\":\"Transfer with a memo\",\"events\":[\"Transferred 52.000000 CCD from 4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY to 3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n\"],\"outcome\":\"success\",\"transferAmount\":\"52000000\",\"transferDestination\":\"3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n\",\"transferSource\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"type\":\"transfer\"},\"energy\":537,\"id\":3312091,\"origin\":{\"address\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"type\":\"account\"},\"total\":\"52000000\",\"transactionHash\":\"154065f7b72b4982209c0e68757604de4d015c1456f1e289000d6d43d0bfe97e\"}]}",
+    "sha256": "839e3cd9123d33833f43a58602cc9a54d70c5c747f273537e7ebe4d68cc74967"
+  },
+  "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/154065f7b72b4982209c0e68757604de4d015c1456f1e289000d6d43d0bfe97e": {
+    "read_utc": "2026-12-04T15:40:13.578648+00:00",
+    "response_utf8": "{\"amount\":\"52000000\",\"blockHashes\":[\"33d14b5f3653e7ef62b6e08d62e72260e27c4688ed7eb212e12d3a35ce0bc16d\"],\"cost\":\"4545706\",\"memo\":\"5820f76d37319c6a0d4d5d02d7ee419fb5396d9998220f49c7c70ac5ab037c716f0f\",\"outcome\":\"success\",\"sender\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"status\":\"finalized\",\"to\":\"3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n\",\"transactionHash\":\"154065f7b72b4982209c0e68757604de4d015c1456f1e289000d6d43d0bfe97e\"}",
+    "sha256": "9e291b7ed19e4300959f654d0b1307d1e288a1e021d7d6f0183d20286e2f2244"
+  },
+  "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5": {
+    "read_utc": "2026-12-04T15:40:13.639167+00:00",
+    "response_utf8": "{\"amount\":\"52000000\",\"blockHashes\":[\"41676ee0166195f9c4d806b4c41e9bcaa83b66c567acc21f202efbde0813c455\"],\"cost\":\"4596697\",\"memo\":\"582090efee9060e9945dce06f94be99995b98e15c3abc81c96dba31a05eb9f9d2db5\",\"outcome\":\"success\",\"sender\":\"3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n\",\"status\":\"finalized\",\"to\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"transactionHash\":\"a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5\"}",
+    "sha256": "d54661708c6b4e7c7c8fc008c6540d95c57cdb84e4e02601b1cd3667c83c96d4"
+  }
+}

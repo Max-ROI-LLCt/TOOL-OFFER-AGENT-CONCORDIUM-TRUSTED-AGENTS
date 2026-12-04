@@ -1,0 +1,14 @@
+{
+  "service": "fahce-berlin-repair-signer-testnet",
+  "version": "8d60b1d7-1223-4f69-8a75-0285c869b74a",
+  "permitted_buyer": "fahce-ccd-buyer-testnet",
+  "method": "signBerlinRepair",
+  "schema": "FAHCE_TESTNET_BERLIN_REPAIR_V1",
+  "audience": "https://fahce.kinganlogic.com/testnet/buy/repair-order/correct",
+  "public_jwk": {
+    "crv": "Ed25519",
+    "kty": "OKP",
+    "x": "ssLMjoXDYSBVwR-pKUIXDfshuRinIXLvPC32h7wbsj0"
+  },
+  "kid": "aLMA9II-QyEiWBzHHaOmQojDnahfqAUQEFX9_8SaFKI"
+}

@@ -1,0 +1,36 @@
+{
+  "payload": {
+    "schema": "FAHCE_TESTNET_BERLIN_REPAIR_V1",
+    "signer_kid": "aLMA9II-QyEiWBzHHaOmQojDnahfqAUQEFX9_8SaFKI",
+    "audience": "https://fahce.kinganlogic.com/testnet/buy/repair-order/correct",
+    "run_id": "23ec2012-f558-4c9d-8bce-f13c7d281b3e",
+    "authorization_id": "d36f1bd9-2189-449c-b5a9-cb5ea649d080",
+    "operation": "repair",
+    "network_id": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+    "repair_invoice_id": "52b8554b-7267-4ea9-b55c-48c46064d22c",
+    "diagnose_invoice_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+    "claim_id": "cl_00",
+    "input_sha256": "8fbb3629e75022de6f760c4cc5a1c6d6e4da0058d97be7b0058f6b0e5ed4fb1c",
+    "original_receipt_sha256": "9132e5b4af698b215a34708f534a816b55ff23907550f921c6616e49448cd3fb",
+    "original_artifact_sha256": "3cae55f0cd8f830d424b5b5ce7a7bd2536c7673312c2c1bbd604bf6c4a3ca138",
+    "source": {
+      "commit": "ff6edb3dbb0d43c2ab05b91a430577963ea14ab2",
+      "path": "evidence/berlin-synthetic-source-2026-11-17.json",
+      "pointer": "/hourly/precipitation_probability/9",
+      "sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8"
+    },
+    "original_statement": "berlin_synthetic_precipitation_probability_20261117t080000z equals 80 percent.",
+    "corrected_statement": "berlin_synthetic_precipitation_probability_20261117t080000z equals 8 percent.",
+    "corrected_artifact_sha256": "0743a721e809a0dbd49a553e43ca2a15473a2e02a7be020be78493664b6d70ee",
+    "original_response_sha256": "e3aba53ad578e7b61c4541088ce5803300c3bb5d838d27e21763cccdcdc13567",
+    "original_state": "QUARANTINE",
+    "revalidation": {
+      "state": "CLEAR_WITH_CEILING",
+      "support": "SUPPORTED",
+      "source_value": 8,
+      "unit": "%",
+      "utc": "2026-11-17T08:00:00.000Z"
+    }
+  },
+  "signature": "Q62o6pGjU3ddbMdtkDz9SgoYILGAn8xc5d_rN4cYEv-TgqpjTKCl6g-FkyKphh1u4gocBdWByoNfc-r8U4VNBQ"
+}

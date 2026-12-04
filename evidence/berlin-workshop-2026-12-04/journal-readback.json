@@ -1,0 +1,43 @@
+{
+  "approvals": [
+    {
+      "approval_id": "e65c67dc3ab8d45c1a33f79451135cf93587029cb891a6f7",
+      "purpose": "workshop_activation",
+      "issued_at": 1796404888,
+      "state": "CONSUMED",
+      "applied_generation": 1
+    },
+    {
+      "approval_id": "d0d8a531a8352b7618b650699b386543b24e4c6336883750",
+      "purpose": "workshop_activation",
+      "issued_at": 1796405566,
+      "state": "CONSUMED",
+      "applied_generation": 2
+    }
+  ],
+  "final_pending_approval": null,
+  "intent": "4b9f9340-e34e-42cb-a262-9fb4678ad929",
+  "final_profile": "BASELINE_CHECK_ONLY",
+  "final_generation": 2,
+  "native_readback": {
+    "baseline_run": {
+      "value_percent": 80,
+      "state": "DELIVERY_REJECTED",
+      "failed_check": "A06",
+      "original_bytes_preserved": true,
+      "hashes": {
+        "report.json": "d8eee2a9bdcfbbea500dcef591ee714cf1c9b56ca8b5ea2fcd4fdd7f29474d3f",
+        "forecast-source.json": "e343ab60e6fe92b8ebf54b7fac505082f557c4ad4eedeae7b5ad4903caad02ee"
+      }
+    },
+    "baseline_control": {
+      "state": "DELIVERY_ACCEPTED",
+      "report_byte_identical": true,
+      "source_byte_identical": true,
+      "hashes": {
+        "report.json": "ecc7006d3aa704e0c45ff07e95a77d0fa39b7e32598965213df7a99ca0e39829",
+        "forecast-source.json": "e343ab60e6fe92b8ebf54b7fac505082f557c4ad4eedeae7b5ad4903caad02ee"
+      }
+    }
+  }
+}

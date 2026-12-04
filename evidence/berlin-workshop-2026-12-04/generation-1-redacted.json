@@ -1,0 +1,82 @@
+{
+  "status": {
+    "intent_id": "4b9f9340-e34e-42cb-a262-9fb4678ad929",
+    "active": "RERENDER_SAME_SOURCE_WITH_ONE_SEPARATE_REPAIR_APPROVAL",
+    "generation": 1,
+    "compiler_sha256": "e85cd58952a0958c3e965317b47566085b6601ecee6c507cf1465eadd98ff575",
+    "trials_sha256": "e39671c354797708db5ab8110fcaca4edc0475fa3cdb11af1b7d4a818d43759d"
+  },
+  "owner_approval": "e65c67dc3ab8d45c1a33f79451135cf93587029cb891a6f7",
+  "verified_signer": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+  "bindings": {
+    "action": "activate",
+    "approval_runtime_sha256": "0c3a57c954f196e75ec1b6b19aa534b19891902fd581a42ad88628151e899023",
+    "compiler_sha256": "e85cd58952a0958c3e965317b47566085b6601ecee6c507cf1465eadd98ff575",
+    "from": "BASELINE_CHECK_ONLY",
+    "generation": 0,
+    "intent_id": "4b9f9340-e34e-42cb-a262-9fb4678ad929",
+    "new_payment_authorized": false,
+    "policy_sha256": "b20a214c179935ed605c1b51e6112e0fa3055f3992742acbb0156ea0a002cc02",
+    "to": "RERENDER_SAME_SOURCE_WITH_ONE_SEPARATE_REPAIR_APPROVAL",
+    "trials_sha256": "e39671c354797708db5ab8110fcaca4edc0475fa3cdb11af1b7d4a818d43759d"
+  },
+  "owner_message_sha256": "6604efc32c551e3f735ae38bb18117c75af6c617ef532d5f6fa4604ae641ef05",
+  "retired_requests": [
+    {
+      "id": "47b163c8db1d0f661dfa61687b2dc9123a55bd23d0330d2f",
+      "previous_state": "AWAITING_WALLET",
+      "prior_message_sha256": "9dbddd3fa3f96ba49793624b887c08bb2e7d305a969df55988b68c17da5c856b",
+      "superseded_by": "e65c67dc3ab8d45c1a33f79451135cf93587029cb891a6f7"
+    }
+  ],
+  "source_generation": 0,
+  "native": {
+    "checked_profile": "RERENDER_SAME_SOURCE_WITH_ONE_SEPARATE_REPAIR_APPROVAL",
+    "generation": 1,
+    "kind": "retained native evaluation",
+    "original": {
+      "value_percent": 80,
+      "state": "DELIVERY_REJECTED",
+      "check": "A06",
+      "original_bytes_preserved": true,
+      "hashes": {
+        "report.json": "d8eee2a9bdcfbbea500dcef591ee714cf1c9b56ca8b5ea2fcd4fdd7f29474d3f",
+        "forecast-source.json": "e343ab60e6fe92b8ebf54b7fac505082f557c4ad4eedeae7b5ad4903caad02ee"
+      }
+    },
+    "candidate_rehearsal": {
+      "value_percent": 8,
+      "state": "DELIVERY_ACCEPTED",
+      "source_index": 9,
+      "source_time_utc": "2026-11-17T08:00:00Z"
+    },
+    "control": {
+      "state": "DELIVERY_ACCEPTED",
+      "candidate_output_byte_identical": true,
+      "hashes": {
+        "report.json": "ecc7006d3aa704e0c45ff07e95a77d0fa39b7e32598965213df7a99ca0e39829",
+        "forecast-source.json": "e343ab60e6fe92b8ebf54b7fac505082f557c4ad4eedeae7b5ad4903caad02ee"
+      }
+    }
+  },
+  "existing_fahce": {
+    "run_id": "23ec2012-f558-4c9d-8bce-f13c7d281b3e",
+    "sha256": "7c7f00876566afe52c046144193e170a051890dbf697989f57c9725692cac3a1",
+    "state": "CLEAR_WITH_CEILING",
+    "support": "SUPPORTED",
+    "offline_verification": [
+      "PASS signed correction | 23ec2012-f558-4c9d-8bce-f13c7d281b3e | cl_00 | 8% at source index 9 | CLEAR_WITH_CEILING",
+      "PASS retained proof-client observation | correction HTTP 200 | identical replay HTTP 409"
+    ]
+  },
+  "native_transaction_tables": {
+    "concordium_native_v1": 0,
+    "concordium_native_send_v1": 0,
+    "purchase_authority_v1": 0,
+    "purchase_authority_order_v1": 0,
+    "purchase_reservation_v1": 0,
+    "concordium_wallet_claim_v1": 0
+  },
+  "new_payments": 0,
+  "new_hosted_correction_calls": 0
+}

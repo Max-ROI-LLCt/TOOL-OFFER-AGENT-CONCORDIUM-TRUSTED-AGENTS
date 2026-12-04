@@ -1,5 +1,75 @@
 # Trusted Agents: what judges can verify
 
+## December 4 hosted Berlin correction
+
+Run `23ec2012-f558-4c9d-8bce-f13c7d281b3e` binds authorization `d36f1bd9-2189-449c-b5a9-cb5ea649d080` to Repair invoice `52b8554b-7267-4ea9-b55c-48c46064d22c` and claim `cl_00`. The Ed25519-signed statement corrects 80% to **8%** at 08:00 UTC on November 17. Its revalidation is `CLEAR_WITH_CEILING` and `SUPPORTED`. The verifier reads index 9 of the commit-pinned synthetic source and checks the original response and receipt digests against the December 3 case. [Signed correction](../evidence/berlin-repair-2026-12-04/signed-correction.json) · [Source bytes](../evidence/berlin-synthetic-source-2026-11-17.json) · [Historical HOLD and refund](#december-3-berlin-repair)
+
+The exact signed file has SHA-256 `7c7f00876566afe52c046144193e170a051890dbf697989f57c9725692cac3a1`. The public signer record has SHA-256 `f4a2854fdbe64b8f438719640654b33728a5dc1f6a415462724408689e45f786`. The proof client recorded HTTP 200 on delivery, then HTTP 409 with `REPAIR_GRANT_UNKNOWN_SPENT_OR_OUT_OF_SCOPE` when it sent the identical request. These HTTP statuses come from the retained client observation. [Signer record](https://fahce.kinganlogic.com/.well-known/fahce-berlin-repair-testnet.json) · [Client observation](../evidence/berlin-repair-2026-12-04/replay.json)
+
+From the checkout root, run the complete Berlin check with Python 3 and Node.js 22.12 or later. It uses the retained artifacts and public Testnet observations offline.
+
+```sh
+python3 -m tests.verify_berlin_repair --offline
+```
+
+The Testnet buyer signed two messages for Workshop intent `4b9f9340-e34e-42cb-a262-9fb4678ad929`. Generation 1 activated `RERENDER_SAME_SOURCE_WITH_ONE_SEPARATE_REPAIR_APPROVAL`. Generation 2 restored `BASELINE_CHECK_ONLY`. The wallet displays the shared message purpose `workshop_activation`. In the second signed message, `bindings.action` is `rollback`, `bindings.generation` is 1, and `bindings.to` is `BASELINE_CHECK_ONLY`. The matching consumed journal row records applied generation 2. Its signed-message SHA-256 is `08352ae63dcce559a43a332ad352f025aa6203f7bc4c98862e9069842e1a08e7`. [Generation 1](../evidence/berlin-workshop-2026-12-04/generation-1-redacted.json) · [Generation 2](../evidence/berlin-workshop-2026-12-04/generation-2-redacted.json)
+
+Before staging, the maintainer verified both wallet signatures offline with the Concordium SDK and retained Testnet buyer public credentials, matched the signed bytes to both consumed rows, and checked the native report and forecast bytes in the private journal. The judge command verifies the FAHCE Ed25519 signature directly. For Workshop it pins the two exact redacted proofs, reconstructs both wallet-message digests, and checks the consumed generations and recorded native artifact hashes against the redacted journal readback. Repeating the raw wallet-signature and native-byte checks requires the owner-held evidence. [Journal readback](../evidence/berlin-workshop-2026-12-04/journal-readback.json)
+
+The native defect kept its original 80% bytes and failed `A06`. The candidate’s retained evaluation produced the source-bound 8% value at 08:00 UTC from index 9. The restored baseline accepted the known-good 8% control with byte-identical `report.json` and `forecast-source.json`. The two Workshop operations recorded zero payments and zero new hosted corrections. The historical 52 CCD service transfer and its finalized refund are independently checked against earlier signed-out wallet-proxy responses. [Settlement observations](../evidence/berlin-repair-2026-12-04/settlement-observations.json)
+
+## December 3 Berlin Repair
+
+The adverse Diagnose case began with invoice `1e12642c-a1a0-4cdb-a8fd-ba1c71c54404`. Claim `cl_00` said **80%** precipitation probability at 08:00 UTC on November 17. The commit-pinned Berlin synthetic fixture gives **8%** at `/hourly/precipitation_probability/9`. The buyer’s prepared Repair input specified 8% as the expected output. [Pinned source](https://raw.githubusercontent.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/ff6edb3dbb0d43c2ab05b91a430577963ea14ab2/evidence/berlin-synthetic-source-2026-11-17.json)
+
+| Question | December 3 evidence |
+| --- | --- |
+| Which Repair was paid? | Attempt `519b4542-fd48-496c-8938-66bc0e3f941f` expired without a transaction hash. For invoice `52b8554b-7267-4ea9-b55c-48c46064d22c`, Tool Offer matched the original invoice digest and request to a successful **52 CCD** Testnet transfer. The buyer paid **4.596697 CCD** in network fees. Block **51,634,409** finalized with slot time **2026-12-03T19:59:00.605Z**. [Public transaction](https://ccdexplorer.io/testnet/transaction/a54a702436ec15a3603a00c869e4a20feb6500d0ced280c5b15f224e568729e5) |
+| What did FAHCE verify? | FAHCE reports a verified signed response, payment admission `VERIFIED`, and recovery of the same invoice, transaction and run `43c9595a-4aeb-4a05-88f0-770a155ebe92`. The redacted record supplies the seller handoff, response and signed receipt digests. Independent Repair signature verification requires the signed artifact. [Redacted case record](../evidence/concordium-testnet-berlin-repair-2026-12-03.json) |
+| Did the buyer receive a repair? | **No signed repaired statement was delivered.** FAHCE reports `QUARANTINE` for the reproduced diagnosis. The Repair response separately reports `HOLD`, `DETERMINATION_NOT_PRODUCED`, `HELD_OR_INVALID_REPAIR_PLAN` and `repair: null`. Admission records the payment check. Delivery acceptance requires a signed repaired statement and remains withheld. |
+| How was the service amount reconciled? | The initial record was open. FAHCE subsequently reported closure. The Testnet node confirms the **52 CCD** reverse transfer in block **51,635,903** at **2026-12-03T20:48:48.605Z**. The seller paid the **4.545706 CCD** refund fee. The buyer’s original network fee remains **4.596697 CCD**. The service amount outstanding is **0 CCD**. [Refund transaction](https://ccdexplorer.io/testnet/transaction/154065f7b72b4982209c0e68757604de4d015c1456f1e289000d6d43d0bfe97e) |
+
+Tool Offer verified the Repair operation and request against the original invoice’s input hash. The payment memo contains the canonical invoice SHA-256. The refund memo matches the bytes in the redacted closure, which names the invoice digest, original transaction and receipt digests. FAHCE supplies the refund-to-invoice assignment, same-invoice closure recovery and original export’s file SHA-256. Independent recomputation of the refund memo digest would require its encoding and preimage. [Original inputs, closure and hosted transcript](../evidence/concordium-testnet-berlin-repair-2026-12-03.json)
+
+### Reproduce without a wallet
+
+To verify the correction and independently check historical settlement, run the following command from the checkout root. It also reads the two finalized transactions, two fixed buyer-history entries and the pinned synthetic source from their public URLs.
+
+```sh
+python3 -m tests.verify_berlin_repair
+```
+
+Expected output
+
+```text
+PASS signed correction | 23ec2012-f558-4c9d-8bce-f13c7d281b3e | cl_00 | 8% at source index 9 | CLEAR_WITH_CEILING
+PASS retained proof-client observation | correction HTTP 200 | identical replay HTTP 409
+PASS public finality | block 51634409 | 2026-12-03T19:59:00.605Z | invoice memo matched
+Service transfer 52 CCD | buyer fee 4.596697 CCD
+PASS pinned synthetic source | cl_00 claimed 80% | source 8%
+FAHCE reports signature verification and same-run recovery | admission VERIFIED | reproduced Diagnose QUARANTINE | Repair HOLD
+December 3 delivery: HOLD | acceptance withheld | automatic execution retry disallowed
+PASS original invoice and Repair request | payment inside invoice window
+PASS finalized reverse transfer | 52 CCD | block 51635903 | seller fee 4.545706 CCD
+Refund memo matched the seller closure | original invoice, payment and receipt references matched
+Seller reconciliation: OPEN then CLOSED_SERVICE_AMOUNT_REFUNDED | 0 CCD service amount outstanding
+```
+
+### Record the Tool Offer buyer flow
+
+1. From the submission’s [Start Here](../START-HERE.md), follow the December 3 Berlin Repair link. Reserve about 25 seconds for the source and 45 seconds for the public check. Show the independent Diagnose control, invoice `1e12642c…`, whose signed determination was `QUARANTINE`. Show `cl_00` and the pinned 8% source. The expected 8% in the prepared Repair request describes what the buyer asked for.
+2. Run the public command above. Show the original invoice and the two transaction links. Call out which sender paid each fee. Show the FAHCE-reported `HOLD`, `repair: null` and withheld delivery alongside the finalized refund.
+3. In the redacted hosted transcript, show the authorized `POST /v1/checkouts` import on private Testnet revision **30** (`e26748c5-6e84-4741-86ac-f1dc604e4761`). The per-invoice import returned HTTP 200. An anonymous caller and ordinary staging bearer received 404. Conflicting closure evidence received 409. An order bearer reads status and recovery. Access credentials stay with the buyer.
+4. For a live maintainer recording, start from the Tool Offer development root with the existing private order capability in its local store. Run the command below. Capture only terminal output or the review content. The command reads status and twice recovers the same order. Allow about 60 seconds for the private review and 30 seconds for the recovery readback. The public case includes the redacted readback for judges without the capability.
+
+```sh
+python3 data/release-readiness/berlin-private-admission-20261203/hosted.py record
+```
+
+The live browser check rendered the original invoice, held delivery and zero outstanding using three GETs. It displayed zero action buttons and made zero wallet-provider lookups. The screen recording can use this review view with the address bar cropped.
+
+The terminal should show HTTP 200 for `GET /checkout/{id}/api/status` and both `POST /checkout/{id}/api/recover` calls, payment finalized, held delivery, and the history from open reconciliation to 52 CCD refunded and zero outstanding. The same-key import replay preserved the same order and evidence. Buyer account history contained the same two transfers before and after the hosted check. The instrumented replay of the serving modules observed zero new payments, wallet prompts, seller dispatches, refunds and paid Verify calls. [Redacted observations](../evidence/concordium-testnet-berlin-repair-2026-12-03.json)
+
 ## December 2 · owner-sponsored Testnet Diagnose
 
 On **December 2, 2026**, FAHCE recorded owner-sponsored Testnet Diagnose invoice `3c31fe11-03e8-468f-bec5-f7a775b640b3` as **PAID**. The buyer transferred **52 CCD** with **zero network fee**. The owner sponsor paid **5.576501 CCD**. The transfer finalized in block **51,574,856**. The original Diagnose input matched the signed response, which returned **`CLEAR_WITH_CEILING`**. [Finalized transfer](https://ccdexplorer.io/testnet/transaction/a16d59f7455ef0e4d96c5a18423f36885b6a05f84a6fb3b9cc049fd86487fa14) · [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
