@@ -1,0 +1,38 @@
+{
+  "service": "kingan-tooloffer-site",
+  "version_id": "cb4136dc-4340-49ac-89a9-1383cda8d7e0",
+  "version_number": 42,
+  "deployment": {
+    "id": "0c694a22-5fea-4ac1-a3c7-b3d7cc705763",
+    "created_on": "2026-12-05T17:53:29.375255Z",
+    "versions": [
+      {
+        "version_id": "cb4136dc-4340-49ac-89a9-1383cda8d7e0",
+        "percentage": 100
+      }
+    ],
+    "strategy": "percentage"
+  },
+  "combined_archive_sha256": "beb915d42d225f3883c07ea6f397c0410f17719fdce01c6e248fbd755efe0854",
+  "deployed_worker_sha256": "d87a07b08d0c3ffdd0615dc49b0d456416a00a740368cbe20c0798d1871193c5",
+  "completed_utc": "2026-12-05T17:59:32.245325+00:00",
+  "live_mcp": {
+    "endpoint": "https://tooloffer.kinganlogic.com/mcp",
+    "authenticated_client_id_sha256": "0137e29fe26e04ea0b217690d29c4a9feb6d411cf726a50b7305922d8d21fcab",
+    "recovered_jobs": [
+      {
+        "job_id": "5ec288b8-43ba-4498-9b50-680c43c6ac09",
+        "decision": "ACCEPTED",
+        "finding": "HISTORICAL_ORDER_EVIDENCE_VERIFIED"
+      },
+      {
+        "job_id": "4ebe43c6-6d6c-4b42-8e87-f621027fee26",
+        "decision": "DENIED",
+        "finding": "SOURCE_DIGEST_MISMATCH"
+      }
+    ],
+    "seller_client_link": "UNATTESTED",
+    "payment_authorized": false,
+    "dispatch_authorized": false
+  }
+}

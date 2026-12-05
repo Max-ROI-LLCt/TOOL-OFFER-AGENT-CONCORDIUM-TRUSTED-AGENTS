@@ -232,6 +232,7 @@ def main():
     print("Refund memo matched the seller closure | original invoice, payment and receipt references matched")
     print("Seller reconciliation: OPEN then CLOSED_SERVICE_AMOUNT_REFUNDED | 0 CCD service amount outstanding")
     check_workshop(case["original_invoice"], SIGNED_SHA256, signed_payload)
+    subprocess.run(["node", str(RECORD.parent / "seller-onboarding" / "verify.mjs")], check=True)
 
 
 if __name__ == "__main__":
