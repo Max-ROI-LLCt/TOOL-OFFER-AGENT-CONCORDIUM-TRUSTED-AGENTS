@@ -2,7 +2,7 @@
 
 The buyer paid for a Berlin diagnosis of a report that claimed **80%** where the source said **8%**. Start at Tool Offer to inspect who authorized the unpaid seller offer. Then follow the separate paid Diagnose and Repair invoices through quarantine, refund, a one-claim correction and Workshop rollback. [Buyer index](https://tooloffer.kinganlogic.com/evidence/orders/) · [Machine index](https://tooloffer.kinganlogic.com/evidence/orders/index.json) · [Judge walkthrough](docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer)
 
-The seller signature was pending at this observation. The HTTP 402 and its body establish the offered terms. [Current seller evidence](evidence/seller-onboarding/current-commercial-terms.json)
+Tool Offer verified the seller’s signature for the 1 CCD Berlin report on December 5 at 19:43:44 UTC. The seller committed to those terms through December 6 at 18:43:33 UTC. The published verifier checks the exact UTF-8 message and Concordium signature offline. [Current seller evidence](evidence/seller-onboarding/current-commercial-terms.json)
 
 From the checkout root run `python3 -m tests.verify_berlin_repair --offline` with Node.js 22.12+ and Python 3. It verifies the seller's intake signature, exact order and source bindings, the historical one-off buyer mandate, signed adverse Diagnose and correction, retained payment and refund observations, and Workshop results. The report view also shows the buyer’s verified 7.72 CCD allowance and its over-budget denial. [Unpaid seller page](https://tooloffer.kinganlogic.com/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950) · [Matching JSON](https://tooloffer.kinganlogic.com/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950.json)
 
