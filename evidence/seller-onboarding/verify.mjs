@@ -201,3 +201,59 @@ assert.equal(BigInt(allowance.attempted_microccd),BigInt(allowance.per_purchase_
 assert.equal(BigInt(allowance.cap_microccd)-BigInt(allowance.reserved_microccd)-BigInt(allowance.spent_microccd),BigInt(allowance.remaining_microccd));
 assert.deepEqual([allowance.native_payment,allowance.evaluation_payment,allowance.dispatch],[false,false,false]);
 console.log('PASS expired one-off Diagnose wallet mandate. Report allowance ledger observation: 7.72 CCD cap; 0 reserved; 0 spent; 7.720001 denied.');
+
+const commercialReview = JSON.parse(file('current-commercial-terms.json'));
+const amended = commercialReview.bindings.commercial_terms;
+assert.equal(amended.schema, 'TOOL_OFFER_SELLER_COMMERCIAL_AMENDMENT_V1');
+assert.equal(amended.order_id, orderId);
+assert.equal(amended.order_revision_sha256, b.order_revision_sha256);
+assert.equal(amended.order_sha256, digest(hist.order));
+assert.equal(amended.input_sha256, sha(source));
+assert.equal(amended.original_intake_client_id_sha256, delegation.client_id_sha256);
+assert.equal(amended.seller_delegation_job, delegation.verification_job_id);
+assert.equal(amended.buyer_allowance_message_sha256, allowance.signed_message_sha256);
+assert.deepEqual(amended.source_use, rights.terms);
+assert.equal(amended.previous_fulfillment_message_sha256, fulfillment.sha256);
+assert.equal(amended.source_rights_message_sha256, rights.sha256);
+assert.deepEqual([amended.seller,amended.recipient,amended.buyer,amended.agent,amended.service],
+                 [account,account,hist.order.buyer_account,terms.agent,terms.service]);
+assert.deepEqual([amended.service_price_atomic,amended.fee_budget_atomic,amended.maximum_debit_atomic],
+                 ['1000000','6720000','7720000']);
+assert.deepEqual([amended.payment_enabled,amended.dispatch_enabled,commercialReview.payment_dispatched,commercialReview.supplier_dispatched],Array(4).fill(false));
+assert.equal(amended.payment_required,'FINALIZED_TRANSFER');
+assert.equal(amended.preview_is_not_delivery,true);
+assert.equal(amended.original_offer_sha256,sha(hist.catalog_utf8));
+assert.equal(amended.offer_sha256,sha(commercialReview.catalog_utf8));
+assert.deepEqual(JSON.parse(commercialReview.catalog_utf8),{...catalog,'x-concordium-diagnose-guide':'https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md'});
+const quote=JSON.parse(commercialReview.challenge_body_utf8);
+assert.deepEqual(quote,commercialReview.challenge);
+assert.equal(sha(commercialReview.challenge_body_utf8),commercialReview.challenge_body_sha256);
+assert.equal(digest(quote),commercialReview.bindings.unpaid_challenge_sha256);
+assert.equal(commercialReview.challenge_http,402);
+const extNow=quote.extensions.tool_offer_report;
+assert.equal(extNow.binding.base_terms_sha256,digest(amended));
+assert.deepEqual([extNow.binding.order_id,extNow.binding.order_sha256,extNow.binding.input_sha256],[orderId,b.order_sha256,b.source_sha256]);
+assert.deepEqual(quote.accepts,[commercialReview.bindings.selected_option]);
+assert.deepEqual(quote.accepts[0],{...catalog.payment,maxTimeoutSeconds:extNow.expires_at-extNow.issued_at});
+assert.ok(extNow.issued_at < extNow.expires_at && extNow.expires_at <= amended.valid_until_unix);
+if(commercialReview.status==='VERIFIED_WALLET_APPROVAL'){
+  const raw=commercialReview.signed_message_utf8;
+  const msg=JSON.parse(raw);
+  assert.equal(raw,canonical(msg));
+  assert.equal(sha(raw),commercialReview.wallet_message_sha256);
+  assert.deepEqual(msg.bindings,commercialReview.bindings);
+  assert.deepEqual([msg.account,msg.origin,msg.network,msg.genesis,msg.purpose,msg.expires_at],
+                   [account,review.origin,review.network,review.genesis,'seller_fulfillment_terms',amended.valid_until_unix]);
+  assert.ok(msg.issued_at>=extNow.issued_at-60 && msg.issued_at<=commercialReview.verified_at_unix && commercialReview.verified_at_unix<extNow.expires_at);
+  verifySellerMessage(Buffer.from(raw),commercialReview.seller_signature);
+  console.log('PASS current commercial terms signed by the seller for the original unpaid order and exact 1 CCD quote');
+}else{
+  assert.equal(commercialReview.status,'AWAITING_WALLET');
+  assert.equal(commercialReview.seller_signature,null);
+  assert.equal(commercialReview.signed_message_utf8,null);
+  console.log('PASS published order-bound 1 CCD quote; seller signature pending at this observation');
+}
+const intakeCheck=commercialReview.issuer_intake_check;
+assert.equal(intakeCheck.input_packet_sha256,'af93608fccbfbbe0daa431d46490e183ddeb9623aa7a8a73f8fbea255f9870bb');
+assert.deepEqual([intakeCheck.packet_sent,intakeCheck.binding_present,intakeCheck.payment_effects,intakeCheck.dispatch_effects],[false,false,0,0]);
+console.log('FAHCE discovery readback | registration-only caller | no signed same-order issuer decision');

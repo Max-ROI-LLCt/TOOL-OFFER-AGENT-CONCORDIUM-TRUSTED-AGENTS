@@ -1,0 +1,206 @@
+{
+  "schema": "tool-offer.berlin-seller-commercial-review.v1",
+  "status": "AWAITING_WALLET",
+  "bindings": {
+    "commercial_terms": {
+      "acceptance": "Buyer verifies the delivered report against the pinned source and the original acceptance criteria before accepting it.",
+      "acceptance_reference_sha256": "c6391628b53b2a422358b459a595d89496f48c3864230495cf205dcd454ef12f",
+      "agent": "agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a",
+      "asset": "CCD",
+      "buyer": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+      "buyer_allowance_message_sha256": "fb7037fe57cd5f71ac2242bc9831d73c0e1a513cd68ff2d9dac81fc32b0c713b",
+      "compiler_sha256": "e85cd58952a0958c3e965317b47566085b6601ecee6c507cf1465eadd98ff575",
+      "criteria_sha256": "32cfd4eac2e81dde77614539e3054ac483be38e27c5c61c86291f52169c57fd2",
+      "delivery": "One 24-interval synthetic Berlin report from the exact retained source. After a separately authorized finalized 1 CCD Testnet payment within the commercial window, the seller will provide the report and sign its artifact hashes. Preview is not delivery.",
+      "dispatch_enabled": false,
+      "fee_budget_atomic": "6720000",
+      "input_sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8",
+      "maximum_debit_atomic": "7720000",
+      "network": "concordium:testnet",
+      "offer_sha256": "25473387ee349fc6b56850a3031ff34f72c6fac740aa00b7b19a9c6888a099e8",
+      "offer_url": "https://tooloffer.kinganlogic.com/offers/public-synthetic-report.json",
+      "order_id": "TESTNET_PUBLIC_BERLIN_20261117_1794813950",
+      "order_revision_sha256": "b548a8b1a6d84d64ad18d475aac5e4b65e16e2c22f8c379cb668582d0c35a41f",
+      "order_sha256": "32cfd4eac2e81dde77614539e3054ac483be38e27c5c61c86291f52169c57fd2",
+      "original_intake_client_id_sha256": "0137e29fe26e04ea0b217690d29c4a9feb6d411cf726a50b7305922d8d21fcab",
+      "original_offer_sha256": "6e602d5fbcf49c3c3298a88be7b70c5c84cc8bdee7d88f0c1803828426531dda",
+      "payment_enabled": false,
+      "payment_required": "FINALIZED_TRANSFER",
+      "preview_is_not_delivery": true,
+      "previous_fulfillment_message_sha256": "9d31fc49b0013560ca03ecb7d5bce25fbe10eab316bba1bb245875295ade909b",
+      "recipient": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "schema": "TOOL_OFFER_SELLER_COMMERCIAL_AMENDMENT_V1",
+      "scope": "Seller commercial terms for this order only. Prior dispatch, wallet transaction headers and expired payer approvals remain historical. A current unpaid challenge and separate buyer approval are required before any purchase.",
+      "seller": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "seller_delegation_job": "46fffdc1-bbd5-4315-badf-1402741b3a19",
+      "service": "PUBLIC_SYNTHETIC_REPORT_V1",
+      "service_price_atomic": "1000000",
+      "source_rights_message_sha256": "f0c0a1cf786bb803d653dc1cb2ed9fe89668e4d2972721e841d0d67676ce2b20",
+      "source_use": {
+        "access_basis": "LOCALLY_AUTHORED_INTEGER_SEQUENCES_NO_EXTERNAL_DATA",
+        "commercial_report_and_snapshot_reuse": true,
+        "endpoint": "urn:tool-offer:synthetic-linear-25:v1:2026-11-17",
+        "expected_results": {
+          "intervals": 24,
+          "lowest_probability_interval_index": 0,
+          "lowest_probability_percent": 0,
+          "maximum_temperature_2m_celsius": 23,
+          "minimum_temperature_2m_celsius": 0
+        },
+        "input_sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8",
+        "new_purchase_required": false,
+        "order_sha256": "32cfd4eac2e81dde77614539e3054ac483be38e27c5c61c86291f52169c57fd2",
+        "permitted_use": "REPRODUCE_DISPLAY_MODIFY_AND_REDISTRIBUTE_SYNTHETIC_DEMO_INPUT_AND_REPORT",
+        "public_promotional_use": true,
+        "valid_from": 1794813950,
+        "valid_until": 1794816650
+      },
+      "valid_from_unix": 1796498737,
+      "valid_until_unix": 1796582613
+    },
+    "selected_option": {
+      "amount": "1000000",
+      "asset": "CCD",
+      "maxTimeoutSeconds": 900,
+      "network": "concordium:testnet",
+      "payTo": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "scheme": "tool-offer-concordium-finalized-v1"
+    },
+    "unpaid_challenge_sha256": "50e7a02e9133380e7b8f447baa28d11b386f9bd50682880652c203c2de3822a9"
+  },
+  "wallet_message_sha256": "650e1920add1a3de93f185de3a955465299b755f62d3e5f2060dbdeabe5da80c",
+  "seller": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+  "challenge": {
+    "x402Version": 2,
+    "error": "Payment required after exact approvals; discovery is not authorization",
+    "resource": {
+      "url": "https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1",
+      "description": "PUBLIC_SYNTHETIC_REPORT_V1",
+      "mimeType": "application/json"
+    },
+    "accepts": [
+      {
+        "scheme": "tool-offer-concordium-finalized-v1",
+        "network": "concordium:testnet",
+        "asset": "CCD",
+        "amount": "1000000",
+        "payTo": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "maxTimeoutSeconds": 900
+      }
+    ],
+    "extensions": {
+      "tool_offer_report": {
+        "schema": "TOOL_OFFER_REPORT_CHALLENGE_V1",
+        "binding": {
+          "base_terms_sha256": "4992ce512e0289ffa1380343cb65f8e3d9e3b98faeb1e06d9c6fe2f9c48d05d8",
+          "expires_at": 1796499637,
+          "input_sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8",
+          "order_id": "TESTNET_PUBLIC_BERLIN_20261117_1794813950",
+          "order_sha256": "32cfd4eac2e81dde77614539e3054ac483be38e27c5c61c86291f52169c57fd2",
+          "requested_at": 1796498737,
+          "schema": "TOOL_OFFER_REPORT_CHALLENGE_REQUEST_V1"
+        },
+        "seller": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "service": "PUBLIC_SYNTHETIC_REPORT_V1",
+        "offer_url": "https://tooloffer.kinganlogic.com/offers/public-synthetic-report.json",
+        "offer_version": "1",
+        "issued_at": 1796498737,
+        "expires_at": 1796499637,
+        "protocol": "EXPERIMENTAL_LOCAL_FINALIZED_NATIVE_TRANSFER_ADAPTER",
+        "standard_x402_payment_payload_supported": false,
+        "public_http_payment_submission_supported": false
+      }
+    }
+  },
+  "catalog_observed_unix": 1796498737,
+  "catalog_utf8": "{\n  \"schema\": \"TOOL_OFFER_PUBLIC_REPORT_OFFER_V1\",\n  \"offer_version\": \"1\",\n  \"company\": \"KinganLogic\",\n  \"seller\": \"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\n  \"service\": \"PUBLIC_SYNTHETIC_REPORT_V1\",\n  \"url\": \"https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1\",\n  \"offer_url\": \"https://tooloffer.kinganlogic.com/offers/public-synthetic-report.json\",\n  \"input\": {\n    \"template\": \"urn:tool-offer:synthetic-linear-25:v1\",\n    \"permitted_use\": \"REPRODUCE_DISPLAY_MODIFY_AND_REDISTRIBUTE_SYNTHETIC_DEMO_INPUT_AND_REPORT\",\n    \"expected_results\": {\n      \"intervals\": 24,\n      \"minimum_temperature_2m_celsius\": 0,\n      \"maximum_temperature_2m_celsius\": 23,\n      \"lowest_probability_percent\": 0,\n      \"lowest_probability_interval_index\": 0\n    },\n    \"notice\": \"Locally authored integer sequences, not weather or external forecast data. The buyer retains exact input and acceptance reference before purchase.\"\n  },\n  \"payment\": {\n    \"scheme\": \"tool-offer-concordium-finalized-v1\",\n    \"network\": \"concordium:testnet\",\n    \"asset\": \"CCD\",\n    \"amount\": \"1000000\",\n    \"payTo\": \"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\n    \"maxTimeoutSeconds\": 900\n  },\n  \"protocol\": {\n    \"status\": \"EXPERIMENTAL_LOCAL_FINALIZED_NATIVE_TRANSFER_ADAPTER\",\n    \"http\": \"Unpaid x402-v2-shaped PaymentRequired discovery only. POST an exact public order binding; never send a PAYMENT-SIGNATURE here.\",\n    \"payer\": \"Concordium browser wallet 3.3.0: sendTransaction(account, AccountTransactionType.Transfer, payload); transaction hash returned. Human signature required.\",\n    \"seller_verifier\": \"Existing Tool Offer native transaction readback verifies Testnet genesis, payer, recipient, amount, signatures, finalization, energy, fees and inclusion deadline against the approved package before fulfillment.\",\n    \"required_state\": \"FINALIZED_TRANSFER\",\n    \"standard_x402_payment_payload_supported\": false,\n    \"public_http_payment_submission_supported\": false,\n    \"facilitator\": null,\n    \"conversion\": null,\n    \"fees\": \"Network fees are separately quoted in the exact buyer order, not included in the service amount; wallet header and fee limitations remain.\",\n    \"fulfillment\": \"Existing operator-enrolled Tool Offer seller entrance after qualifying readback, followed by seller-account signature over delivered artifact hashes. Not an automatic public HTTP paid-download service.\"\n  },\n  \"revision_binding\": \"The 402 extension echoes the exact order commitment, synthetic input hash and base-commercial-terms hash. The captured challenge is included in the final terms; the later payment-package hash binds those terms, buyer reference and approvals. No recursive self-hash.\",\n  \"approval_order\": [\n    \"discover_and_check_protocol\",\n    \"source_use\",\n    \"prepare_exact_payment_package\",\n    \"seller_fulfillment_terms\",\n    \"existing_buyer_agent_policy_and_evaluation_approvals\",\n    \"separate_native_payer_confirmation\"\n  ],\n  \"price_basis\": \"One CCD in Testnet tokens for this public synthetic report demonstration; not a fiat quote, market FX rate, FAHCE evaluation fee or Mainnet payment.\",\n  \"x-concordium-diagnose-guide\": \"https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md\"\n}\n",
+  "challenge_http": 402,
+  "challenge_body_utf8": "{\"x402Version\":2,\"error\":\"Payment required after exact approvals; discovery is not authorization\",\"resource\":{\"url\":\"https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1\",\"description\":\"PUBLIC_SYNTHETIC_REPORT_V1\",\"mimeType\":\"application/json\"},\"accepts\":[{\"scheme\":\"tool-offer-concordium-finalized-v1\",\"network\":\"concordium:testnet\",\"asset\":\"CCD\",\"amount\":\"1000000\",\"payTo\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"maxTimeoutSeconds\":900}],\"extensions\":{\"tool_offer_report\":{\"schema\":\"TOOL_OFFER_REPORT_CHALLENGE_V1\",\"binding\":{\"base_terms_sha256\":\"4992ce512e0289ffa1380343cb65f8e3d9e3b98faeb1e06d9c6fe2f9c48d05d8\",\"expires_at\":1796499637,\"input_sha256\":\"0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8\",\"order_id\":\"TESTNET_PUBLIC_BERLIN_20261117_1794813950\",\"order_sha256\":\"32cfd4eac2e81dde77614539e3054ac483be38e27c5c61c86291f52169c57fd2\",\"requested_at\":1796498737,\"schema\":\"TOOL_OFFER_REPORT_CHALLENGE_REQUEST_V1\"},\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"service\":\"PUBLIC_SYNTHETIC_REPORT_V1\",\"offer_url\":\"https://tooloffer.kinganlogic.com/offers/public-synthetic-report.json\",\"offer_version\":\"1\",\"issued_at\":1796498737,\"expires_at\":1796499637,\"protocol\":\"EXPERIMENTAL_LOCAL_FINALIZED_NATIVE_TRANSFER_ADAPTER\",\"standard_x402_payment_payload_supported\":false,\"public_http_payment_submission_supported\":false}}}",
+  "challenge_body_sha256": "df7b19d29dc7414404399876a69d58bc6d74519aa21b1706a3e95d621fd19491",
+  "payment_dispatched": false,
+  "supplier_dispatched": false,
+  "seller_signature": null,
+  "signed_message_utf8": null,
+  "issuer_intake_check": {
+    "observed_utc": "2026-12-05T19:21:51.122327+00:00",
+    "input_packet_sha256": "af93608fccbfbbe0daa431d46490e183ddeb9623aa7a8a73f8fbea255f9870bb",
+    "mcp_endpoint": "https://fahce.kinganlogic.com/mcp",
+    "mcp_method": "tools/list",
+    "mcp_http": 200,
+    "mcp_tools": [
+      "fahce_diagnose_integrity",
+      "fahce_plan_bounded_repair",
+      "fahce_verify_repaired_output",
+      "fahce_integrity_repair_bundle"
+    ],
+    "mcp_list_sha256": "ed1711d1ec42e3639369671d47e2ee9b92a4e8367418706875733e39a9cf0a5d",
+    "discovery_sha256": "3a715db1fec488afba06e0273981d947a937545bf2967a8cc83bb2f81e4f22a4",
+    "rest_operations": {
+      "/api/version": [
+        "get"
+      ],
+      "/api/v1/diagnose": [
+        "post"
+      ],
+      "/api/v1/repair": [
+        "post"
+      ],
+      "/api/v1/verify": [
+        "post"
+      ],
+      "/api/v1/repair-bundle": [
+        "post"
+      ],
+      "/api/v1/receipts/{receipt_id}": [
+        "get"
+      ],
+      "/api/v1/machine/preflight": [
+        "post"
+      ],
+      "/api/v1/machine/recovery": [
+        "post"
+      ],
+      "/api/v1/machine/recovery/claim": [
+        "post"
+      ],
+      "/api/v1/machine/recovery/ack": [
+        "post"
+      ],
+      "/api/v1/machine/refunds/destination-proof": [
+        "post"
+      ],
+      "/api/v1/machine/refunds/disputes": [
+        "post"
+      ]
+    },
+    "references": [
+      {
+        "url": "https://fahce.kinganlogic.com/openapi.json",
+        "http": 200,
+        "sha256": "29b009b24a9696bf6828e07087e92d8780762ab6afd65edaff446287397c1165",
+        "read_utc": "2026-12-05T19:18:58.585917+00:00"
+      },
+      {
+        "url": "https://fahce.kinganlogic.com/capabilities/machines",
+        "http": 200,
+        "sha256": "4e4001b8c0456387ff58accbeadef5d36b9f91744c3abd4aa2ee7c952c8311ee",
+        "read_utc": "2026-12-05T19:18:58.574136+00:00"
+      },
+      {
+        "url": "https://fahce.kinganlogic.com/.well-known/fahce-attestation.json",
+        "http": 200,
+        "sha256": "498bf5d671322c3ef59e1371b40d3cc910dc0f908f5c33e7ef861269062870b5",
+        "read_utc": "2026-12-05T19:18:58.141075+00:00"
+      }
+    ],
+    "public_intake_operation": "NONE_DOCUMENTED_FOR_REGISTRY_1206",
+    "packet_sent": false,
+    "issuer_response": "NO_VERIFIABLE_GRANT_OR_DECISION_OBSERVED",
+    "caller_mode": "registration-only",
+    "caller_version": "3cb3242d-c854-4848-8042-eddc766437d4",
+    "binding_present": false,
+    "caller_read_utc": "2026-12-05T19:21:52.112594+00:00",
+    "payment_effects": 0,
+    "dispatch_effects": 0
+  }
+}
