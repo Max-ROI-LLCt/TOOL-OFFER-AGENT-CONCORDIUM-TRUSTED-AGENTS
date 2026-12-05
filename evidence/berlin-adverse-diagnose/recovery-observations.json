@@ -1,0 +1,58 @@
+[
+  {
+    "observation": "original",
+    "method": "GET",
+    "operation": "status",
+    "read_utc": "2026-12-02T18:42:06.190247+00:00",
+    "http": 200,
+    "invoice_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+    "transaction_hash": "c050569a4028fdd4a3cc6a333a0a4a8b2ff88e6938e1c372d1429fa2efbf3a5e",
+    "original_body_sha256": "535ed800690e1a83e8dcd32497c7ded6fcc12e20b917c13cbe0fe8d64a43ea7f",
+    "disclosed_body_sha256": "1a846cc27db74652c8d8553c8cb19e047534a8141abc5569b61ae476f97c9d50",
+    "wire_result_sha256": "34a38117cd69aaae7498cea08b60459af18bdc2d5ea4d357cfe1f7d7af1e114a",
+    "signed_response_hash": "cf07ecee00aca3411a23043daeb2ec2f98ecfdd17c323700f279258a8b38736a",
+    "compact_jws_sha256": "67e56fbc29734b2b564e47205bd80b7c53064200a25ee078cc6e013f801a7ee7"
+  },
+  {
+    "observation": "original",
+    "method": "POST",
+    "operation": "recover",
+    "read_utc": "2026-12-02T18:42:05.628481+00:00",
+    "http": 200,
+    "invoice_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+    "transaction_hash": "c050569a4028fdd4a3cc6a333a0a4a8b2ff88e6938e1c372d1429fa2efbf3a5e",
+    "original_body_sha256": "535ed800690e1a83e8dcd32497c7ded6fcc12e20b917c13cbe0fe8d64a43ea7f",
+    "disclosed_body_sha256": "1a846cc27db74652c8d8553c8cb19e047534a8141abc5569b61ae476f97c9d50",
+    "wire_result_sha256": "34a38117cd69aaae7498cea08b60459af18bdc2d5ea4d357cfe1f7d7af1e114a",
+    "signed_response_hash": "cf07ecee00aca3411a23043daeb2ec2f98ecfdd17c323700f279258a8b38736a",
+    "compact_jws_sha256": "67e56fbc29734b2b564e47205bd80b7c53064200a25ee078cc6e013f801a7ee7"
+  },
+  {
+    "observation": "repeated",
+    "method": "GET",
+    "operation": "status",
+    "read_utc": "2026-12-02T18:58:02.868210+00:00",
+    "http": 200,
+    "invoice_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+    "transaction_hash": "c050569a4028fdd4a3cc6a333a0a4a8b2ff88e6938e1c372d1429fa2efbf3a5e",
+    "original_body_sha256": "535ed800690e1a83e8dcd32497c7ded6fcc12e20b917c13cbe0fe8d64a43ea7f",
+    "disclosed_body_sha256": "1a846cc27db74652c8d8553c8cb19e047534a8141abc5569b61ae476f97c9d50",
+    "wire_result_sha256": "34a38117cd69aaae7498cea08b60459af18bdc2d5ea4d357cfe1f7d7af1e114a",
+    "signed_response_hash": "cf07ecee00aca3411a23043daeb2ec2f98ecfdd17c323700f279258a8b38736a",
+    "compact_jws_sha256": "67e56fbc29734b2b564e47205bd80b7c53064200a25ee078cc6e013f801a7ee7"
+  },
+  {
+    "observation": "repeated",
+    "method": "POST",
+    "operation": "recover",
+    "read_utc": "2026-12-02T18:58:03.079559+00:00",
+    "http": 200,
+    "invoice_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+    "transaction_hash": "c050569a4028fdd4a3cc6a333a0a4a8b2ff88e6938e1c372d1429fa2efbf3a5e",
+    "original_body_sha256": "535ed800690e1a83e8dcd32497c7ded6fcc12e20b917c13cbe0fe8d64a43ea7f",
+    "disclosed_body_sha256": "1a846cc27db74652c8d8553c8cb19e047534a8141abc5569b61ae476f97c9d50",
+    "wire_result_sha256": "34a38117cd69aaae7498cea08b60459af18bdc2d5ea4d357cfe1f7d7af1e114a",
+    "signed_response_hash": "cf07ecee00aca3411a23043daeb2ec2f98ecfdd17c323700f279258a8b38736a",
+    "compact_jws_sha256": "67e56fbc29734b2b564e47205bd80b7c53064200a25ee078cc6e013f801a7ee7"
+  }
+]

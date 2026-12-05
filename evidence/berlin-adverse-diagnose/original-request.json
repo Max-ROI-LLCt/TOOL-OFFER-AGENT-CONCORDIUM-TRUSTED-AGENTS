@@ -1,0 +1,12 @@
+{
+  "schema": "FAHCE_MACHINE_REQUEST_V1",
+  "candidate_output": "berlin_synthetic_precipitation_probability_20261117t080000z equals 80 percent.",
+  "evidence": [
+    {
+      "id": "berlin_hourly",
+      "kind": "document",
+      "source_label": "evidence/berlin-synthetic-source-2026-11-17.json @ ff6edb3dbb0d43c2ab05b91a430577963ea14ab2 | /hourly/precipitation_probability/9",
+      "text": "berlin_synthetic_precipitation_probability_20261117t080000z=8percent"
+    }
+  ]
+}

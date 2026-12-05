@@ -1,0 +1,72 @@
+{
+  "status": "FOR_BUYER_REVIEW",
+  "case_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+  "parent_operation": "diagnose",
+  "parent_transaction": "c050569a4028fdd4a3cc6a333a0a4a8b2ff88e6938e1c372d1429fa2efbf3a5e",
+  "parent_input_sha256": "57b4f003ffb8d1d25d724088ca0b9cd1ba77e2bd6a2fb02d0035d1850c0ad1db",
+  "parent_signed_response_hash": "cf07ecee00aca3411a23043daeb2ec2f98ecfdd17c323700f279258a8b38736a",
+  "parent_result_hash": "552bf6ce745ed3642f1e2a7d4d5ad426930cc0610a64c8163c71ee1d9f29041d",
+  "claim_id": "cl_00",
+  "contradiction_id": "ct_typed_cl_00",
+  "evidence_ref": "ev_berlin_hourly",
+  "source_url": "https://raw.githubusercontent.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/ff6edb3dbb0d43c2ab05b91a430577963ea14ab2/evidence/berlin-synthetic-source-2026-11-17.json",
+  "source_sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8",
+  "sample_time": "2026-11-17T08:00:00Z",
+  "json_pointer": "/hourly/precipitation_probability/9",
+  "linked_scope": "Limit the proposal to correcting the precipitation probability in cl_00 for this sample. Preserve the original claim, signed diagnosis and the exact supplied evidence. The parent references are Tool Offer handoff metadata.",
+  "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+  "buyer": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+  "recipient": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+  "repair": {
+    "operation": "repair",
+    "request": {
+      "schema": "FAHCE_MACHINE_REQUEST_V1",
+      "candidate_output": "berlin_synthetic_precipitation_probability_20261117t080000z equals 80 percent.",
+      "evidence": [
+        {
+          "id": "berlin_hourly",
+          "kind": "document",
+          "source_label": "evidence/berlin-synthetic-source-2026-11-17.json @ ff6edb3dbb0d43c2ab05b91a430577963ea14ab2 | /hourly/precipitation_probability/9",
+          "text": "berlin_synthetic_precipitation_probability_20261117t080000z=8percent"
+        }
+      ],
+      "expected_output": "berlin_synthetic_precipitation_probability_20261117t080000z equals 8 percent."
+    },
+    "operation_request_sha256": "8fbb3629e75022de6f760c4cc5a1c6d6e4da0058d97be7b0058f6b0e5ed4fb1c",
+    "service_amount_microccd": "52000000",
+    "approval": "Fresh Repair-only Testnet quote and explicit buyer wallet approval of its invoice, recipient, memo, expiry and displayed network fee."
+  },
+  "verify": {
+    "operation": "verify",
+    "conditional_request": {
+      "schema": "FAHCE_MACHINE_REQUEST_V1",
+      "candidate_output": "berlin_synthetic_precipitation_probability_20261117t080000z equals 8 percent.",
+      "evidence": [
+        {
+          "id": "berlin_hourly",
+          "kind": "document",
+          "source_label": "evidence/berlin-synthetic-source-2026-11-17.json @ ff6edb3dbb0d43c2ab05b91a430577963ea14ab2 | /hourly/precipitation_probability/9",
+          "text": "berlin_synthetic_precipitation_probability_20261117t080000z=8percent"
+        }
+      ]
+    },
+    "operation_request_sha256_if_accepted": "69890df2db92be61620b9f8b613207c53352ce61fed5d7969283bd5188c92dbf",
+    "condition": "Inspect the returned Repair proposal. Use this Verify input only if the buyer accepts the actual proposed text and it equals the expected corrected text.",
+    "service_amount_microccd": "52000000",
+    "approval": "Separate Verify invoice and buyer wallet approval."
+  },
+  "seller_card_url": "https://fahce.kinganlogic.com/.well-known/agent-card-fahce-testnet-1207-v1.json",
+  "request_schema_url": "https://fahce.kinganlogic.com/openapi.json",
+  "handoff_route": "FAHCE wallet-authenticated Testnet native checkout, operation-specific quote, invoice intent, wallet confirmation and reconciliation. The Tool Offer owner-sponsored machine entry handles Diagnose only.",
+  "quote_status": "No Repair or Verify quote or invoice obtained. Both displayed amounts are registered service tariffs. Network fees are separate.",
+  "seller_quote_shape": {
+    "method": "POST",
+    "path": "/testnet/buy/quote",
+    "fields": [
+      "payer",
+      "operation",
+      "request"
+    ],
+    "linkage": "Case ID, receipt digest and claim ID accompany the handoff outside the seller request schema. The operation/request digest binds the quoted content."
+  }
+}

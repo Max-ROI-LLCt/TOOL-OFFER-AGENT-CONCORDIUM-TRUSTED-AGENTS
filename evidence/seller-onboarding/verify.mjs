@@ -165,3 +165,39 @@ if (process.argv.length > 2) {
   verifySellerMessage(message, JSON.parse(readFileSync(process.argv[3])));
   console.log('PASS detached seller message against the recorded finalized account keys; original dispatch remains uncertain');
 }
+
+const buyerEvidence=JSON.parse(file('buyer-authority.json'));
+const once=buyerEvidence.one_off_diagnose;
+const doc=JSON.parse(once.wallet_proof.message);
+assert.equal(doc.account,hist.order.buyer_account);
+assert.equal(once.account,doc.account);
+assert.equal(once.wallet_proof.message,canonical(doc));
+assert.equal(doc.native_transaction_signing,'NOT_GRANTED');
+assert.deepEqual([doc.action.amount_atomic,doc.action.operation,doc.action.seller],['52000000','diagnose','concordium:testnet:1207']);
+const mandate={...doc.action,schema:'TOOL_OFFER_CONCORDIUM_MANDATE_V1',nonce:doc.mandate_nonce,issued_at:doc.issued_at,expires_at:doc.expires_at};
+assert.equal(digest(mandate),doc.mandate_hash);
+assert.equal(doc.mandate_hash,'0548b71203067f4a3a512edc98900ad8d8b8a6e5dfa59906fd7cdc3320832f26');
+const alphabet='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
+let address=0n;
+for(const ch of doc.account){const i=alphabet.indexOf(ch);assert.ok(i>=0);address=address*58n+BigInt(i);}
+const addressHex=address.toString(16);
+const decoded=Buffer.from(addressHex.padStart(Math.ceil(addressHex.length/2)*2,'0'),'hex');
+assert.equal(decoded.length,37);
+assert.deepEqual(decoded.subarray(-4),Buffer.from(sha(Buffer.from(sha(decoded.subarray(0,-4)),'hex')),'hex').subarray(0,4));
+const buyerKey='8a10bbca64df6c514a9ad7e0b383fc3c8295e18591e9fb2b52cfe7a4b69079d6';
+assert.deepEqual(once.account_public_keys,{threshold:1,keys:{'0':{schemeId:'Ed25519',verifyKey:buyerKey}}});
+assert.equal(once.account_threshold,1);
+const key=createPublicKey({format:'jwk',key:{kty:'OKP',crv:'Ed25519',x:Buffer.from(buyerKey,'hex').toString('base64url')}});
+const signedDigest=createHash('sha256').update(decoded.subarray(1,-4)).update(Buffer.alloc(8)).update(once.wallet_proof.message).digest();
+assert.ok(verify(null,signedDigest,key,Buffer.from(once.wallet_proof.signature['0']['0'],'hex')));
+assert.deepEqual(once.observed.map(x=>[x.http,x.decision,x.transfer_signature_requests,x.paid_dispatches,x.transfers]),[[200,'BUYER_SIGNATURE_REQUIRED',0,0,0],[409,'DIAGNOSE_MANDATE_MISMATCH',0,0,0]]);
+const allowance=buyerEvidence.allowance;
+assert.deepEqual([allowance.order_id,allowance.order_revision_sha256,allowance.account,allowance.seller_scope.recipient],
+  [orderId,b.order_revision_sha256,hist.order.buyer_account,account]);
+assert.equal(allowance.allowance_state,'VERIFIED_WALLET_APPROVAL');
+assert.equal(allowance.within_cap_check,'ADMITTED_BY_ALLOWANCE_CHECK_ONLY');
+assert.equal(allowance.control_result,'AUTHORITY_PER_PURCHASE');
+assert.equal(BigInt(allowance.attempted_microccd),BigInt(allowance.per_purchase_microccd)+1n);
+assert.equal(BigInt(allowance.cap_microccd)-BigInt(allowance.reserved_microccd)-BigInt(allowance.spent_microccd),BigInt(allowance.remaining_microccd));
+assert.deepEqual([allowance.native_payment,allowance.evaluation_payment,allowance.dispatch],[false,false,false]);
+console.log('PASS expired one-off Diagnose wallet mandate. Report allowance ledger observation: 7.72 CCD cap; 0 reserved; 0 spent; 7.720001 denied.');

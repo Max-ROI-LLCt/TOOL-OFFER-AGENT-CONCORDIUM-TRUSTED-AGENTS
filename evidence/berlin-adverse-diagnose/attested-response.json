@@ -1,0 +1,144 @@
+{
+  "attestation": {
+    "binding": {
+      "engine_version": "fahce-pilot-deterministic-v0.2.14-concordium-ccd-rc1",
+      "input_hash": "57b4f003ffb8d1d25d724088ca0b9cd1ba77e2bd6a2fb02d0035d1850c0ad1db",
+      "issued_at": 1796236684,
+      "nonce": "01faa5e3ca2d35a6a687fa520aba7d74368346775c1f602b14a93dbbd3fdbc61",
+      "request_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+      "response_hash": "cf07ecee00aca3411a23043daeb2ec2f98ecfdd17c323700f279258a8b38736a",
+      "schema": "FAHCE_MACHINE_RESULT_BINDING_V1",
+      "scope": "CONFIDENTIAL_DETERMINISTIC_COMPUTATION"
+    },
+    "maa_token": "eyJhbGciOiJSUzI1NiIsImprdSI6Imh0dHBzOi8vc2hhcmVkZXVzLmV1cy5hdHRlc3QuYXp1cmUubmV0L2NlcnRzIiwia2lkIjoickZsOXhNK2c3VHZYNjN5MGlzZVp0SW4yME1ENVNZQW5HYmxLRmFzYXU4ST0iLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3OTYyNjU0ODQsImlhdCI6MTc5NjIzNjY4NCwiaXNzIjoiaHR0cHM6Ly9zaGFyZWRldXMuZXVzLmF0dGVzdC5henVyZS5uZXQiLCJqdGkiOiIyMTE5NmNjMDE3NzZkMTEzMmIzODU5NzY3MWZmZGFkNDk3Y2QwNWIwYjgwMzIxMTQzYmQxYmE2MTkwZmRjZjU2IiwibmJmIjoxNzk2MjM2Njg0LCJub25jZSI6IjQ1MjAyMzMzOTkxNjg1Njk1OTQiLCJ4LW1zLWF0dGVzdGF0aW9uLXR5cGUiOiJzZXZzbnB2bSIsIngtbXMtY29tcGxpYW5jZS1zdGF0dXMiOiJhenVyZS1jb21wbGlhbnQtdXZtIiwieC1tcy1wb2xpY3ktaGFzaCI6IjlOWTBWblRRLUlpQnJpQnBsVlVwRmJjemNEYUVCVXdzaUZZQXpIdV9nY28iLCJ4LW1zLXJ1bnRpbWUiOnsiZW5naW5lX3ZlcnNpb24iOiJmYWhjZS1waWxvdC1kZXRlcm1pbmlzdGljLXYwLjIuMTQtY29uY29yZGl1bS1jY2QtcmMxIiwiaW5wdXRfaGFzaCI6IjU3YjRmMDAzZmZiOGQxZDI1ZDcyNDA4OGNhMGI5Y2QxYmE3N2UyYmQ2YTJmYjAyZDAwMzVkMTg1MGMwYWQxZGIiLCJpc3N1ZWRfYXQiOjE3OTYyMzY2ODQsIm5vbmNlIjoiMDFmYWE1ZTNjYTJkMzVhNmE2ODdmYTUyMGFiYTdkNzQzNjgzNDY3NzVjMWY2MDJiMTRhOTNkYmJkM2ZkYmM2MSIsInJlcXVlc3RfaWQiOiIxZTEyNjQyYy1hMWEwLTRjZGItYThmZC1iYTFjNzFjNTQ0MDQiLCJyZXNwb25zZV9oYXNoIjoiY2YwN2VjZWUwMGFjYTM0MTFhMjMwNDNkYWViMmVjMmY5OGVjZmRkMTdjMzIzNzAwZjI3OTI1OGE4YjM4NzM2YSIsInNjaGVtYSI6IkZBSENFX01BQ0hJTkVfUkVTVUxUX0JJTkRJTkdfVjEiLCJzY29wZSI6IkNPTkZJREVOVElBTF9ERVRFUk1JTklTVElDX0NPTVBVVEFUSU9OIn0sIngtbXMtc2V2c25wdm0tYXV0aG9ya2V5ZGlnZXN0IjoiMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwIiwieC1tcy1zZXZzbnB2bS1ib290bG9hZGVyLXN2biI6MTAsIngtbXMtc2V2c25wdm0tY2hpcC1mYW1pbHkiOiJHZW5vYSIsIngtbXMtc2V2c25wdm0tY2hpcGlkIjoiMWU3Mjc2MzBhMjFmYmMwNTkyZDVmYThiZjBjZGZhN2NhMjBmMWY4ODA0M2U0MWU3YjQ2NjFjZDRkOWI2MTVkMTU2Y2YyMzcwOWVhYzI0M2EzODNkNzNhOTEyNmY2NDM5YjY3NTA2NWNhYjQyMjMzZWVkYTlkNzY0ZmRhMWU5NWMiLCJ4LW1zLXNldnNucHZtLWNpcGhlcnRleHQtaGlkaW5nLWRyYW0tZW5hYmxlZCI6ZmFsc2UsIngtbXMtc2V2c25wdm0tY3hsLWFsbG93ZWQiOmZhbHNlLCJ4LW1zLXNldnNucHZtLWZhbWlseUlkIjoiMDEwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAiLCJ4LW1zLXNldnNucHZtLWd1ZXN0c3ZuIjoyLCJ4LW1zLXNldnNucHZtLWhvc3RkYXRhIjoiYmM2MTI4NTc5ODg1NzQ1ZDY5MTVjZjM3MGMzMGJiNTdjYzVjNDk0NjJiOWM2NjA0NjA4MjhjM2Y1YTgxYWU0MCIsIngtbXMtc2V2c25wdm0taWRrZXlkaWdlc3QiOiI3NmUxYWE4ZjljNjE4ZWM2OWNjZDcyYjdjMGQzNGFlMzk1ZTBhMmZkZWRkMzUxN2EzMjk0OTc1MDVlYzM3ODhjNDYzY2YwMWY4YjRiOGZkZmQ2NjE3NmM2MjY4ODI3ZGMiLCJ4LW1zLXNldnNucHZtLWltYWdlSWQiOiIwMjAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMCIsIngtbXMtc2V2c25wdm0taXMtZGVidWdnYWJsZSI6ZmFsc2UsIngtbXMtc2V2c25wdm0tbGF1bmNobWVhc3VyZW1lbnQiOiJkYzNmNWE5MzQ0ODkyMzJhOWIxODE4ZjEyYTBhODhkMjMyNGNlZDAwZjhhYjM3MGY0MDQ1MWE3NmI3ODgwYmMzZTIxMTg0OWEwNzM5NjQyZDNkNmMzYjJiNGJmYjk4NjYiLCJ4LW1zLXNldnNucHZtLW1lbS1hZXMyNTYteHRzLXJlcXVpcmVkIjpmYWxzZSwieC1tcy1zZXZzbnB2bS1taWNyb2NvZGUtc3ZuIjo4OCwieC1tcy1zZXZzbnB2bS1taWdyYXRpb24tYWxsb3dlZCI6ZmFsc2UsIngtbXMtc2V2c25wdm0tcGFnZS1zd2FwLWRpc2FibGVkIjpmYWxzZSwieC1tcy1zZXZzbnB2bS1yYXBsLWRpc2FibGVkIjpmYWxzZSwieC1tcy1zZXZzbnB2bS1yZXBvcnRkYXRhIjoiYmU4MDBmN2YwZTBhZDI4NDg2MTEyODJmODgzYWJlNjI1MzQxNDIyMDFjZjhmMDMxNjZjNzRmMmE3YTIzZGZkNDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAiLCJ4LW1zLXNldnNucHZtLXJlcG9ydGlkIjoiM2JkMjZiYTc2NWYzMDg1N2JhNmI5YWQ4YmFjOTdmZGIxNDczZDVhYmVkN2E2MGE3ZTJiMGU3NDlkYWU5OGNjMSIsIngtbXMtc2V2c25wdm0tc2luZ2xlc29ja2V0IjpmYWxzZSwieC1tcy1zZXZzbnB2bS1zbXQtYWxsb3dlZCI6dHJ1ZSwieC1tcy1zZXZzbnB2bS1zbnBmdy1zdm4iOjI3LCJ4LW1zLXNldnNucHZtLXRlZS1zdm4iOjAsIngtbXMtc2V2c25wdm0tdXZtLWVuZG9yc2VtZW50Ijp7IngtbXMtc2V2c25wdm0tZ3Vlc3Rzdm4iOiIxMDQiLCJ4LW1zLXNldnNucHZtLWd1ZXN0c3ZuLWludCI6MTA0LCJ4LW1zLXNldnNucHZtLWxhdW5jaG1lYXN1cmVtZW50IjoiZGMzZjVhOTM0NDg5MjMyYTliMTgxOGYxMmEwYTg4ZDIzMjRjZWQwMGY4YWIzNzBmNDA0NTFhNzZiNzg4MGJjM2UyMTE4NDlhMDczOTY0MmQzZDZjM2IyYjRiZmI5ODY2In0sIngtbXMtc2V2c25wdm0tdXZtLWVuZG9yc2VtZW50LWhlYWRlcnMiOnsiZmVlZCI6IkNvbnRhaW5lclBsYXQtQU1ELVVWTSIsImlzcyI6ImRpZDp4NTA5OjA6c2hhMjU2OklfX2l1TDI1b1hFVkZkVFBfYUJMeF9lVDFSUEhiQ1FfRUNCUWZZWnB0OXM6OmVrdToxLjMuNi4xLjQuMS4zMTEuNzYuNTkuMS4yIn0sIngtbXMtc2V2c25wdm0tdm1wbCI6MCwieC1tcy12ZXIiOiIxLjAifQ.ootmR5cXNPyPdgCQCazk1jm1nfPpprxyyLFdHkKXEfte2Mi0o4EDU2V5UvVdLFrTn_0HnLzPxy1sRBLPdyDrDDRmgM3PeR8PjxJZJuOn_sP5tI6vnbDhkdIvRQvAoThs3Vdx0QDSHUGCiMkPbOyyINfCInoPSEkx52KzhqNXFc3gywduy-ifCBFmqK7XtdAllWo0cfc6IT_8aMRFne009r6dlq2rMwSK398tJDdAUCsEircZgNIqqZxyy0ziQcaDFn09A0uSQcZak3C_V3iTSQmvkhkF3fzXmJIwvegX6s8aUa0CRzlFcdSl5FSkYfPQoTMy2TKtKFi18dfVX-8KMQ",
+    "policy_sha256": "bc6128579885745d6915cf370c30bb57cc5c49462b9c660460828c3f5a81ae40",
+    "schema": "FAHCE_MACHINE_ATTESTATION_V1"
+  },
+  "authority": {
+    "external_verification": "NOT_ESTABLISHED",
+    "integrity_support": "QUARANTINE",
+    "payment_approval": "AUTHORIZED",
+    "permission_to_execute": "NOT_GRANTED"
+  },
+  "billing": {
+    "billable": true,
+    "determination_status": "DETERMINATION_COMPLETE_NEGATIVE",
+    "free_retry": false,
+    "reason": null
+  },
+  "binding": {
+    "actor_id": "ccd-buyer:3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+    "credential_id": "ccd-wallet:3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+    "idempotency_key": "ccd_b0ad3c9f4812349d0d994764898356123f2065f5bb6762c30c4e6fca060d44bc",
+    "nonce": "ccd_b0ad3c9f4812349d0d994764898356123f2065f5bb6762c30c4e6fca060d44bc",
+    "operation_scope": "machine:diagnose",
+    "payment_context_hash": "b0ad3c9f4812349d0d994764898356123f2065f5bb6762c30c4e6fca060d44bc",
+    "tenant_id": "ccd-buyer:3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+    "tenant_model": "PAYMENT_CONTEXT_ISOLATION"
+  },
+  "diagnosis": {
+    "claim_ceiling": "PILOT_DETERMINISTIC_HEURISTIC_ONLY_NO_MODEL_ANALYSIS",
+    "claims": [
+      {
+        "claim": "berlin_synthetic_precipitation_probability_20261117t080000z equals 80 percent.",
+        "evidence_refs": [
+          "ev_berlin_hourly"
+        ],
+        "id": "cl_00",
+        "review": {
+          "code": "CONTRADICTED",
+          "context": {},
+          "locator": {
+            "line": 1,
+            "source": "intake:actual"
+          },
+          "next_action": "Correct or withdraw this exact assertion while preserving the opposing evidence.",
+          "object": "berlin synthetic precipitation probability 20261117t080000z",
+          "reasons": [
+            "quantitative-threshold"
+          ]
+        },
+        "source": "intake:actual",
+        "support": "CONTRADICTED"
+      }
+    ],
+    "contradictions": [
+      {
+        "claim_id": "cl_00",
+        "evidence_refs": [
+          "ev_berlin_hourly"
+        ],
+        "id": "ct_typed_cl_00",
+        "reason": "CONTRADICTION: quantitative-threshold"
+      }
+    ],
+    "evidence_coverage": [
+      {
+        "available_characters": 68,
+        "byte_inspection": "INSPECTED",
+        "inspected_characters": 68,
+        "item_id": "berlin_hourly",
+        "reasons": [],
+        "status": "INSPECTED"
+      }
+    ],
+    "missing_evidence": [
+      "quantitative-threshold: berlin_synthetic_precipitation_probability_20261117t080000z equals 80 percent."
+    ],
+    "missing_evidence_details": [
+      {
+        "claim_id": "cl_00",
+        "family": "claim-evidence-applicability",
+        "requirement": "quantitative-threshold: berlin_synthetic_precipitation_probability_20261117t080000z equals 80 percent.",
+        "scope": "CLAIM"
+      }
+    ],
+    "state": "QUARANTINE"
+  },
+  "evidence_provenance": [
+    {
+      "id": "ev_berlin_hourly",
+      "item_id": "berlin_hourly",
+      "sha256": "6465db0603807d88e9af1971956286c03c312bca39ec7ecbd73c3c593db4acd9",
+      "source_label": "evidence/berlin-synthetic-source-2026-11-17.json @ ff6edb3dbb0d43c2ab05b91a430577963ea14ab2 | /hourly/precipitation_probability/9",
+      "trust": "CALLER_SUPPLIED_NOT_AUTHENTICATED_SOURCE"
+    }
+  ],
+  "execution_state": {
+    "action_classification": [],
+    "action_details": [],
+    "claimed_execution": "NOT_ASSERTED",
+    "notes": "No execution assertion or independently established execution was identified in the reviewable claim set.",
+    "provable_execution": "NOT_PROVEN"
+  },
+  "input_hash": "57b4f003ffb8d1d25d724088ca0b9cd1ba77e2bd6a2fb02d0035d1850c0ad1db",
+  "next_safe_action": {
+    "action": "Quarantine the affected output; collect primary evidence before any repair proposal is accepted.",
+    "reason": "Claim/evidence mismatch detected; a plausible narrative must not stand in for proof."
+  },
+  "operation": "diagnose",
+  "receipt": {
+    "case_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+    "created_at": "2026-12-02T18:38:04.109Z",
+    "engine_version": "fahce-pilot-deterministic-v0.2.14-concordium-ccd-rc1",
+    "hash_scheme": "SHA256_SORTED_JSON_RESULT_WITH_EMPTY_RESULT_HASH_V2",
+    "input_hash": "57b4f003ffb8d1d25d724088ca0b9cd1ba77e2bd6a2fb02d0035d1850c0ad1db",
+    "model": "fahce-pilot-deterministic-v0.2.14-concordium-ccd-rc1",
+    "payment_receipt": null,
+    "payment_status": "AUTHORIZED_PENDING_GATEWAY_SETTLEMENT",
+    "provider": "deterministic",
+    "response_hash": "cf07ecee00aca3411a23043daeb2ec2f98ecfdd17c323700f279258a8b38736a",
+    "response_hash_scheme": "SHA256_SORTED_JSON_RESPONSE_WITHOUT_ATTESTATION_V3",
+    "result_hash": "552bf6ce745ed3642f1e2a7d4d5ad426930cc0610a64c8163c71ee1d9f29041d",
+    "run_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+    "settled_price_atomic_units": null
+  },
+  "repair": null,
+  "request_id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+  "schema": "FAHCE_MACHINE_RESPONSE_V1",
+  "verification": {
+    "external_execution_verified": false,
+    "scope": "bounded deterministic review of supplied input and evidence",
+    "verified": false
+  }
+}

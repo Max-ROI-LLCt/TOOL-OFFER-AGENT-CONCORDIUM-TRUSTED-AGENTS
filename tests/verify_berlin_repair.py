@@ -233,6 +233,7 @@ def main():
     print("Seller reconciliation: OPEN then CLOSED_SERVICE_AMOUNT_REFUNDED | 0 CCD service amount outstanding")
     check_workshop(case["original_invoice"], SIGNED_SHA256, signed_payload)
     subprocess.run(["node", str(RECORD.parent / "seller-onboarding" / "verify.mjs")], check=True)
+    subprocess.run(["node", str(RECORD.parent / "berlin-adverse-diagnose" / "verify.mjs"), "--archived"], check=True)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,66 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "FAHCE Integrity Repair",
+  "description": "Evaluates AI-generated claims against caller-supplied evidence, proposes bounded repairs and verifies revised output. Public MCP provides discovery; paid determinations use x402 REST. Proposed repairs are not executed. Payment does not grant authority to act on customer systems.",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Max ROI LLC (Kingan Logic)",
+    "url": "https://kinganlogic.com"
+  },
+  "services": [
+    {
+      "name": "web",
+      "endpoint": "https://fahce.kinganlogic.com/offers/fahce-testnet-v1"
+    }
+  ],
+  "x-kinganlogic-offer": {
+    "network": "concordium:testnet",
+    "asset": "CCD",
+    "pricing": "Diagnose: 52 Testnet CCD. Repair: 52 Testnet CCD. Verify: 52 Testnet CCD. Repair Bundle: 0, 52 or 134 Testnet CCD according to the quoted tier, with a maximum service charge of 134 Testnet CCD. Network fees are separate.",
+    "url": "https://fahce.kinganlogic.com/offers/fahce-testnet-v1",
+    "payment_status": "SETTLED",
+    "settled_diagnose": {
+      "invoice_id": "03b352b4-d915-4b45-91ac-1be894100b1a",
+      "transaction_hash": "44b51cfb0aa49ca5ecdb751e19f092b970a5bd630301994b3b6c6dfbf0f61068",
+      "block_height": 51310007,
+      "result": "CLEAR_WITH_CEILING",
+      "receipt_sha256": "9b21161e5372adeef7b870df8db2843f832e68e13e2b533f3aa1aa8c9af9f564",
+      "explorer_url": "https://ccdexplorer.io/testnet/transaction/44b51cfb0aa49ca5ecdb751e19f092b970a5bd630301994b3b6c6dfbf0f61068",
+      "agent_registry_consulted": false,
+      "registry_note": "This purchase did not consult the Agent Registry."
+    }
+  },
+  "capabilities": {
+    "extensions": [
+      {
+        "uri": "https://docs.concordium.com/a2a-extensions/concordium-badge/v1",
+        "description": "Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry",
+        "required": false,
+        "params": {
+          "tokenAddress": "ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:JyP9XLiK2kzaUTCXVCeWL",
+          "owner": {
+            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY"
+          },
+          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+          "contracts": {
+            "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0",
+            "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
+          },
+          "verify": "Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.",
+          "verification": {
+            "service": "Concordium Agent Registry",
+            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XLiK2kzaUTCXVCeWL",
+            "mcp": "https://agent-registry-mcp.concordium.com/mcp",
+            "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
+          }
+        }
+      }
+    ]
+  },
+  "registrations": [
+    {
+      "agentId": 1207,
+      "agentRegistry": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0"
+    }
+  ]
+}
