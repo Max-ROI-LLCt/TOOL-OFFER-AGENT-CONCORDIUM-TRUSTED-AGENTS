@@ -1,0 +1,34 @@
+{
+  "schema": "tool-offer.fahce-issuer-status.v1",
+  "source": "FAHCE issuer status report relayed by the Tool Offer operator on 2026-12-05",
+  "network": "Concordium Testnet",
+  "order_id": "TESTNET_PUBLIC_BERLIN_20261117_1794813950",
+  "order_revision_sha256": "b548a8b1a6d84d64ad18d475aac5e4b65e16e2c22f8c379cb668582d0c35a41f",
+  "evaluation_request_sha256": "ebb60a9bed876fb4b38781ceea48fb4cb8cc4a934e9a21f56eac6b1f040ab144",
+  "evaluation_input_sha256": "45e171c2fface08c34867d737c729ef6f6ff69396571f584be3ec3260f3b5979",
+  "renewed_seller_terms": {
+    "issuer_verification": "INDEPENDENTLY_VERIFIED",
+    "seller_message_sha256": "657077da34b31f2330d7cab73075c35570975d1808f8c5b374a887c03653959c"
+  },
+  "status": "BLOCKED_BEFORE_EVALUATION",
+  "enrollment": {
+    "registry_id": 1206,
+    "completed_intake_received": false,
+    "initial_transfer": "Private operator-to-operator transfer",
+    "authenticated_machine_upload_available": false,
+    "accepted_grant": false,
+    "live_evaluator_binding": false,
+    "decision_signer_released": false
+  },
+  "matching_request": {"evaluated": false, "signed_decision": null},
+  "one_field_control": {"evaluated": false, "signed_decision": null},
+  "issuer_ledger_for_this_request": {"orders": 0, "invoices": 0, "payments": 0, "transactions": 0, "dispatches": 0},
+  "seller_report_price_microccd": 1000000,
+  "buyer_seller_allowance_cap_microccd": 7720000,
+  "candidate_evaluator_tariff_microccd": 52000000,
+  "candidate_tariff_authorized_by_allowance": false,
+  "payment_enabled": false,
+  "dispatch_enabled": false,
+  "original_job": {"id": "078df337-6456-4c30-98ed-29cae81bfa20", "status": "dispatch_uncertain_do_not_resubmit", "replayed": false},
+  "next_milestone": "After enrollment, Tool Offer requests a hosted pre-dispatch decision for this order and verifies the issuer signature and request bindings itself."
+}
