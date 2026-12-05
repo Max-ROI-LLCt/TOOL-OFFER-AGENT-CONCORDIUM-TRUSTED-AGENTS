@@ -1,0 +1,25 @@
+{
+  "schema": "tool-offer.berlin-rc2-issuer-confirmation.v1",
+  "source": "FAHCE independent verification as relayed by the operator on 2026-12-05",
+  "order_id": "TESTNET_PUBLIC_BERLIN_20261117_1794813950",
+  "machine_request_id": "dc2c416b-9975-4ff4-b641-50af62c5d1e5",
+  "signatures_verified": 2,
+  "deployed_revisions_matched": 4,
+  "accepted_grant_matched": true,
+  "published_trust_matched": true,
+  "signer_public_key_matched": true,
+  "ledger": {
+    "decisions": 2,
+    "execution_orders": 0,
+    "invoices": 0,
+    "payments": 0,
+    "transactions": 0,
+    "dispatches": 0
+  },
+  "finalized_blocks": [
+    51723106,
+    51724728
+  ],
+  "payer_and_seller_balances_and_nonces_unchanged": true,
+  "pre_dispatch_fee_microccd": "0"
+}
