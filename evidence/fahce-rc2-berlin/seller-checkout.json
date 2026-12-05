@@ -1,0 +1,56 @@
+{
+  "opened": {
+    "schema": "tool-offer.hosted-report-checkout.v1",
+    "order_id": "TESTNET_PUBLIC_BERLIN_20261117_1794813950",
+    "attempt_id": "cff9c5a6-6615-4ab4-8dc2-5f67bc11902f",
+    "review_url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/berlin-report-checkout/eligibility.json",
+    "eligibility_sha256": "40ce036040d4980ec4e324cfb4f9bbd0fd7510cbcea4c2678071dd4c96ac4c06",
+    "status": "BLOCKED_BEFORE_NATIVE_CONFIRMATION",
+    "source_use_status": "SOURCE_ENTITLEMENT_EXPIRED",
+    "seller_terms_message_sha256": "657077da34b31f2330d7cab73075c35570975d1808f8c5b374a887c03653959c",
+    "order_revision_sha256": "b548a8b1a6d84d64ad18d475aac5e4b65e16e2c22f8c379cb668582d0c35a41f",
+    "seller_quote_sha256": "ab37181c82b2980156d1e65cf1da50b283c0a446921fafb4471e039719eea478",
+    "seller_quote_utf8": "{\"x402Version\":2,\"error\":\"Payment required after exact approvals; discovery is not authorization\",\"resource\":{\"url\":\"https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1\",\"description\":\"PUBLIC_SYNTHETIC_REPORT_V1\",\"mimeType\":\"application/json\"},\"accepts\":[{\"scheme\":\"tool-offer-concordium-finalized-v1\",\"network\":\"concordium:testnet\",\"asset\":\"CCD\",\"amount\":\"1000000\",\"payTo\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"maxTimeoutSeconds\":900}],\"extensions\":{\"tool_offer_report\":{\"schema\":\"TOOL_OFFER_REPORT_CHALLENGE_V1\",\"binding\":{\"schema\":\"TOOL_OFFER_REPORT_CHALLENGE_REQUEST_V1\",\"order_id\":\"TESTNET_PUBLIC_BERLIN_20261117_1794813950\",\"order_sha256\":\"32cfd4eac2e81dde77614539e3054ac483be38e27c5c61c86291f52169c57fd2\",\"input_sha256\":\"0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8\",\"base_terms_sha256\":\"daee761746c53de14998ab2675ef186ae862d8e61d3eccba2e92270949f24d58\",\"requested_at\":1796510120,\"expires_at\":1796511020},\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"service\":\"PUBLIC_SYNTHETIC_REPORT_V1\",\"offer_url\":\"https://tooloffer.kinganlogic.com/offers/public-synthetic-report.json\",\"offer_version\":\"1\",\"issued_at\":1796510120,\"expires_at\":1796511020,\"protocol\":\"EXPERIMENTAL_LOCAL_FINALIZED_NATIVE_TRANSFER_ADAPTER\",\"standard_x402_payment_payload_supported\":false,\"public_http_payment_submission_supported\":false}}}",
+    "issued_at": 1796510120,
+    "expires_at": 1796511020,
+    "native_signature_requested": false,
+    "payment_authorized": false,
+    "transaction_hash": null,
+    "dispatch_authorized": false
+  },
+  "recovered_identically_via_mcp": true,
+  "signed_out_match": true,
+  "observations": [
+    {
+      "url": "https://tooloffer.kinganlogic.com/oauth/token",
+      "method": "POST",
+      "description": "OAuth machine access",
+      "http": 200,
+      "read_utc": "2026-12-05T22:35:20.174Z"
+    },
+    {
+      "url": "https://tooloffer.kinganlogic.com/api/machine/review_report_checkout",
+      "method": "POST",
+      "description": "Open authorized unpaid report checkout",
+      "http": 200,
+      "read_utc": "2026-12-05T22:35:20.399Z",
+      "response_sha256": "65a97ec64fed2698d505be3adb195725ec04fc5a9f0f17e6b757794bf2dceed0"
+    },
+    {
+      "url": "https://tooloffer.kinganlogic.com/mcp",
+      "method": "POST",
+      "description": "review_report_checkout recover",
+      "http": 200,
+      "read_utc": "2026-12-05T22:35:20.479Z",
+      "response_sha256": "df8ffde5d93c6e77515056d8a51b7c6d94beff004e543e7da7512be5440e536d"
+    },
+    {
+      "url": "https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1/checkouts/cff9c5a6-6615-4ab4-8dc2-5f67bc11902f",
+      "method": "GET",
+      "description": "Signed-out checkout",
+      "http": 200,
+      "read_utc": "2026-12-05T22:35:20.519Z",
+      "response_sha256": "65a97ec64fed2698d505be3adb195725ec04fc5a9f0f17e6b757794bf2dceed0"
+    }
+  ]
+}

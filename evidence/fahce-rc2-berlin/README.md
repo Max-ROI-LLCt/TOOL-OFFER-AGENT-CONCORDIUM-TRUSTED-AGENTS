@@ -25,3 +25,10 @@ Tool Offer recovered the retained `fahce_exact_request` from its durable Berlin 
 Run `node verify.mjs` from this directory for offline verification using Node.js built-ins. The verifier uses the Ed25519 public key pinned by the checksum-verified operator and confirmed by hosted terms. It checks each compact JWS, the two mandates, their request and trust bindings, and byte equality across REST and MCP. The evidence includes the finalized block hashes and timestamped readbacks. [Signed decisions and readbacks](decisions.json) · [Offline verifier](verify.mjs)
 
 FAHCE independently checked both decisions against its Testnet ledger. The operator relayed two decisions, four matching deployed revisions, and zero execution orders, invoices, payments, transactions or dispatches. FAHCE checked payer and seller balances and nonces across finalized blocks 51,723,106 and 51,724,728. The buyer view links the retained signatures and the earlier blocked attempt. [Issuer confirmation](issuer-confirmation.json) · [Buyer order](https://tooloffer.kinganlogic.com/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950)
+
+
+## Fresh seller checkout
+
+Tool Offer opened a separate, unpaid attempt for the 1 CCD report through the authenticated machine entrance. The seller challenge binds order `TESTNET_PUBLIC_BERLIN_20261117_1794813950`, its source, renewed seller terms and Testnet recipient. MCP and the signed-out buyer URL returned the same checkout. The estimate at finalized height 51,725,379 was 5.263005 CCD in network fees. The seller allowance had 7.72 CCD available. [Hosted checkout receipt](https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1/checkouts/cff9c5a6-6615-4ab4-8dc2-5f67bc11902f) · [Captured REST and MCP readback](seller-checkout.json)
+
+The checkout stopped at the expired source-use grant before requesting a native transfer. Tool Offer staged a prospective source-use permission for the seller wallet. This attempt has no settlement, seller delivery or buyer acceptance at the time of capture. [Buyer order and current authorization steps](https://tooloffer.kinganlogic.com/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950)
