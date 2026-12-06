@@ -1,5 +1,7 @@
 # Tool Offer machine entrance: operator workflow
 
+**Customer-specific Testnet authority.** Discover `review_report_checkout` with MCP `tools/list`. Authenticated REST and MCP clients use `customer_review`, `customer_authorize` and `customer_status` with their own registered account. A verified conditional instruction leaves external settlement closed. Order 863A used specific demonstration funding and separate machine signing operations. [863A case and verifier](../evidence/facilitator-863a/README.md)
+
 **December Testnet Diagnose.** [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
 
 **Reusable native report purchase.** The authenticated machine interface admitted a new business order with its own x402 v2 seller quote. The buyer separately funded its 52 CCD evaluation and 1 CCD report on Concordium Testnet. The recorded operator intervention used the original request, mandate and finalized evaluator transfer. Run `node evidence/native-commercial-8da4/verify.mjs --live` from the repository root. [Public machine record](../evidence/native-commercial-8da4/purchase.json) · [Native commerce walkthrough](../docs/BERLIN-DEMO.md)

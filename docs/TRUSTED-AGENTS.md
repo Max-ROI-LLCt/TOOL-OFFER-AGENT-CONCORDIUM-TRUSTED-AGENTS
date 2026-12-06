@@ -1,5 +1,9 @@
 # Trusted Agents: what judges can verify
 
+## Verify the facilitator-settled milestone · 863A
+
+Start with the two Concordium registry checks and finalized payments. Follow the 52 CCD independent FAHCE invoice and the 1 CCD x402 seller transfer through signed fulfillment, ten buyer checks and issuer reconciliation. The buyer stayed 0.313700 CCD inside the authorized ceiling. The walkthrough below preserves the earlier native purchases and historical repair exercises. [863A case and public verification command](../evidence/facilitator-863a/README.md)
+
 ## December 6 reusable commercial release and second settlement
 
 The first Berlin purchase used checkout-specific admission. The reusable commercial release subsequently admitted a fresh seller quote and a distinct business order through authenticated MCP. Authenticated REST recovered that same checkout. One seller fulfillment passed all ten programmatic buyer acceptance checks at 09:04:05 UTC. The second purchase required operator-assisted Diagnose recovery and does not establish fully unattended execution. Both purchases used distinct buyer and seller accounts under common ownership. The product was a synthetic demonstration report.
@@ -133,7 +137,7 @@ The terminal should show HTTP 200 for `GET /checkout/{id}/api/status` and both `
 
 On **December 2, 2026**, FAHCE recorded owner-sponsored Testnet Diagnose invoice `3c31fe11-03e8-468f-bec5-f7a775b640b3` as **PAID**. The buyer transferred **52 CCD** with **zero network fee**. The owner sponsor paid **5.576501 CCD**. The transfer finalized in block **51,574,856**. The original Diagnose input matched the signed response, which returned **`CLEAR_WITH_CEILING`**. [Finalized transfer](https://ccdexplorer.io/testnet/transaction/a16d59f7455ef0e4d96c5a18423f36885b6a05f84a6fb3b9cc049fd86487fa14) · [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
 
-Authorized machine callers use `POST /v1/checkouts` or `prepare_sponsored_diagnose(request, checkout_key, buyer=address)` and deliver the private link to the buyer. Reuse the same key and request for same-invoice recovery. The buyer ending **Pbgt6n** confirms their account in the Concordium extension and approves the invoice in their wallet. The optional Agentverse **Testnet link** reply uses that same checkout. New Testnet reviews and claims are open December 1–31, 2026 UTC. The exclusive cutoff is January 1, 2027 at 00:00 UTC. Existing invoices remain recoverable.
+**Historical December 2 interface.** The enrolled Diagnose pilot used a private buyer link, an owner sponsor and an explicitly selected Testnet payer. The earlier hosted invitation names the demonstration account. Current external customers use their own registered account through authenticated report review and conditional authorization. External paid fulfillment remains closed. [Current customer access and historical settlement](../evidence/facilitator-863a/README.md)
 
 The machine bridge supports the Concordium Trusted Agents Hackathon and deeper Concordium integration across Kingan Logic services. The November 26 facilitator-backed invoice remains a separate historical purchase. [December evidence file](../evidence/concordium-testnet-diagnose-2026-12-02.json)
 

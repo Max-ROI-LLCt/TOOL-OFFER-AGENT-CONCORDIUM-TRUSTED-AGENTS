@@ -1,5 +1,15 @@
 # Tool Offer Agent — public judging snapshot
 
+## Verify the latest completed purchase · 863A
+
+One commercial authorization, two finalized transfers and one machine-accepted delivery. Read the case for the exact consent, FAHCE’s independent computation and reconciliation, then check the two agent identities and both payments from a clean checkout. The command requires only Python 3 and public network access. [863A evidence and limitations](evidence/facilitator-863a/README.md)
+
+```sh
+python3 evidence/facilitator-863a/verify.py
+```
+
+The buyer spent 58.686300 CCD against 59 CCD. The facilitator sponsored 6.724023 CCD on the report transfer. The earlier two completed purchases below used native settlement for the report.
+
 **Reproduce the second purchase evidence check.** The verifier checks the x402 quote, invoice memo, seller signature, both delivered artifacts, 48 readings and both finalized transfers. Remove `--live` for offline verification. [Machine record](evidence/native-commercial-8da4/purchase.json) · [Seller quote](evidence/native-commercial-8da4/seller-quote.json) · [Verifier](evidence/native-commercial-8da4/verify.mjs)
 
 ```sh
@@ -8,7 +18,7 @@ node evidence/native-commercial-8da4/verify.mjs --live
 
 The buyer spent 63.980442 Testnet CCD, including 10.980442 CCD in network fees. [52 CCD evaluator transfer](https://ccdexplorer.io/testnet/transaction/75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0) · [1 CCD seller transfer](https://ccdexplorer.io/testnet/transaction/113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9)
 
-## Compare the two completed purchases
+## Compare the two earlier native purchases
 
 | Purchase | Evaluator | Seller | Total buyer debit | Portable root (SHA-256) |
 | --- | --- | --- | ---: | --- |

@@ -1,5 +1,9 @@
 # Berlin Testnet demonstration · 3 minutes
 
+## Verify the facilitator-settled milestone · 863A
+
+Start with the two Concordium registry checks and finalized payments. Follow the 52 CCD independent FAHCE invoice and the 1 CCD x402 seller transfer through signed fulfillment, ten buyer checks and issuer reconciliation. The buyer stayed 0.313700 CCD inside the authorized ceiling. The walkthrough below preserves the earlier native purchases and historical repair exercises. [863A case and public verification command](../evidence/facilitator-863a/README.md)
+
 ## Follow the second purchase
 
 1. Open the seller quote and match its new order ID and source digest to the purchase. [Machine record](../evidence/native-commercial-8da4/purchase.json) · [Seller quote](../evidence/native-commercial-8da4/seller-quote.json) · [Verifier](../evidence/native-commercial-8da4/verify.mjs)

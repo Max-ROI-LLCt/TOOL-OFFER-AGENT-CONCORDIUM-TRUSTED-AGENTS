@@ -1,5 +1,7 @@
 # From an ASI:One offer to a buyer-authorized service result
 
+**863A settlement.** The native evaluator transfer paid 52 CCD. The later 1 CCD seller transaction used Concordium x402 v2 exact, with the facilitator contributing its signature and paying 6.724023 CCD in network fees. [863A case and verifier](../evidence/facilitator-863a/README.md)
+
 **Reusable native report checkout.** The second checkout expressed its seller terms in an x402 v2 quote using `tool-offer-concordium-finalized-v1`. Both payments settled through native Concordium transfers. No x402 facilitator participated. The existing enrolled private caller reached FAHCE through `FAHCE_RC2_COMMERCIAL`. The signed package bound the order, exact request, payer, tariff, invoice and workload policy. [Machine record](../evidence/native-commercial-8da4/purchase.json) · [Seller quote](../evidence/native-commercial-8da4/seller-quote.json) · [Verifier](../evidence/native-commercial-8da4/verify.mjs)
 
 **December Testnet Diagnose.** [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
