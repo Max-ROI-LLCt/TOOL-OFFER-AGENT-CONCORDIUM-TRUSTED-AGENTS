@@ -1,4 +1,19 @@
-# Hosted FAHCE RC2 decisions for the unpaid Berlin report
+# Berlin report · hosted FAHCE controls and completed purchase
+
+## Generation 3 verification
+
+The buyer paid 52 CCD for authenticated Diagnose and 1 CCD for the archived synthetic report. The buyer accepted delivery on December 6 at 04:50:11 UTC. Use Node.js 22.12+ from the repository root. [Settlement and acceptance walkthrough](../../docs/TRUSTED-AGENTS.md#december-6-berlin-commercial-settlement) · [Public machine record](generation-3.json)
+
+```sh
+node evidence/fahce-rc2-berlin/verify-generation-3.mjs
+node evidence/fahce-rc2-berlin/verify-generation-3.mjs --live
+```
+
+Both commands recompute the canonical invoice hash in the evaluator memo, total the two buyer debits and verify the seller’s exact UTF-8 delivery signature using the published Testnet account credential. They hash the delivered report and source and compare the start-of-interval temperature and end-of-interval precipitation readings for each of the 24 intervals. The second command also reads both finalized transfer records directly from the Concordium Testnet wallet proxy. [Verifier](verify-generation-3.mjs) · [Seller credential](../seller-onboarding/evidence.json) · [Delivered report](archived-report.json) · [Original source](../berlin-synthetic-source-2026-11-17.json)
+
+The machine record publishes the original buyer check IDs and timestamps, the authenticated receipt identifiers, and FAHCE’s independent reconciliation as relayed by the project owner. Recomputing the full portable root and re-verifying the original attestation require the private evidence package. Tool Offer checked all archive members and read back its private copy byte for byte. Original ZIP SHA-256 is `8b058106f97ee19a76556246f4efdbf5cd7cd94ae2f7d34176eaf44bacbe545c`. [Generation 3 record](generation-3.json)
+
+## December 5 hosted controls
 
 FAHCE signed two pre-dispatch decisions on Concordium Testnet on December 5, 2026, for order `TESTNET_PUBLIC_BERLIN_20261117_1794813950`. Tool Offer submitted both controls through its OAuth REST entrance under machine request `dc2c416b-9975-4ff4-b641-50af62c5d1e5`. The mandates differed only in the requested amount.
 
@@ -27,10 +42,10 @@ Run `node verify.mjs` from this directory for offline verification using Node.js
 FAHCE independently checked both decisions against its Testnet ledger. The operator relayed two decisions, four matching deployed revisions, and zero execution orders, invoices, payments, transactions or dispatches. FAHCE checked payer and seller balances and nonces across finalized blocks 51,723,106 and 51,724,728. The buyer view links the retained signatures and the earlier blocked attempt. [Issuer confirmation](issuer-confirmation.json) · [Buyer order](https://tooloffer.kinganlogic.com/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950)
 
 
-## Fresh seller checkout
+## December 5 seller checkout
 
 Tool Offer opened a separate, unpaid attempt for the 1 CCD report through the authenticated machine entrance. The seller challenge binds order `TESTNET_PUBLIC_BERLIN_20261117_1794813950`, its source, renewed seller terms and Testnet recipient. MCP and the signed-out buyer URL returned the same checkout. The estimate at finalized height 51,725,379 was 5.263005 CCD in network fees. The seller allowance had 7.72 CCD available. [Hosted checkout receipt](https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1/checkouts/cff9c5a6-6615-4ab4-8dc2-5f67bc11902f) · [Captured REST and MCP readback](seller-checkout.json)
 
 The opening receipt records the expired November source grant. The seller subsequently signed permission for the retained source and this checkout. Tool Offer verified that signature against the finalized Testnet account and matched the retained bytes to the signed SHA-256. The renewed grant expires December 6 at 18:43:33 UTC.
 
-The subsequent unpaid 1 CCD quote carried a 5.268721 CCD network fee estimate, for an estimated total of 6.268721 CCD. The revocable seller-only allowance had 7.72 CCD available. A transfer still requires an approved buyer execution policy and fresh, authenticated computation for the exact checkout. The 52 CCD Diagnose has no separate spending mandate. The current RC2 checkout adapter returns an unsigned review. It has no live native dispatch action for the payer. The purchase has no native transaction, paid delivery or acceptance. [Verified checkout observation](purchase-progress.json) · [Hosted checkout status](https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1/checkouts/cff9c5a6-6615-4ab4-8dc2-5f67bc11902f/status) · [Buyer order and current authorization steps](https://tooloffer.kinganlogic.com/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950)
+The subsequent unpaid 1 CCD quote carried a 5.268721 CCD network fee estimate, for an estimated total of 6.268721 CCD. The revocable seller-only allowance had 7.72 CCD available. At that checkpoint a transfer still required an approved buyer execution policy and fresh, authenticated computation for the exact checkout. The 52 CCD Diagnose still needed its own spending mandate. The adapter returned an unsigned review. At that time the checkout had recorded zero native transfers, deliveries and acceptances. [Verified checkout observation](purchase-progress.json) · [Hosted checkout status](https://tooloffer.kinganlogic.com/api/reports/public-synthetic-v1/checkouts/cff9c5a6-6615-4ab4-8dc2-5f67bc11902f/status) · [Historical buyer order](https://tooloffer.kinganlogic.com/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950)
