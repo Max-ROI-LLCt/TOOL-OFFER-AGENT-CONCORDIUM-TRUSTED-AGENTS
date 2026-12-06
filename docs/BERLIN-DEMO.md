@@ -1,5 +1,17 @@
 # Berlin Testnet demonstration · 3 minutes
 
+## Follow the second purchase
+
+1. Open the seller quote and match its new order ID and source digest to the purchase. [Machine record](../evidence/native-commercial-8da4/purchase.json) · [Seller quote](../evidence/native-commercial-8da4/seller-quote.json) · [Verifier](../evidence/native-commercial-8da4/verify.mjs)
+2. Follow the canonical evaluator invoice hash into the 52 CCD transfer memo. Match the other transfer to the seller-signed delivery message. [52 CCD evaluator transfer](https://ccdexplorer.io/testnet/transaction/75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0) · [1 CCD seller transfer](https://ccdexplorer.io/testnet/transaction/113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9)
+3. Run the verifier from the repository root. Check the 24 hourly intervals and the buyer’s A01–A10 acceptance.
+
+```sh
+node evidence/native-commercial-8da4/verify.mjs --live
+```
+
+The evaluator payment finalized at 08:59:58.604 UTC. At 09:02:02 the issuer still reported ISSUED, with empty settlement and dispatch fields. An operator invoked same-order Diagnose at 09:03:08.906 using the original signed mandate, request and finalized transfer. FAHCE recorded one paid claim at 09:03:14 and retained the response at 09:03:15. Automatic recovery subsequently returned byte-identical receipt and evidence. The original caller failure remains undetermined. A separate HTTP 409, a nonzero caller exit and a denied telemetry query do not identify its cause.
+
 | Time | Screen and narration |
 | --- | --- |
 | 0:00–0:25 | Open the [Diagnose buyer page](https://tooloffer.kinganlogic.com/evidence/orders/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404). Show claim `cl_00` at 80% against 8% at index 9. The buyer needs to decide whether this delivery is safe to use. |

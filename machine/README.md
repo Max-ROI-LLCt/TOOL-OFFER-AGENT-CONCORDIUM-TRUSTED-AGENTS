@@ -2,6 +2,8 @@
 
 **December Testnet Diagnose.** [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
 
+**Reusable native report purchase.** The authenticated machine interface admitted a new business order with its own x402 v2 seller quote. The buyer separately funded its 52 CCD evaluation and 1 CCD report on Concordium Testnet. The recorded operator intervention used the original request, mandate and finalized evaluator transfer. Run `node evidence/native-commercial-8da4/verify.mjs --live` from the repository root. [Public machine record](../evidence/native-commercial-8da4/purchase.json) · [Native commerce walkthrough](../docs/BERLIN-DEMO.md)
+
 <!-- tool-offer-discovery:start -->
 ## For machines
 

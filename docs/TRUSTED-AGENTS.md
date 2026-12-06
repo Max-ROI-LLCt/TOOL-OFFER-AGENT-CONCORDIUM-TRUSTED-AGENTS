@@ -1,5 +1,17 @@
 # Trusted Agents: what judges can verify
 
+## December 6 reusable commercial release and second settlement
+
+The first Berlin purchase used checkout-specific admission. The reusable commercial release subsequently admitted a fresh seller quote and a distinct business order through authenticated MCP. Authenticated REST recovered that same checkout. One seller fulfillment passed all ten programmatic buyer acceptance checks at 09:04:05 UTC. The second purchase required operator-assisted Diagnose recovery and does not establish fully unattended execution. Both purchases used distinct buyer and seller accounts under common ownership. The product was a synthetic demonstration report.
+
+The second checkout expressed its seller terms in an x402 v2 quote using `tool-offer-concordium-finalized-v1`. Both payments settled through native Concordium transfers. No x402 facilitator participated. The buyer spent 63.980442 Testnet CCD, including 10.980442 CCD in network fees. [52 CCD evaluator transfer](https://ccdexplorer.io/testnet/transaction/75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0) · [1 CCD seller transfer](https://ccdexplorer.io/testnet/transaction/113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9)
+
+FAHCE returned `CLEAR_WITH_CEILING` for 48 of 48 readings, with zero contradictions and zero missing evidence. Its authenticated bounded deterministic computation carried the ceiling `PILOT_DETERMINISTIC_HEURISTIC_ONLY_NO_MODEL_ANALYSIS`. [Machine record](../evidence/native-commercial-8da4/purchase.json) · [Seller quote](../evidence/native-commercial-8da4/seller-quote.json) · [Verifier](../evidence/native-commercial-8da4/verify.mjs)
+
+The evaluator payment finalized at 08:59:58.604 UTC. At 09:02:02 the issuer still reported ISSUED, with empty settlement and dispatch fields. An operator invoked same-order Diagnose at 09:03:08.906 using the original signed mandate, request and finalized transfer. FAHCE recorded one paid claim at 09:03:14 and retained the response at 09:03:15. Automatic recovery subsequently returned byte-identical receipt and evidence. The original caller failure remains undetermined. A separate HTTP 409, a nonzero caller exit and a denied telemetry query do not identify its cause.
+
+Tool Offer subsequently tested machine-driven recovery with non-spending fixtures. The tests exercised interrupted dispatch, simultaneous retries, reload, lost response, expired authority, mismatched evidence and changed payment references. The 8DA4 purchase remains the operator-assisted run described above.
+
 ## December 6 Berlin commercial settlement
 
 **The buyer accepted the archived synthetic Berlin demonstration report at 04:50:11 UTC.** This live Concordium Testnet checkout used the owner’s personal buyer and company seller accounts. The synthetic source and the report retain their November timestamps. Both wallets signed an archived-copy rider for this attempt. It applies the source-age test at historical generation and uses the actual December delivery and acceptance times. Original terms continue to govern earlier orders. [Public result](../evidence/fahce-rc2-berlin/generation-3.json) · [Delivered bytes](../evidence/fahce-rc2-berlin/archived-report.json)

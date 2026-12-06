@@ -1,6 +1,23 @@
 # Tool Offer Agent — public judging snapshot
 
-**Start with the completed Berlin purchase.** Two native Testnet transfers funded one archived synthetic report and its authenticated evaluation. The buyer used a personal account and the seller used a company account under the same owner. From the repository root, run `node evidence/fahce-rc2-berlin/verify-generation-3.mjs --live` with Node.js 22.12+. It checks the finalized 52 CCD and 1 CCD payments, the invoice memo, the seller’s signature and all 48 readings. [Purchase and acceptance](docs/TRUSTED-AGENTS.md#december-6-berlin-commercial-settlement) · [Three-minute judge demo](docs/BERLIN-DEMO.md) · [Machine record](evidence/fahce-rc2-berlin/generation-3.json)
+**Reproduce the second purchase evidence check.** The verifier checks the x402 quote, invoice memo, seller signature, both delivered artifacts, 48 readings and both finalized transfers. Remove `--live` for offline verification. [Machine record](evidence/native-commercial-8da4/purchase.json) · [Seller quote](evidence/native-commercial-8da4/seller-quote.json) · [Verifier](evidence/native-commercial-8da4/verify.mjs)
+
+```sh
+node evidence/native-commercial-8da4/verify.mjs --live
+```
+
+The buyer spent 63.980442 Testnet CCD, including 10.980442 CCD in network fees. [52 CCD evaluator transfer](https://ccdexplorer.io/testnet/transaction/75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0) · [1 CCD seller transfer](https://ccdexplorer.io/testnet/transaction/113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9)
+
+## Compare the two completed purchases
+
+| Purchase | Evaluator | Seller | Total buyer debit | Portable root (SHA-256) |
+| --- | --- | --- | ---: | --- |
+| Checkout-specific Berlin generation 3 | [52 CCD](https://ccdexplorer.io/testnet/transaction/6d47abde1f759791a9814a2aeb4de44a6179f106d78032ade2b754435a2278d3) | [1 CCD](https://ccdexplorer.io/testnet/transaction/570612433d8f8467e55d6299013da263ca47ba5564e222b756538dc2ceaf9f03) | 63.914284 CCD | `71eef951de595faf15347a440dbd930028eb6ac6ed0de237c9e23987462ff7c7` |
+| Reusable release, new 8DA4 order | [52 CCD](https://ccdexplorer.io/testnet/transaction/75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0) | [1 CCD](https://ccdexplorer.io/testnet/transaction/113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9) | 63.980442 CCD | `225fb6f4dd31e5bf81d729140b3d0863cc174651c93a8de6b8c216be1f4ad8ae` |
+
+Tool Offer #1206 and FAHCE #1207 are registered on Concordium Testnet. Both orders used the same pair of distinct accounts under common ownership. Each purchase produced an authenticated evaluation, seller-signed delivery and programmatic buyer acceptance. The first used checkout-specific admission. The second used the reusable release and required operator-assisted Diagnose recovery. [Tool Offer registration](https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XKcq6jVeeKxnfj2Rk) · [FAHCE registration](https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XLiK2kzaUTCXVCeWL)
+
+**Archived Berlin generation 3.** Two native Testnet transfers funded one archived synthetic report and its authenticated evaluation. The buyer used a personal account and the seller used a company account under the same owner. From the repository root, run `node evidence/fahce-rc2-berlin/verify-generation-3.mjs --live` with Node.js 22.12+. It checks the finalized 52 CCD and 1 CCD payments, the invoice memo, the seller’s signature and all 48 readings. [Purchase and acceptance](docs/TRUSTED-AGENTS.md#december-6-berlin-commercial-settlement) · [Three-minute judge demo](docs/BERLIN-DEMO.md) · [Machine record](evidence/fahce-rc2-berlin/generation-3.json)
 
 In the earlier adverse case, the buyer paid for a Berlin diagnosis of a report that claimed **80%** where the source said **8%**. Start at Tool Offer to inspect who authorized the unpaid seller offer. Then follow the separate paid Diagnose and Repair invoices through quarantine, refund, a one-claim correction and Workshop rollback. [Buyer index](https://tooloffer.kinganlogic.com/evidence/orders/) · [Machine index](https://tooloffer.kinganlogic.com/evidence/orders/index.json) · [Judge walkthrough](docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer)
 

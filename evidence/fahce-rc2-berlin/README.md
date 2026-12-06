@@ -1,5 +1,7 @@
 # Berlin report · hosted FAHCE controls and completed purchase
 
+The files in this directory document the earlier checkout-specific purchase. A subsequent order completed under the reusable release with its own quote, invoice, transfers and receipt. [Machine record](../native-commercial-8da4/purchase.json) · [Seller quote](../native-commercial-8da4/seller-quote.json) · [Verifier](../native-commercial-8da4/verify.mjs)
+
 ## Generation 3 verification
 
 The buyer paid 52 CCD for authenticated Diagnose and 1 CCD for the archived synthetic report. The buyer accepted delivery on December 6 at 04:50:11 UTC. Use Node.js 22.12+ from the repository root. [Settlement and acceptance walkthrough](../../docs/TRUSTED-AGENTS.md#december-6-berlin-commercial-settlement) · [Public machine record](generation-3.json)

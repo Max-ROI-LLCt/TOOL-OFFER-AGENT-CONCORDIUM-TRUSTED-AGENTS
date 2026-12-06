@@ -1,0 +1,230 @@
+{
+  "schema": "TOOL_OFFER_NATIVE_COMMERCIAL_PURCHASE_V1",
+  "order": "TESTNET_PUBLIC_BERLIN_20261207_1796547336_8da46977-9122-41a8-ac18-23e620c0c1ed",
+  "checkout": "8da46977-9122-41a8-ac18-23e620c0c1ed",
+  "network": "concordium:testnet",
+  "state": "DELIVERY_ACCEPTED",
+  "ownership": "Distinct buyer and seller accounts under common ownership",
+  "product": "Synthetic demonstration report",
+  "seller_quote_sha256": "231cf2762805163388c75a191339244bebe2c5cf59cd462ea527e1b0639d73d6",
+  "settlement": {
+    "unit": "microCCD",
+    "rail": "native Concordium transfers",
+    "facilitator_used": false,
+    "payments": {
+      "evaluator": {
+        "block_time_utc": "2026-12-06T08:59:58.604Z",
+        "reported_finalized_block_height": 51744217,
+        "ccdexplorer": "https://ccdexplorer.io/testnet/transaction/75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0",
+        "public_finality": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0",
+        "wallet_proxy_record": {
+          "amount": "52000000",
+          "blockHashes": [
+            "571d33bdb8f7d4a6ec988be303fadf1b3e7cd43e10ea2e923c2d84a5213b7c48"
+          ],
+          "cost": "5680633",
+          "memo": "5820bdbb6706b545bd0416c70885e5be55a8547beb72dbe3366a30cdf5ed321a46a1",
+          "outcome": "success",
+          "sender": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+          "status": "finalized",
+          "to": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+          "transactionHash": "75baf3704d26639555465a7257d48b45f83b85bda42c0732ce9230011891f9c0"
+        }
+      },
+      "seller": {
+        "block_time_utc": "2026-12-06T09:03:46.604Z",
+        "reported_finalized_block_height": 51744331,
+        "ccdexplorer": "https://ccdexplorer.io/testnet/transaction/113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9",
+        "public_finality": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9",
+        "wallet_proxy_record": {
+          "amount": "1000000",
+          "blockHashes": [
+            "abb13599b3a08b4b60b066707937b1488790fa155c22dfe665a5e54d0e07a006"
+          ],
+          "cost": "5299809",
+          "outcome": "success",
+          "sender": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+          "status": "finalized",
+          "to": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+          "transactionHash": "113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9"
+        }
+      }
+    },
+    "principal": "53000000",
+    "network_fees": "10980442",
+    "buyer_expenditure": "63980442"
+  },
+  "invoice": {
+    "amount_microccd": "52000000",
+    "created_at": "2026-12-06T08:59:44.000Z",
+    "expires_at": "2026-12-06T09:04:25.000Z",
+    "genesis_hash": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+    "input_sha256": "ab470ccc5e6d3ab54e76b6cdfe0031f8b48b8ae8b867a69678ae6325b9b6e8e1",
+    "invoice_id": "rc2_8da46977-9122-41a8-ac18-23e620c0c1ed",
+    "network_id": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+    "payer": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+    "recipient": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+    "schema": "FAHCE_CCD_SELLER_INVOICE_V2"
+  },
+  "invoice_sha256": "bdbb6706b545bd0416c70885e5be55a8547beb72dbe3366a30cdf5ed321a46a1",
+  "authority": {
+    "budgets": {
+      "evaluation": {
+        "ceiling_microccd": "57700000",
+        "spent_microccd": "57680633",
+        "remaining_microccd": "19367",
+        "settled_reservations": 1,
+        "reserved_microccd": "0"
+      },
+      "seller": {
+        "ceiling_microccd": "11600000",
+        "spent_microccd": "6299809",
+        "remaining_microccd": "5300191",
+        "settled_reservations": 1,
+        "reserved_microccd": "0"
+      }
+    },
+    "account_message_approvals": 11,
+    "compact_mandate_sha256": "9f9c94abd117fae2fee9cc30074eaaa852384437eb8b76cb6d043060f2bf1984",
+    "tool_offer_historical_jws_verification": "PASS",
+    "independent_issuer_compact_jws_verification": "PASS",
+    "report_mandate_sha256": "fe07f608339b6103d2081a1f800a268f5faa25bec61bcc462c0d8c620c7062c5",
+    "agreed_package_sha256": "a76281465736a87ffe4b2c9e3489b2c880ce96f2bddc59b8f74034a3bac82933",
+    "policy_sha256": "760d2b80a423ba66ff74c1f72b7d8fc6b6784489da1be92b7c4f8eb3d809c1dd",
+    "canonical_mandate_sha256": "aea0b680e50cf5e3aaf6e3a4a45807d9325b7fdef3e080cd6145a1c915e4be34",
+    "policy_issued_at": 1796547565,
+    "policy_expires_at": 1796547865,
+    "independent_signature_result": {
+      "report": "FAHCE-8DA4-MANDATE-SUPPLEMENT-VERIFICATION-RESULT.txt",
+      "reported_original_txt_sha256": "45f995e9c184c07fdfb9f736225d37eed2408e60b4ccd07be223fffe66efd546",
+      "verified_utc": "2026-12-06T09:52:54.084340Z",
+      "compact_bytes": 1498,
+      "issuer_enrolled_spki_sha256": "4e1faf5332598d483f1cda9c0b07241cbfb7ab964ea08bef9ff51324a4a3cfbb",
+      "accepted_grant_sha256": "ba1e9af041b216edc6123c7915704881759ffe3b15f5b3d22b211ae2f5c63c80",
+      "checks": [
+        "Offline supplement verifier against original ZIP",
+        "OpenSSL Ed25519 against issuer-held SPKI over original compact signing input"
+      ],
+      "supplement_zip_sha256": "d2e8c70f7a2cd550468e31fc8fe6efae1a368afd47fe73543897fa2f5524aeb0"
+    }
+  },
+  "delivery": {
+    "message": "{\"account\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"bindings\":{\"artifact_hashes\":{\"forecast-source.json\":\"1d3ba6859cd4d37d4947af86ae7825acca88ea96ac3fc9d83cdc369d4b6462f5\",\"report.json\":\"e447f047226846438d58562cb2de5329d4f2e4e556dd7ea47d478bec2a0827b3\"},\"buyer\":\"3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n\",\"compiler_sha256\":\"e85cd58952a0958c3e965317b47566085b6601ecee6c507cf1465eadd98ff575\",\"delivered_at\":\"2026-12-06T09:03:51Z\",\"input_sha256\":\"1d3ba6859cd4d37d4947af86ae7825acca88ea96ac3fc9d83cdc369d4b6462f5\",\"order_id\":\"TESTNET_PUBLIC_BERLIN_20261207_1796547336_8da46977-9122-41a8-ac18-23e620c0c1ed\",\"order_revision_sha256\":\"a76281465736a87ffe4b2c9e3489b2c880ce96f2bddc59b8f74034a3bac82933\",\"payment\":{\"intent_id\":\"8da46977-9122-41a8-ac18-23e620c0c1ed\",\"observation_sha256\":\"edb10780992c59c7cb53a4c4f4eee4f71980a45f91de364dd7bd65b84241638b\",\"settlement_scope\":\"FINALIZED_NODE_OBSERVATION_AND_NATIVE_SIGNATURE_NOT_INDEPENDENT_CONSENSUS\",\"state\":\"FINALIZED_TRANSFER\",\"transaction_hash\":\"113d086e9707412fb0353501108b2b4c781bb05e2e6291ee56b53591814b95c9\"},\"schema\":\"TOOL_OFFER_SELLER_DELIVERY_V1\",\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"terms_sha256\":\"3b5f84a1fbdf45d257cfff8280a4842452776f4cdad78c73243cca325457a480\"},\"expires_at\":1796549736,\"genesis\":\"4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796\",\"issued_at\":1796547831,\"mainnet_or_other_chain_permission\":false,\"native_transaction_signature\":\"SEPARATELY_REQUIRED\",\"network\":\"concordium:testnet\",\"nonce\":\"9ac1fcf1e9b65532b70a89c6efb25202b7e5a260e5cb1762\",\"origin\":\"https://tooloffer.kinganlogic.com\",\"purpose\":\"seller_delivery\",\"schema\":\"TOOL_OFFER_TESTNET_PURCHASE_APPROVAL_V1\"}",
+    "signature": {
+      "0": {
+        "0": "c091e35fe67b05b78e9cea0241e759324589ac3daec7ef4f73bebc4ef510b5c15fb9394a5bdd405cb7943ced7864bf77a82004ee197a9d8fb381d4169302260b"
+      }
+    },
+    "message_sha256": "b82b5900c25105bde52b9cb217c8509cf5122176080fe140ed97799450b19296",
+    "approval_id": "9ac1fcf1e9b65532b70a89c6efb25202b7e5a260e5cb1762",
+    "signature_map_sha256": "8e6ed6f73d3f9f0d40486ad501055744fc4131dd7bdecc48a7dd2748412496fc"
+  },
+  "acceptance": {
+    "delivery_sha256": {
+      "forecast-source.json": "1d3ba6859cd4d37d4947af86ae7825acca88ea96ac3fc9d83cdc369d4b6462f5",
+      "report.json": "e447f047226846438d58562cb2de5329d4f2e4e556dd7ea47d478bec2a0827b3"
+    },
+    "delivered_at_utc": "2026-12-06T09:03:51Z",
+    "checked_at_utc": "2026-12-06T09:04:05Z",
+    "validated_checks": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10"
+    ],
+    "failed_checks": [],
+    "proposal_id": "TESTNET_PUBLIC_BERLIN_20261207_1796547336_8da46977-9122-41a8-ac18-23e620c0c1ed",
+    "state": "DELIVERY_ACCEPTED",
+    "method": "programmatic",
+    "fulfillment_count": 1
+  },
+  "computation": {
+    "receipt_id": "aa7dc17f-a75d-40da-8607-2fbc575eed10",
+    "input_sha256": "ab470ccc5e6d3ab54e76b6cdfe0031f8b48b8ae8b867a69678ae6325b9b6e8e1",
+    "receipt_wire_sha256": "69c04ba4343e188543139a316bbb18705500124315c9de9402ac4e9648305799",
+    "issuer_evidence_wire_sha256": "846c890640f53ec9576cf1990e4a1328d9c5e7a12aba35b84e6bf841c0f4d255",
+    "result": "CLEAR_WITH_CEILING",
+    "supported": 48,
+    "contradictions": 0,
+    "missing_evidence": 0,
+    "claim_ceiling": "PILOT_DETERMINISTIC_HEURISTIC_ONLY_NO_MODEL_ANALYSIS",
+    "request_utf8_sha256": "3151cf5f12d11226a3e3da853269c1f3b025b1f5c9044774642ac1e978a7ea1f",
+    "paid_context_sha256": "d13b6b51bc52621060d844535a1b2e990412ce955b85f5f633677f6842655781",
+    "workload_policy_sha256": "5068f2dedcafa1a22356d5388208db25c34db1c267901067580909f1fb178ad3",
+    "image_sha256": "8a96a0af60e2c3a992ba431262463eb45493c0edcd6dce40f54867c616a1e6fa",
+    "receipt_created_at": "2026-12-06T09:03:15.149Z",
+    "attested_response_hash": "3bb7f207a7bd6d9d28e6c8293bf04fe3605e2113a683ce36f7e18bedd7d587bb",
+    "attested_result_hash": "50e30708a308142297b5b05c709ad613d7d52c20ad954158d372886d4a72a10b",
+    "seller_claim_utc": "2026-12-06T09:03:41Z",
+    "receipt_age_at_seller_claim_seconds": 26
+  },
+  "release": {
+    "evaluator": "3a9a6a31-e3ae-4839-9de0-621481d3033d",
+    "custody": "ce107680-e9bf-45e6-9eb7-014d7e669ab1",
+    "trust_sha256": "5fe209a2f569a8f8af141bac2744ac53381760df198b60768f1efa4ba09a80bc",
+    "receipt_profile_sha256": "d9aaf6444fe8fd15aabfa97c06461c0d855a9fd6d80c667987c3684db74912b7",
+    "manifest_sha256": "44733670d6a307bebe0fd5f40befa01042ae5d627535e55e459e42a3a804075c",
+    "historical_checkout_closed": true,
+    "reusable_release_enabled_at_issuer_read": true,
+    "binding": "FAHCE_RC2_COMMERCIAL"
+  },
+  "reconciliation": {
+    "source": "FAHCE independent reconciliation reported by the owner",
+    "result_sha256": "1e5836f8ced8afb082d7502371b004654dcc90fa28032991b363116aee459be2",
+    "portable_root": "225fb6f4dd31e5bf81d729140b3d0863cc174651c93a8de6b8c216be1f4ad8ae",
+    "private_zip_sha256": "86c7835b2c9d287e571ecf0eeb2cbd29e1877e40d9d1112813ba6f33f3bd72e3",
+    "paid_dispatch_claims": 1,
+    "consumed_channels": 1,
+    "original_report": "FAHCE-8DA4-FINAL-RECONCILIATION-RESULT.txt",
+    "provenance": "Findings and original TXT digests relayed by the owner after hashing in FAHCE custody. Tool Offer did not receive the original TXT file bytes.",
+    "node": "grpc.testnet.concordium.com:20000 (TLS, genesis checked)",
+    "basis": "Finalized-node SDK observations",
+    "payer_nonces": [
+      18,
+      19,
+      20
+    ],
+    "seller_signature_verification": "Concordium SDK account-message verification and independent Ed25519 verification, credential 0/key 0; both thresholds 1 at delivery and acceptance",
+    "ledger_read_utc": "2026-12-06T09:21:58Z",
+    "historical_scopes": 1,
+    "live_checkout_scopes": 0,
+    "open_invoices": 0,
+    "verified_paid_orders": 1,
+    "manifest_members_verified_by_issuer": 26
+  },
+  "recovery": {
+    "assisted": true,
+    "original_failure": "undetermined",
+    "evidence_issued_utc": "2026-12-06T09:02:02Z",
+    "same_order_diagnose_started_utc": "2026-12-06T09:03:08.906Z",
+    "dispatched_utc": "2026-12-06T09:03:14Z",
+    "received_utc": "2026-12-06T09:03:15Z",
+    "receipt_and_evidence_byte_identical": true
+  },
+  "registrations": {
+    "Tool Offer": {
+      "registration": {
+        "agentId": 1206,
+        "agentRegistry": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0"
+      },
+      "card": "https://tooloffer.kinganlogic.com/.well-known/agent-card-tooloffer-testnet-1206-v1.json",
+      "registry_readback": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XKcq6jVeeKxnfj2Rk",
+      "card_sha256": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c"
+    },
+    "FAHCE": {
+      "registration": {
+        "agentId": 1207,
+        "agentRegistry": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0"
+      },
+      "card": "https://fahce.kinganlogic.com/.well-known/agent-card-fahce-testnet-1207-v1.json",
+      "registry_readback": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XLiK2kzaUTCXVCeWL",
+      "card_sha256": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb"
+    }
+  }
+}
