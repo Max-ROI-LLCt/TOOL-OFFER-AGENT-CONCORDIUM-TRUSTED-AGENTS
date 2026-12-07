@@ -108,10 +108,18 @@ export async function offerIntegrity(request,env) {
     result.anchor=verifyRegistration(receipt.wallet_proxy, result.commitment_sha256);
     result.chain_anchor='verified_from_retained_finality';
     if (live) {
-      const response=await fetch(proxyUrl,{redirect:'error',signal:AbortSignal.timeout(12000)});
-      expect(response.ok,'anchor_service_unavailable');
-      result.anchor=verifyRegistration(await response.json(),result.commitment_sha256);
-      result.chain_anchor='verified_from_live_testnet_proxy';
+      try {
+        const response=await fetch(proxyUrl,{redirect:'manual',signal:AbortSignal.timeout(12000),
+          headers:{Accept:'application/json','User-Agent':'ToolOffer-public-evidence/1.0','Cache-Control':'no-cache'},cache:'no-store'});
+        expect(response.status===200,'anchor_service_unavailable');
+        result.anchor=verifyRegistration(await response.json(),result.commitment_sha256);
+        result.chain_anchor='verified_from_live_testnet_proxy';
+      } catch {
+        status=503;
+        result.anchor=null;
+        result.chain_anchor='unverified';
+        result.check='live_anchor_unavailable_or_invalid';
+      }
     }
     if (challenge) {
       let testBytes=bytes, testRecord=record;
