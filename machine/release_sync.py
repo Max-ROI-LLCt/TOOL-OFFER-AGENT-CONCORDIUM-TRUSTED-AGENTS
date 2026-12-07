@@ -78,7 +78,7 @@ def sources(contract, head):
     for filename in contract['evidence_sha256']:
         urls[PROOF+filename]=(SITE+PROOF+filename,None,None)
         urls[JUDGING+filename]=(raw+JUDGING+filename,None,None)
-    for path in ['machine/release-sync.json','README.md','DISCOVERY.md','AGENT-PROFILE.md','AGENT-PROFILE.txt']:
+    for path in ['machine/release-sync.json','machine/registry-server.json','README.md','DISCOVERY.md','AGENT-PROFILE.md','AGENT-PROFILE.txt']:
         urls['judging '+path]=(raw+path,None,None)
     return urls
 
@@ -110,6 +110,7 @@ def compare(contract, bodies):
             meta=value['_meta']['io.modelcontextprotocol.registry/official']
             equal(key+' publication state',(meta['status'],meta['isLatest'],meta['publishedAt']),('active',True,contract['published_at']))
         equal('reviewed MCP remote',server['remotes'],[{'type':'streamable-http','url':SITE+'/mcp'}])
+        equal('default publisher manifest',doc('judging machine/registry-server.json'),server)
         equal('prepared server document',doc(PROOF+'registry-server.json'),server)
     check('official registry',registry)
 

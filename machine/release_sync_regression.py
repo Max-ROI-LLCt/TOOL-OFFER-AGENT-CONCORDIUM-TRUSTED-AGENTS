@@ -21,6 +21,7 @@ def exercise(contract,bodies):
         parent[path[-1]]=value
         return json.dumps(data).encode()
     cases=[
+        ('stale default publisher manifest','judging machine/registry-server.json',['version'],'0.0.0','default publisher manifest'),
         ('stale official latest','official latest',['server','version'],'0.0.0','official latest server'),
         ('inactive version entry','official version',['_meta','io.modelcontextprotocol.registry/official','status'],'deprecated','official version publication state'),
         ('live MCP schema changed','tools/list',['result','tools',0,'inputSchema'],{},'MCP definition'),

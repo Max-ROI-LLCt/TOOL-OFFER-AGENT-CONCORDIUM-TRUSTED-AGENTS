@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.kinganlogic/tool-offer-agent",
-  "description": "Source-attributed API/MCP offer drafting, revision, readiness assessment and export.",
+  "description": "Draft offers, verify Testnet holder proofs and registry cards, and inspect settlement assets.",
   "title": "Tool Offer Agent",
-  "version": "1.4.9",
+  "version": "1.5.0",
   "remotes": [
     {
       "type": "streamable-http",

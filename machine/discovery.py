@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import sys
 import tomllib
+from urllib.parse import quote
 import urllib.request
 import subprocess
 from tempfile import TemporaryDirectory
@@ -19,7 +20,7 @@ except ImportError:
 
 
 ROOT = Path(__file__).resolve().parents[1]
-REGISTRY_PUBLICATION = json.loads((ROOT / "machine/registry-publication.json").read_text())
+REVIEWED_INTERFACE = json.loads((ROOT / "machine/release-sync.json").read_text())
 START = "<!-- tool-offer-discovery:start -->"
 END = "<!-- tool-offer-discovery:end -->"
 EXCLUDED_DIRECTORIES = {".git", ".venv", "node_modules", "data", "state", ".state", "evidence", ".agentverse-custody", "__pycache__", ".wrangler", "hosted_build"}
@@ -57,6 +58,15 @@ def validate_contract(contract):
         raise ValueError("The public description must advertise the machine-readable profile")
 
 
+def registry_paragraph(as_html=False):
+    server = REVIEWED_INTERFACE["server"]
+    name, version = server["name"], server["version"]
+    url = f"https://registry.modelcontextprotocol.io/v0.1/servers/{quote(name, safe='')}/versions/{quote(version, safe='')}"
+    label = f"{name}@{version}"
+    link = f'<a href="{html.escape(url, quote=True)}">{html.escape(label)}</a>' if as_html else f"[{label}]({url})"
+    return f'The official MCP Registry published {link} on {REVIEWED_INTERFACE["published_at"]}.'
+
+
 def markdown_section(contract):
     validate_contract(contract)
     invocation = contract["invocation"]
@@ -74,7 +84,7 @@ def markdown_section(contract):
         f"Public Agentverse JSON profile: {contract['json_profile_url']}",
         "Calls require identity-bound credentials; discovery is public. " + invocation["result_handling"], "",
         "### Registry publication",
-        f"Published in the official MCP Registry as `{REGISTRY_PUBLICATION['name']}`: version {REGISTRY_PUBLICATION['version']} at {REGISTRY_PUBLICATION['publishedAt']}, active/latest at the verified post-publication readback. The endpoint is {REGISTRY_PUBLICATION['endpoint']}. Publication is complete; no reenrollment or republication is required. Later local source corrections are not thereby deployed. Publication does not establish search indexing, adoption, execution certification or hackathon acceptance.", "",
+        registry_paragraph(), "",
         contract["payments"]["drafting"]["terms"],
         contract["payments"]["evaluation"]["terms"], END,
     ])
@@ -94,9 +104,7 @@ def html_section(contract):
             f'<a href="{html.escape(invocation["rest"]["openapi_url"], quote=True)}">REST API</a></p>'
             '<p>MCP protocol endpoint: <code>/mcp</code> (POST, not a webpage). '
             'Browser GET returns 405; standalone SSE is not offered. <code>/mcp/</code> accepts the same protocol.</p>'
-            '<p>Published in the official MCP Registry as <code>com.kinganlogic/tool-offer-agent</code>: '
-            f'version {REGISTRY_PUBLICATION["version"]}, published {REGISTRY_PUBLICATION["publishedAt"]}; active/latest at the verified post-publication readback. Registry publication is not runtime certification, '
-            'guaranteed indexing, adoption or hackathon acceptance.</p>'
+            f'<p>{registry_paragraph(as_html=True)}</p>'
             '<p>' + html.escape(contract["payments"]["drafting"]["terms"]) + ' '
             + html.escape(contract["payments"]["evaluation"]["terms"]) + '</p></section>\n' + END)
 
@@ -141,14 +149,7 @@ def generated_outputs(root, contract, profile, release=None):
     validate_contract(contract)
     release = release or release_identity(root, contract)
     outputs = {
-        root / "machine/registry-server.json": encoded({
-            "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-            "name": "com.kinganlogic/tool-offer-agent",
-            "description": "Source-attributed API/MCP offer drafting, revision, readiness assessment and export.",
-            "title": "Tool Offer Agent",
-            "version": contract["version"],
-            "remotes": [{"type": "streamable-http", "url": contract["invocation"]["mcp"]["url"]}],
-        }),
+        root / "machine/registry-server.json": encoded(REVIEWED_INTERFACE["server"]),
         root / "site/public/manifest.json": encoded(machine_manifest(contract, release)),
         root / "AGENT-PROFILE.txt": profile,
         root / "AGENT-PROFILE.md": profile,

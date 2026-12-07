@@ -40,9 +40,10 @@ class PresentationAccuracyTests(TestCase):
         self.assertIn('actual service information', profile)
         self.assertIn('Demonstration only. No commercial use.', profile)
         guide = (ROOT / 'machine/guide.txt').read_text()
-        publication = json.loads((ROOT / 'machine/registry-publication.json').read_text())
-        self.assertIn(publication['publishedAt'], guide)
-        self.assertIn('version ' + publication['version'], markdown_section(json.loads((ROOT / 'machine/contract.json').read_text())))
+        release = json.loads((ROOT / 'machine/release-sync.json').read_text())
+        self.assertIn(release['published_at'], guide)
+        marker = release['server']['name'] + '@' + release['server']['version']
+        self.assertIn(marker, markdown_section(json.loads((ROOT / 'machine/contract.json').read_text())))
         self.assertIn('com.kinganlogic/tool-offer-agent', guide)
         self.assertNotIn('preparation is not publication', guide)
 
@@ -53,18 +54,20 @@ class PresentationAccuracyTests(TestCase):
         self.assertEqual(digest(document), expected)
         self.assertNotEqual(digest(document), hashlib.sha256(document['text'].encode('utf-8')).hexdigest())
 
-    def test_registry_candidate_follows_contract_without_claiming_publication(self):
+    def test_registry_candidate_matches_reviewed_machine_interface(self):
         contract = json.loads((ROOT / 'machine/contract.json').read_text())
-        outputs = generated_outputs(ROOT, contract, 'Tool Offer Agent')
+        release = json.loads((ROOT / 'machine/release-sync.json').read_text())
+        outputs = generated_outputs(ROOT, contract, 'Tool Offer Agent', release=release['native_release_id'])
         candidate = json.loads(outputs[ROOT / 'machine/registry-server.json'])
-        self.assertEqual(candidate['version'], contract['version'])
+        self.assertEqual(candidate, release['server'])
+        self.assertEqual(outputs[ROOT / 'machine/registry-server.json'].encode(), (ROOT / 'machine/registry-server.json').read_bytes())
         self.assertEqual(candidate['name'], 'com.kinganlogic/tool-offer-agent')
         self.assertEqual(candidate['remotes'][0]['url'], contract['invocation']['mcp']['url'])
         self.assertNotIn('_meta', candidate)
 
     def test_completed_registry_publication_matches_preserved_server_bytes(self):
         publication = json.loads((ROOT / 'machine/registry-publication.json').read_text())
-        server_bytes = (ROOT / 'machine/registry-server.json').read_bytes()
+        server_bytes = (ROOT / 'machine/publications/1.4.9-server.json').read_bytes()
         server = json.loads(server_bytes)
         self.assertEqual(publication['published_source']['registry_server_sha256'], hashlib.sha256(server_bytes).hexdigest())
         self.assertEqual((publication['name'], publication['version'], publication['endpoint']),
