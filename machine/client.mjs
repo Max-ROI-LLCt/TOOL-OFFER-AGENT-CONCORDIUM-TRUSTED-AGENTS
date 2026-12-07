@@ -140,6 +140,16 @@ export class MachineClient {
     return this.materialize(label, result);
   }
 
+  // Preserve the verified delivery identity alongside the exact text for offline commitment.
+  async downloadOfferSnapshot(label) {
+    const result = await this.job(label, 'export_offer', { format: 'json' });
+    const response = JSON.parse(result.text);
+    const manifest = response.schema === 'TOOL_OFFER_EXPORT_MANIFEST_V1' ? response : null;
+    const payload = await this.materialize(label, result);
+    assert.equal(JSON.parse(payload).schema, 'TOOL_OFFER_EXPORT_V1');
+    return { payload, manifest };
+  }
+
   async readiness(label = 'readiness', options = {}) {
     const result = await this.job(label, 'assess_offer_readiness', {}, options);
     const delivery = result.readiness;

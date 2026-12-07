@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tooloffer.kinganlogic.com/evidence/offers/commitment.schema.json",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "TOOL_OFFER_COMMITMENT_V1"
+    },
+    "export": {
+      "type": "object",
+      "properties": {
+        "encoding": {
+          "const": "utf-8"
+        },
+        "kind": {
+          "const": "export json"
+        },
+        "export_id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "total_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8388608
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "encoding",
+        "kind",
+        "export_id",
+        "revision",
+        "total_bytes",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "draft_outdated": {
+      "type": "boolean"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pointer": {
+            "type": "string",
+            "pattern": "^/source_documents/[0-9]+$"
+          },
+          "requested_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "retained_utf8_sha256": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "pointer",
+          "requested_url",
+          "source_url",
+          "retained_utf8_sha256"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "terms": {
+      "type": "object",
+      "properties": {
+        "pricing": {},
+        "payment_instructions": {},
+        "access_instructions": {},
+        "invocation_instructions": {},
+        "documented_commercial_terms": {},
+        "commercial_instruction_source": {},
+        "payment_status": {}
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "commercial_terms_provenance": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "schema",
+    "export",
+    "draft_outdated",
+    "sources",
+    "terms",
+    "commercial_terms_provenance"
+  ],
+  "additionalProperties": false
+}

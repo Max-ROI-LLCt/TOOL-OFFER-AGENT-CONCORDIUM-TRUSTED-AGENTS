@@ -6,6 +6,9 @@ An existing Agentverse agent turns API/MCP documentation and seller terms into s
 
 [Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed.
 
+[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then inspect the unsigned Concordium Testnet anchor intent.
+
+
 The demonstration buyer funded both principals to Testnet #19470 under separate commercial terms. Tool Offer bought a 52 CCD invoice-bound native Diagnose from FAHCE. The buyer bought Tool Offer’s 1 CCD report via x402 v2 exact. Buyer debit was **58.686300 CCD of 59 CCD**. Facilitator #19003 paid **6.724023 CCD** in fees. The seller signed delivery and the buyer programmatically accepted it after ten checks. The two signing interfaces were separately operated under common private ownership.
 
 [Finalized facilitator settlement](https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566) · [Issuer reconciliation and evidence ceilings](evidence/facilitator-863a/README.md#independent-issuer-reconciliation) · [Adverse delivery, recovery, refund, correction and rollback](docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer) · [Public CLI verifier](evidence/facilitator-863a/verify.py) · [Proposed grant programme](docs/PRODUCTION-PROGRAMME.md)

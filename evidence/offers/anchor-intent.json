@@ -1,0 +1,54 @@
+{
+  "schema": "TOOL_OFFER_ANCHOR_INTENT_V1",
+  "state": "prepared_unsigned",
+  "observed": {
+    "network": {
+      "network": "concordium:testnet",
+      "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "observed_at": "2026-12-07T18:23:42.728Z",
+      "finalized_at": "2026-12-07T18:23:41.291Z",
+      "finalized_block": "193b22997b55380ee4470ae5359741ff23672b5461d6b5ac0f378a90c10b32fc",
+      "finalized_height": "51804323",
+      "verification_scope": "TLS node observation checked against published genesis",
+      "independent_consensus_verification": false
+    },
+    "sender": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+    "account_index": "19470",
+    "nonce": "17",
+    "expiry": "1796671422",
+    "account_threshold": 1,
+    "credential_threshold": 1,
+    "signature_plan": {
+      "0": [
+        "0"
+      ]
+    },
+    "algorithm": "Ed25519",
+    "rates": {
+      "euroPerEnergy": {
+        "numerator": "1",
+        "denominator": "50000"
+      },
+      "microGTUPerEuro": {
+        "numerator": "1251876192014162944",
+        "denominator": "2323062583"
+      }
+    }
+  },
+  "commitment_sha256": "7e0c8d3fc54e38085083bdf370a09827470310bf6633c97775449d8d448aa968",
+  "operation": "registerData",
+  "sdk": "@concordium/web-sdk@12.0.2",
+  "transaction_version": 0,
+  "registered_data_hex": "582d546f6f6c4f666665723a76313a7e0c8d3fc54e38085083bdf370a09827470310bf6633c97775449d8d448aa968",
+  "principal_microccd": "0",
+  "recipient": null,
+  "fee_payer": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+  "energy": "510",
+  "estimated_fee_microccd": "5496683",
+  "header_hex": "acb2a3c58e633f834b69fe2ce84fc790fed19a22122f50d0b5e28c8c4ca36cd9000000000000001100000000000001fe00000032000000006b1707be",
+  "payload_hex": "15002f582d546f6f6c4f666665723a76313a7e0c8d3fc54e38085083bdf370a09827470310bf6633c97775449d8d448aa968",
+  "signing_digest_hex": "eddc252217f9e22f3e6fceabc65a68ff34e1fd564abc0eb800ed72856ac89728",
+  "signatures": [],
+  "transaction_hash": null,
+  "finalized_block": null
+}

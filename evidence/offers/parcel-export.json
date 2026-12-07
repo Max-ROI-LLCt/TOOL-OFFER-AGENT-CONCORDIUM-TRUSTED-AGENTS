@@ -1,0 +1,262 @@
+{
+  "schema": "TOOL_OFFER_EXPORT_V1",
+  "agent_name": "Tool Offer Agent",
+  "draft_outdated": false,
+  "draft": {
+    "schema": "TOOL_OFFER_RECORD_V1",
+    "revision": 1,
+    "status": "draft_not_published",
+    "documentation_evidence": {
+      "status": "documented_for_review",
+      "buyer_ready": false,
+      "missing_core_categories": [],
+      "issues": [],
+      "scope": "Source-grounded claims for review, not independent verification or commercial authorization."
+    },
+    "extraction_mode": "deterministic_limited",
+    "deterministic_extraction": {
+      "policy": "deterministic-labelled-or-schema-v1",
+      "retained": {
+        "capabilities": 1,
+        "inputs": 1,
+        "outputs": 1,
+        "limitations": 1,
+        "commercial_terms": 1
+      },
+      "candidate_lines": {
+        "capabilities": 1,
+        "inputs": 1,
+        "outputs": 1,
+        "limitations": 1,
+        "commercial_terms": 1
+      },
+      "truncated": {},
+      "not_exhaustive": true
+    },
+    "seller": {
+      "name": "Fictional Parcel Workshop",
+      "identity_status": "seller_supplied_not_authenticated",
+      "tool_url": "https://parcel-example.invalid/",
+      "intended_customer": "Shipping form developers",
+      "source_urls": [
+        "https://parcel-example.invalid/openapi.json"
+      ]
+    },
+    "offer": {
+      "job": "Normalize parcel dimensions for a packing form",
+      "job_status": "proposed_not_executed",
+      "capabilities": [
+        {
+          "text": "POST /normalize: Normalize seller-supplied parcel dimensions into centimetres",
+          "source_url": "https://parcel-example.invalid/openapi.json",
+          "location": "paths[/normalize].post",
+          "evidence_status": "documentation_claim_not_verified",
+          "source_pointer": "/paths/~1normalize/post",
+          "derivation": {
+            "kind": "openapi_endpoint",
+            "path": "/normalize",
+            "method": "post",
+            "summary_field": "summary",
+            "source_pointers": [
+              "/paths/~1normalize",
+              "/paths/~1normalize/post",
+              "/paths/~1normalize/post/summary"
+            ]
+          }
+        }
+      ],
+      "inputs": [
+        {
+          "text": "{\"required\": true, \"content\": {\"application/json\": {\"schema\": {\"type\": \"object\", \"required\": [\"length\", \"width\", \"height\", \"unit\"], \"properties\": {\"length\": {\"type\": \"number\"}, \"width\": {\"type\": \"number\"}, \"height\": {\"type\": \"number\"}, \"unit\": {\"enum\": [\"cm\", \"in\"]}}}, \"example\": {\"length\": 10, \"width\": 4, \"height\": 2, \"unit\": \"in\"}}}}",
+          "source_url": "https://parcel-example.invalid/openapi.json",
+          "location": "paths[/normalize].post.requestBody",
+          "evidence_status": "documentation_claim_not_verified",
+          "schema_value": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "length",
+                    "width",
+                    "height",
+                    "unit"
+                  ],
+                  "properties": {
+                    "length": {
+                      "type": "number"
+                    },
+                    "width": {
+                      "type": "number"
+                    },
+                    "height": {
+                      "type": "number"
+                    },
+                    "unit": {
+                      "enum": [
+                        "cm",
+                        "in"
+                      ]
+                    }
+                  }
+                },
+                "example": {
+                  "length": 10,
+                  "width": 4,
+                  "height": 2,
+                  "unit": "in"
+                }
+              }
+            }
+          },
+          "source_pointer": "/paths/~1normalize/post/requestBody",
+          "derivation": {
+            "kind": "schema_serialization"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "text": "{\"200\": {\"description\": \"Normalized dimensions; no carrier quote or shipment booking\", \"content\": {\"application/json\": {\"schema\": {\"type\": \"object\", \"properties\": {\"length_cm\": {\"type\": \"number\"}, \"width_cm\": {\"type\": \"number\"}, \"height_cm\": {\"type\": \"number\"}}}, \"example\": {\"length_cm\": 25.4, \"width_cm\": 10.16, \"height_cm\": 5.08}}}}}",
+          "source_url": "https://parcel-example.invalid/openapi.json",
+          "location": "paths[/normalize].post.responses",
+          "evidence_status": "documentation_claim_not_verified",
+          "schema_value": {
+            "200": {
+              "description": "Normalized dimensions; no carrier quote or shipment booking",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "object",
+                    "properties": {
+                      "length_cm": {
+                        "type": "number"
+                      },
+                      "width_cm": {
+                        "type": "number"
+                      },
+                      "height_cm": {
+                        "type": "number"
+                      }
+                    }
+                  },
+                  "example": {
+                    "length_cm": 25.4,
+                    "width_cm": 10.16,
+                    "height_cm": 5.08
+                  }
+                }
+              }
+            }
+          },
+          "source_pointer": "/paths/~1normalize/post/responses",
+          "derivation": {
+            "kind": "schema_serialization"
+          }
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Dimensions only. No carrier prices, shipment booking, insurance or delivery guarantees. Positive finite numbers required.",
+          "source_url": "https://parcel-example.invalid/openapi.json",
+          "location": "/x-limitations",
+          "evidence_status": "documentation_claim_not_verified",
+          "source_pointer": "/x-limitations",
+          "derivation": {
+            "kind": "json_value_text",
+            "source_pointers": [
+              "/x-limitations"
+            ]
+          }
+        }
+      ],
+      "documented_commercial_terms": [
+        {
+          "text": "Documentation describes the interface; it grants no resale rights or seller authority.",
+          "source_url": "https://parcel-example.invalid/openapi.json",
+          "location": "/x-commercial-terms",
+          "evidence_status": "documentation_claim_not_verified",
+          "source_pointer": "/x-commercial-terms",
+          "derivation": {
+            "kind": "json_value_text",
+            "source_pointers": [
+              "/x-commercial-terms"
+            ]
+          }
+        }
+      ],
+      "pricing": "Fictional seller proposes USD 9 per month for 1000 calls; overage disabled",
+      "payment_instructions": "Fictional invoice; no payment connection exists",
+      "access_instructions": "Fictional seller-issued API key; do not send a real credential",
+      "invocation_instructions": "POST /normalize with JSON length, width, height, unit; Authorization: Bearer <API_KEY>",
+      "commercial_instruction_source": "seller_supplied_not_verified",
+      "payment_status": "seller_statement_unverified",
+      "source_urls": [
+        "https://parcel-example.invalid/openapi.json"
+      ],
+      "unknown_or_unextracted": []
+    },
+    "boundaries": [
+      "Documentation and seller statements are untrusted claims, not verified capabilities.",
+      "No publication, purchase, invocation, or seller trust certification has occurred.",
+      "FAHCE evaluates supplied evidence, not authenticity or trust."
+    ],
+    "draft_version": 1,
+    "draft_version_scope": "generated_in_this_conversation",
+    "restrictions": {
+      "schema": "TOOL_OFFER_RESTRICTIONS_V1",
+      "demonstration_only": false,
+      "third_party_non_ownership": false,
+      "not_representing_maintainers": false,
+      "commercial_authorization": "not_established",
+      "lifecycle": "current_product",
+      "sources": []
+    },
+    "commercial_terms_provenance": {
+      "seller_terms": "seller_supplied_not_independently_authorized",
+      "documented_third_party_terms": "source_claims_not_seller_permission",
+      "authorization_status": "not_established"
+    }
+  },
+  "restrictions": {
+    "schema": "TOOL_OFFER_RESTRICTIONS_V1",
+    "demonstration_only": false,
+    "third_party_non_ownership": false,
+    "not_representing_maintainers": false,
+    "commercial_authorization": "not_established",
+    "lifecycle": "current_product",
+    "sources": []
+  },
+  "pending_intake": null,
+  "source_documents": [
+    {
+      "requested_url": "https://parcel-example.invalid/openapi.json",
+      "source_url": "https://parcel-example.invalid/openapi.json",
+      "text": "{\"openapi\": \"3.1.0\", \"info\": {\"title\": \"Fictional Parcel Format API\", \"version\": \"1.0\"}, \"paths\": {\"/normalize\": {\"post\": {\"summary\": \"Normalize seller-supplied parcel dimensions into centimetres\", \"requestBody\": {\"required\": true, \"content\": {\"application/json\": {\"schema\": {\"type\": \"object\", \"required\": [\"length\", \"width\", \"height\", \"unit\"], \"properties\": {\"length\": {\"type\": \"number\"}, \"width\": {\"type\": \"number\"}, \"height\": {\"type\": \"number\"}, \"unit\": {\"enum\": [\"cm\", \"in\"]}}}, \"example\": {\"length\": 10, \"width\": 4, \"height\": 2, \"unit\": \"in\"}}}}, \"responses\": {\"200\": {\"description\": \"Normalized dimensions; no carrier quote or shipment booking\", \"content\": {\"application/json\": {\"schema\": {\"type\": \"object\", \"properties\": {\"length_cm\": {\"type\": \"number\"}, \"width_cm\": {\"type\": \"number\"}, \"height_cm\": {\"type\": \"number\"}}}, \"example\": {\"length_cm\": 25.4, \"width_cm\": 10.16, \"height_cm\": 5.08}}}}}}}}, \"x-limitations\": \"Dimensions only. No carrier prices, shipment booking, insurance or delivery guarantees. Positive finite numbers required.\", \"x-commercial-terms\": \"Documentation describes the interface; it grants no resale rights or seller authority.\", \"x-synthetic-notes\": [\"Fictional documentation retained to demonstrate multipart source export. 0\", \"Fictional documentation retained to demonstrate multipart source export. 1\", \"Fictional documentation retained to demonstrate multipart source export. 2\", \"Fictional documentation retained to demonstrate multipart source export. 3\", \"Fictional documentation retained to demonstrate multipart source export. 4\", \"Fictional documentation retained to demonstrate multipart source export. 5\", \"Fictional documentation retained to demonstrate multipart source export. 6\", \"Fictional documentation retained to demonstrate multipart source export. 7\", \"Fictional documentation retained to demonstrate multipart source export. 8\", \"Fictional documentation retained to demonstrate multipart source export. 9\", \"Fictional documentation retained to demonstrate multipart source export. 10\", \"Fictional documentation retained to demonstrate multipart source export. 11\", \"Fictional documentation retained to demonstrate multipart source export. 12\", \"Fictional documentation retained to demonstrate multipart source export. 13\", \"Fictional documentation retained to demonstrate multipart source export. 14\", \"Fictional documentation retained to demonstrate multipart source export. 15\", \"Fictional documentation retained to demonstrate multipart source export. 16\", \"Fictional documentation retained to demonstrate multipart source export. 17\", \"Fictional documentation retained to demonstrate multipart source export. 18\", \"Fictional documentation retained to demonstrate multipart source export. 19\", \"Fictional documentation retained to demonstrate multipart source export. 20\", \"Fictional documentation retained to demonstrate multipart source export. 21\", \"Fictional documentation retained to demonstrate multipart source export. 22\", \"Fictional documentation retained to demonstrate multipart source export. 23\", \"Fictional documentation retained to demonstrate multipart source export. 24\", \"Fictional documentation retained to demonstrate multipart source export. 25\", \"Fictional documentation retained to demonstrate multipart source export. 26\", \"Fictional documentation retained to demonstrate multipart source export. 27\", \"Fictional documentation retained to demonstrate multipart source export. 28\", \"Fictional documentation retained to demonstrate multipart source export. 29\", \"Fictional documentation retained to demonstrate multipart source export. 30\", \"Fictional documentation retained to demonstrate multipart source export. 31\", \"Fictional documentation retained to demonstrate multipart source export. 32\", \"Fictional documentation retained to demonstrate multipart source export. 33\", \"Fictional documentation retained to demonstrate multipart source export. 34\", \"Fictional documentation retained to demonstrate multipart source export. 35\", \"Fictional documentation retained to demonstrate multipart source export. 36\", \"Fictional documentation retained to demonstrate multipart source export. 37\", \"Fictional documentation retained to demonstrate multipart source export. 38\", \"Fictional documentation retained to demonstrate multipart source export. 39\", \"Fictional documentation retained to demonstrate multipart source export. 40\", \"Fictional documentation retained to demonstrate multipart source export. 41\", \"Fictional documentation retained to demonstrate multipart source export. 42\", \"Fictional documentation retained to demonstrate multipart source export. 43\", \"Fictional documentation retained to demonstrate multipart source export. 44\", \"Fictional documentation retained to demonstrate multipart source export. 45\", \"Fictional documentation retained to demonstrate multipart source export. 46\", \"Fictional documentation retained to demonstrate multipart source export. 47\", \"Fictional documentation retained to demonstrate multipart source export. 48\", \"Fictional documentation retained to demonstrate multipart source export. 49\", \"Fictional documentation retained to demonstrate multipart source export. 50\", \"Fictional documentation retained to demonstrate multipart source export. 51\", \"Fictional documentation retained to demonstrate multipart source export. 52\", \"Fictional documentation retained to demonstrate multipart source export. 53\", \"Fictional documentation retained to demonstrate multipart source export. 54\", \"Fictional documentation retained to demonstrate multipart source export. 55\", \"Fictional documentation retained to demonstrate multipart source export. 56\", \"Fictional documentation retained to demonstrate multipart source export. 57\", \"Fictional documentation retained to demonstrate multipart source export. 58\", \"Fictional documentation retained to demonstrate multipart source export. 59\", \"Fictional documentation retained to demonstrate multipart source export. 60\", \"Fictional documentation retained to demonstrate multipart source export. 61\", \"Fictional documentation retained to demonstrate multipart source export. 62\", \"Fictional documentation retained to demonstrate multipart source export. 63\", \"Fictional documentation retained to demonstrate multipart source export. 64\"]}",
+      "media_type": "application/json"
+    }
+  ],
+  "document_attempts": [
+    {
+      "url": "https://parcel-example.invalid/openapi.json",
+      "result": "read_success",
+      "source_url": "https://parcel-example.invalid/openapi.json",
+      "revision": 1
+    }
+  ],
+  "document_history": [],
+  "fahce": {
+    "status": "not_requested",
+    "executed": false,
+    "machine_adapter_execution": "unavailable_by_design",
+    "human_checkout": "separate_native_flow_not_assessed_here",
+    "transport_configuration": "not_assessed_by_this_export",
+    "message": "FAHCE evaluation not requested for this draft. This status does not assess transport configuration. FAHCE checks supplied evidence, not source authenticity, seller trust, publication, purchases, or external execution."
+  },
+  "approved_offer": null,
+  "commercial_transaction_ids": [],
+  "recovery": null,
+  "product_history": [],
+  "offer_lineage": []
+}

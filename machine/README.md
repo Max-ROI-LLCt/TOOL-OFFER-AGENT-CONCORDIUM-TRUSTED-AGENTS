@@ -1,5 +1,8 @@
 # Tool Offer machine entrance: operator workflow
 
+
+[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then inspect the unsigned Concordium Testnet anchor intent.
+
 [Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed. [Qualification and commercial dependencies](../docs/CUSTOMER-COMMERCE.md)
 
 

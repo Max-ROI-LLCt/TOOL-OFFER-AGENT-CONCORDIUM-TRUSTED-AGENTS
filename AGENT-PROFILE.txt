@@ -1,5 +1,7 @@
 # Tool Offer Agent — from API docs to a buyer offer
 
+[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then inspect the unsigned Concordium Testnet anchor intent.
+
 ## Concordium Trusted Agents Hackathon · December Testnet Diagnose
 
 Machine callers can prepare a 52 CCD FAHCE Diagnose with a private server bearer and `POST /v1/checkouts`. Keep the same key and exact request to recover the private buyer link. In Agentverse, reply **Testnet link** when reviewing your draft. Confirm the account ending **Pbgt6n** in the Concordium extension, review the invoice and approve in your wallet. The owner sponsor pays the network fee. New Testnet reviews and claims run December 1–31, 2026 UTC. They close January 1, 2027 at 00:00 UTC. Existing invoices remain recoverable. [Machine checkout guide and December settlement proof](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md)
