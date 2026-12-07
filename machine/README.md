@@ -1,5 +1,8 @@
 # Tool Offer machine entrance: operator workflow
 
+[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed. [Qualification and commercial dependencies](../docs/CUSTOMER-COMMERCE.md)
+
+
 [No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
 
 **Customer-specific Testnet authority.** Discover `review_report_checkout` with MCP `tools/list`. Authenticated REST and MCP clients use `customer_review`, `customer_authorize` and `customer_status` with their own registered account. A verified conditional instruction leaves external settlement closed. Order 863A used specific demonstration funding and separate machine signing operations. [863A case and verifier](../evidence/facilitator-863a/README.md)
