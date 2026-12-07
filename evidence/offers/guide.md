@@ -1,6 +1,6 @@
 # Verify an exported Tool Offer draft
 
-[Run the no-wallet check](https://tooloffer.kinganlogic.com/evidence/offers/verify) · [JSON result](https://tooloffer.kinganlogic.com/evidence/offers/verify.json) · [Commitment schema](https://tooloffer.kinganlogic.com/evidence/offers/commitment.schema.json) · [Unsigned Testnet intent](https://tooloffer.kinganlogic.com/evidence/offers/anchor-intent.json)
+[Run the no-wallet check](https://tooloffer.kinganlogic.com/evidence/offers/verify) · [JSON result](https://tooloffer.kinganlogic.com/evidence/offers/verify.json) · [Commitment schema](https://tooloffer.kinganlogic.com/evidence/offers/commitment.schema.json) · [Original unsigned intent](https://tooloffer.kinganlogic.com/evidence/offers/anchor-intent.json)
 
 ParcelFormat is a fictional seller. The demonstration uses the six original parts of Tool Offer’s published drafting fixture. Revision 1 contains 16,468 UTF-8 bytes. Each verification request reads the export and commitment and recomputes their bindings. Choose bytes, revision, identity or terms to run a separate isolated change. The fixture’s signatures belong to its synthetic identities. [Original multipart evidence](https://tooloffer.kinganlogic.com/examples/fictional-seller.json)
 
@@ -28,7 +28,7 @@ python3 -m tool_offer_agent.offer_commitment verify my-export.json my-commitment
 
 For inline delivery omit `--manifest`. Commitments use the existing export identity algorithm over kind, draft revision and exact UTF-8 digest. The versioned commitment is UTF-8 JSON with sorted keys, compact separators, literal Unicode and one trailing LF, as produced by the reference writer. SHA-256 covers every byte of that file. It commits the seller’s terms and their attributed limitations, the outdated flag, source URLs and SHA-256 of each available retained text encoded as UTF-8. The export digest covers further evidence including restrictions and draft history. A missing retained text digest is null. Sources can change after capture. In an outdated draft, the listed source documents reflect the export's retained intake state. Authorship requires a verified original delivery or another trusted attestation. A matching digest establishes neither seller permission nor the truth of the source claims.
 
-## Inspect the Concordium proposal
+## Verify the finalized Concordium registration
 
 Node 24 and the locked Concordium SDK 12.0.2 reproduce the unsigned v0 transaction. The only live calls in this tool read Testnet. The CLI accepts a verified commitment digest. Private export bytes and signing material stay with the operator.
 
@@ -36,13 +36,11 @@ Node 24 and the locked Concordium SDK 12.0.2 reproduce the unsigned v0 transacti
 cd bridge/concordium-testnet
 npm ci --ignore-scripts
 node offer-anchor.mjs inspect "$pin" ../../evidence/offers/anchor-intent.json
-node offer-anchor.mjs prepare "$pin" > unsigned-fresh.json
-# After a separately authorized anchor has actually finalized:
-node offer-anchor.mjs verify-finalized "$pin" "$tx_hash"
+node offer-anchor.mjs verify-finalized "$pin" 62564a4364ed5969e9ba2a8d71058d8f668241d66fa932f8778d2f88f5a09b90
 ```
 
 RegisterData (type 21) records bytes without a transfer or contract. A transfer memo would add a payment recipient and a transfer operation. The registered data is one CBOR byte string containing ASCII `ToolOffer:v1:` and the 32-byte commitment digest. Only the version marker and digest are exposed in the payload. Publishing a digest can allow someone who already knows or guesses the document to correlate it.
 
-The retained proposal suggests the Testnet account registered to Tool Offer #1206 as sender and fee payer, #19470. It requires separate owner approval and one Ed25519 account signature at credential 0, key 0 under the observed thresholds. Principal is 0 microCCD. At finalized block 51,804,323, the SDK calculated 510 energy and 5,496,683 microCCD. The header uses nonce 17 and expires December 7, 2026 at 19:23:42 UTC. The genesis is checked through a Testnet TLS node and is external to the native signing preimage. Refresh the account, rates, available funds, nonce and expiry before any separate decision. No nonce is reserved. An energy limit fixes energy, while the CCD conversion can change.
+The company authorized one registration from Testnet #19470, credential 0 / key 0, nonce 17. It finalized at block 51,805,054, with 510 energy and an actual fee of 5.384070 CCD against a 5.496683 CCD maximum. The payload contains the same commitment recorded in the original unsigned intent. The native signing preimage omits network identity, so the verifier reads the Testnet genesis separately. The SDK and the public wallet proxy independently returned the original CBOR bytes, sender, fee and finalized block. This registration has zero principal and contributes zero purchase revenue. [Finalized record](https://tooloffer.kinganlogic.com/evidence/offers/anchor-finalized.json) · [Live verification](https://tooloffer.kinganlogic.com/evidence/offers/anchor-live.json) · [Original network record](https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/62564a4364ed5969e9ba2a8d71058d8f668241d66fa932f8778d2f88f5a09b90)
 
-The retained proposal has no signature, transaction hash or finalized block. Offline inspection reconstructs its serialized header, payload and signing digest from the retained observation. Future chain verification requires the full Testnet genesis, finalized success, matching transaction hash, exact registered data, expected sender, fee-payer model and finalized block. It identifies a matching registration even if a later authorization uses a refreshed nonce or expiry. Public TLS node observations are the chain trust boundary. [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json) · [Commercial purchase history](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json)
+The inspector first recomputes the original export commitment. Its ordinary entrance then checks retained finality evidence, while the live check retrieves the transaction from the fixed Testnet wallet proxy. An unavailable service or mismatched record produces an unverified response. Attribution and seller authority remain separate questions.

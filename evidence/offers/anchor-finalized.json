@@ -1,0 +1,27 @@
+{
+  "schema": "TOOL_OFFER_FINALIZED_ANCHOR_V1",
+  "network": "concordium:testnet",
+  "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+  "operation": "registerData",
+  "principal_microccd": "0",
+  "commitment_sha256": "7e0c8d3fc54e38085083bdf370a09827470310bf6633c97775449d8d448aa968",
+  "fee_payer": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+  "energy": "510",
+  "maximum_fee_microccd": "5496683",
+  "finalized_height": "51805054",
+  "block_time": "2026-12-07T18:48:01.033Z",
+  "wallet_proxy_url": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/62564a4364ed5969e9ba2a8d71058d8f668241d66fa932f8778d2f88f5a09b90",
+  "grpc_endpoint": "grpc.testnet.concordium.com:20000",
+  "observed_at": "2026-12-07T18:49:21.577Z",
+  "wallet_proxy": {
+    "blockHashes": [
+      "8d647dd855d7dd4268fddeb0ffdce012cda419e59d59e200eb976102bdef7f6c"
+    ],
+    "cost": "5384070",
+    "outcome": "success",
+    "registeredData": "582d546f6f6c4f666665723a76313a7e0c8d3fc54e38085083bdf370a09827470310bf6633c97775449d8d448aa968",
+    "sender": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+    "status": "finalized",
+    "transactionHash": "62564a4364ed5969e9ba2a8d71058d8f668241d66fa932f8778d2f88f5a09b90"
+  }
+}

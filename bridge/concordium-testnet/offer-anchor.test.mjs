@@ -24,7 +24,7 @@ test('isolated SDK outcome requires successful finalized RegisterData, exact dat
   const hash='2'.repeat(64);
   const summary={type:'accountTransaction',transactionType:'registerData',hash:TransactionHash.fromHexString(hash),
     sender:AccountAddress.fromBase58(owner),dataRegistered:{tag:'DataRegistered',data:registeredBytes(pin).toString('hex')},
-    energyCost:Energy.create(510n),cost:CcdAmount.fromMicroCcd(100n)};
+    energyCost:Energy.create(510n),cost:100n};
   const result=s=>({status:'finalized',outcome:{blockHash:BlockHash.fromHexString('1'.repeat(64)),summary:s}});
   assert.equal(verifyOutcome(pin,hash,result(summary)).commitment_sha256,pin);
   for (const status of ['received','committed',undefined]) assert.throws(()=>verifyOutcome(pin,hash,{status}));

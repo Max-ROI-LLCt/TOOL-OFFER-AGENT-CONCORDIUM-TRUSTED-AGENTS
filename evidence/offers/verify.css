@@ -1,0 +1,21 @@
+.offer-evidence .proof-head{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:3.5rem 0 2rem}
+.offer-evidence .proof-head h1{margin:.4rem 0 1rem;line-height:1.06}
+.offer-evidence .proof-head img{border:1px solid var(--line);border-radius:1.25rem}
+.offer-evidence .product-panel h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.35rem 0 .8rem}
+.offer-evidence .product-panel .eyebrow{margin:0}
+.offer-evidence .product-panel a,.offer-evidence .proof-links a:not(.button){color:var(--cyan);text-underline-offset:.18em}
+.offer-evidence .product-panel code{word-break:break-all}
+.offer-evidence #challenges{padding-top:2.6rem;scroll-margin:1rem}
+.offer-evidence .challenge-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin:1.3rem 0}
+.offer-evidence .challenge-card,.offer-evidence .challenge-result{border:1px solid var(--line);border-radius:12px;background:#101c32;padding:1.1rem}
+.offer-evidence .challenge-card{display:block;text-decoration:none}
+.offer-evidence .challenge-card strong,.offer-evidence .challenge-result strong{color:var(--cyan)}
+.offer-evidence .challenge-card span{display:block;color:#c1cde0;font-size:.9rem;margin-top:.4rem}
+.offer-evidence .challenge-card:hover,.offer-evidence .challenge-card[aria-current]{border-color:var(--cyan)}
+.offer-evidence a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+.offer-evidence .challenge-result{border-left:4px solid var(--cyan);margin-top:1rem}
+.offer-evidence .challenge-result p{margin-bottom:0}
+.offer-evidence .proof-links{padding:2rem 0 3.5rem}
+.offer-evidence .site-footer nav{flex-wrap:wrap}
+@media(max-width:850px){.offer-evidence .challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.offer-evidence .proof-head{padding:2.5rem 0 1.5rem}.offer-evidence .proof-head img{display:none}.offer-evidence .challenge-grid{grid-template-columns:1fr}.offer-evidence .nav-inner{flex-wrap:wrap;gap:.65rem;padding-block:1rem}.offer-evidence .site-header nav{display:flex;gap:1rem}}

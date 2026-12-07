@@ -92,8 +92,9 @@ export function verifyOutcome(pin, hash, status) {
   assert.equal(summary.dataRegistered?.tag, 'DataRegistered');
   assert.equal(summary.dataRegistered.data, hex(registeredBytes(pin)), 'Registered commitment differs');
   assert.equal(summary.sponsor, undefined);
+  assert.ok(typeof summary.cost === 'bigint' && summary.cost >= 0n, 'Invalid finalized account transaction cost');
   return {hash,block:BlockHash.toHexString(blockHash),sender:owner,commitment_sha256:pin,
-    cost_microccd:CcdAmount.toMicroCcd(summary.cost).toString(),energy:String(summary.energyCost.value)};
+    cost_microccd:summary.cost.toString(),energy:String(summary.energyCost.value)};
 }
 
 async function main([mode,pin,arg,...rest]) {

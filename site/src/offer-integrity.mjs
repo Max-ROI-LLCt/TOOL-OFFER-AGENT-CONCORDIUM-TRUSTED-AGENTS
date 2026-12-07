@@ -35,16 +35,62 @@ export async function verifyOffer(bytes, commitmentBytes, expected) {
     retained_sources:sources.length,chain_anchor:'unverified'};
 }
 
+const transaction = '62564a4364ed5969e9ba2a8d71058d8f668241d66fa932f8778d2f88f5a09b90';
+const owner = '4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY';
+const block = '8d647dd855d7dd4268fddeb0ffdce012cda419e59d59e200eb976102bdef7f6c';
+const proxyUrl = 'https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/'+transaction;
+function verifyRegistration(observation, pin) {
+  expect(observation.status==='finalized' && observation.outcome==='success' &&
+    observation.transactionHash===transaction && equal(observation.blockHashes,[block]) &&
+    observation.registeredData==='582d546f6f6c4f666665723a76313a'+pin &&
+    observation.sender===owner && observation.cost==='5384070','anchor_mismatch');
+  return {transaction,block,fee_microccd:observation.cost,sender:owner,operation:'registerData',principal_microccd:'0'};
+}
+
 const cases = {bytes:'exact_bytes',revision:'revision',identity:'export_id',terms:'terms'};
+const challenges = {
+  bytes:['Change offer bytes','Append a byte to the exact export.','Exact byte length and digest'],
+  revision:['Replace revision','Present the export as a newer draft.','Draft revision'],
+  identity:['Substitute export ID','Swap the identity in the delivery record.','Original export identity'],
+  terms:['Alter seller terms','Replace the committed price.','Seller terms']
+};
+
+function renderOffer(result,challenge) {
+  const selected = challenge && challenges[challenge];
+  const query = selected ? '?challenge='+challenge : '';
+  const nav = '<a class="skip-link" href="#main">Skip to verification</a><header class="site-header"><div class="container nav-inner"><a class="brand" href="/">TOOL OFFER<span class="accent-dot"> / </span>KINGAN LOGIC</a><nav aria-label="Main"><a href="/">Overview</a><a href="/examples/">Example</a><a href="/machine/">Machine access</a></nav></div></header>';
+  const links = '<footer class="site-footer"><div class="container"><nav aria-label="Evidence resources"><a href="/evidence/orders/">Commercial evidence</a><a href="guide.md">Public verifier guide</a><a href="/machine/">Machine access</a></nav></div></footer>';
+  const head = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Verify an exported offer | Tool Offer</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/product.css"><link rel="stylesheet" href="/evidence/offers/verify.css"><link rel="alternate" type="application/json" href="verify.json'+query+'"></head><body class="product-page offer-evidence">'+nav;
+  if(result.error) return head+'<main class="container product-hero" id="main"><h1>Unknown challenge</h1><p class="product-lede">Select one supported property to test.</p><a class="button button-primary" href="verify#challenges">View the four challenges</a></main>'+links+'</body></html>';
+  const doc=result.export, anchor=result.anchor;
+  const outcome = result.challenge ? '<aside role="status" class="challenge-result"><strong>Changed evidence rejected</strong><p>'+selected[2]+' failed after the isolated change. The original offer still verifies.</p></aside>' : '';
+  const cards=Object.entries(challenges).map(([key,[label,detail]])=>'<a class="challenge-card" href="?challenge='+key+'#challenges"'+(key===challenge?' aria-current="true"':'')+'><strong>'+label+'</strong><span>'+detail+'</span></a>').join('');
+  return head+'<main class="container" id="main"><section class="product-hero proof-head"><div><p class="eyebrow">OFFER EVIDENCE / PARCELFORMAT</p><h1>Verify an exported offer</h1><p class="product-lede">Inspect the fictional seller’s original draft and the commitment registered on Concordium Testnet. No wallet required.</p></div><img src="/assets/tool-offer-emblem.png" width="112" height="112" alt=""></section>'+
+    '<div class="product-grid" aria-label="Verification outcome"><section class="product-panel"><p class="eyebrow">DOCUMENT INTEGRITY</p><h2>Document '+result.document+'</h2>'+
+    (doc?'<p>Revision '+doc.revision+' · '+doc.total_bytes.toLocaleString('en-US')+' UTF-8 bytes · '+result.retained_sources+' retained source</p><dl><dt>Commitment · SHA-256</dt><dd><code>'+result.commitment_sha256+'</code></dd></dl>':'<p>The required evidence could not be verified.</p>')+
+    '<p><a href="parcel-export.json">Exact export</a> · <a href="parcel-commitment.json">Commitment file</a></p></section>'+
+    '<section class="product-panel"><p class="eyebrow">CONCORDIUM TESTNET</p><h2>'+(anchor?'Anchor finalized':'Anchor unverified')+'</h2>'+
+    (anchor?'<p>Block 51,805,054 · Account #19470 · 5.384070 CCD fee</p><dl><dt>RegisterData transaction</dt><dd><code>'+transaction+'</code></dd></dl><p>Registered the digest with zero principal. This check reads retained finality evidence.</p>':'<p>The finality evidence is unavailable or inconsistent.</p>')+
+    '<p><a href="anchor-live.json">Check live chain data</a> · <a href="anchor-finalized.json">Finalized record</a></p></section></div>'+
+    '<section class="product-section" id="challenges"><h2>Challenge the evidence</h2><p>Choose a change. The verifier tests it on a copy of the public evidence.</p>'+outcome+'<div class="challenge-grid">'+cards+'</div></section>'+
+    '<section class="proof-links"><h2>Verify independently</h2><div class="actions"><a class="button button-primary" href="guide.md">Run the public verifier</a><a class="button button-secondary" href="verify.json'+query+'">Machine result</a></div><p class="product-note">Source attribution describes the text retained during drafting. Seller identity, permission to sell and current source accuracy require separate evidence.</p></section></main>'+links+'</body></html>';
+}
+
 export async function offerIntegrity(request,env) {
   const url = new URL(request.url);
-  if (![base+'verify',base+'verify.json'].includes(url.pathname)) return null;
+  const live = url.pathname === base+'anchor-live.json';
+  if (!live && ![base+'verify',base+'verify.json'].includes(url.pathname)) return null;
   const headers = {'Cache-Control':'no-store','X-Content-Type-Options':'nosniff',
-    'Content-Security-Policy':"default-src 'none'; style-src 'self'; frame-ancestors 'none'; base-uri 'none'"};
+    'Content-Security-Policy':"default-src 'none'; style-src 'self'; img-src 'self'; frame-ancestors 'none'; base-uri 'none'"};
   if (!['GET','HEAD'].includes(request.method)) return new Response(null,{status:405,headers:{...headers,Allow:'GET, HEAD'}});
   const challenge = url.searchParams.get('challenge');
-  if ([...url.searchParams.keys()].some(k=>k!=='challenge') || url.searchParams.size>1 ||
-      (challenge!==null && !Object.hasOwn(cases,challenge))) return Response.json({error:'invalid_challenge'},{status:400,headers});
+  if (url.searchParams.getAll('challenge').length>1 || (live && challenge!==null) ||
+      (challenge!==null && !Object.hasOwn(cases,challenge))) {
+    const failure={error:'invalid_challenge'};
+    const json=url.pathname.endsWith('.json');
+    return new Response(request.method==='HEAD'?null:json?JSON.stringify(failure):renderOffer(failure,null),
+      {status:400,headers:{...headers,'Content-Type':json?'application/json':'text/html; charset=utf-8'}});
+  }
   const read = async name => {
     const response = await env.ASSETS.fetch(new Request(origin+base+name));
     if (response.status!==200) throw Error('evidence_unavailable');
@@ -54,6 +100,19 @@ export async function offerIntegrity(request,env) {
   try {
     const [bytes,record] = await Promise.all([read('parcel-export.json'),read('parcel-commitment.json')]);
     result = await verifyOffer(bytes,record,parcelPin);
+    const receipt = JSON.parse(decode(await read('anchor-finalized.json')));
+    expect(receipt.schema==='TOOL_OFFER_FINALIZED_ANCHOR_V1' && receipt.commitment_sha256===result.commitment_sha256 &&
+      receipt.genesis==='4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796' &&
+      receipt.network==='concordium:testnet' && receipt.finalized_height==='51805054' && receipt.fee_payer===owner &&
+      receipt.operation==='registerData' && receipt.principal_microccd==='0' && receipt.energy==='510','anchor_metadata');
+    result.anchor=verifyRegistration(receipt.wallet_proxy, result.commitment_sha256);
+    result.chain_anchor='verified_from_retained_finality';
+    if (live) {
+      const response=await fetch(proxyUrl,{redirect:'error',signal:AbortSignal.timeout(12000)});
+      expect(response.ok,'anchor_service_unavailable');
+      result.anchor=verifyRegistration(await response.json(),result.commitment_sha256);
+      result.chain_anchor='verified_from_live_testnet_proxy';
+    }
     if (challenge) {
       let testBytes=bytes, testRecord=record;
       const changed=JSON.parse(decode(record));
@@ -76,14 +135,5 @@ export async function offerIntegrity(request,env) {
   }
   if (url.pathname.endsWith('.json')) return new Response(request.method==='HEAD'?null:JSON.stringify(result,null,2),
     {status,headers:{...headers,'Content-Type':'application/json'}});
-  const html='<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Verify an exported offer | Tool Offer</title><link rel="stylesheet" href="/product.css"><main class="product-section"><a href="/evidence/orders/">Tool Offer evidence</a><h1>Verify an exported offer</h1>'+
-    '<p>ParcelFormat is a fictional seller offer from the public six-part drafting example. This request checks its exact UTF-8 bytes, revision, seller terms and retained source text.</p>'+
-    '<p><strong>Document '+result.document+'</strong></p>'+
-    (result.export?'<p>Revision '+result.export.revision+' · '+result.export.total_bytes+' bytes · '+result.retained_sources+' retained source</p>':'')+
-    '<p>Testnet anchoring is prepared and unsigned. There is no finalized transaction in this evidence.</p>'+
-    '<p><a href="verify.json'+url.search+'">Machine result</a> · <a href="parcel-export.json">Exact export</a> · <a href="parcel-commitment.json">Commitment</a> · <a href="anchor-intent.json">Unsigned intent</a> · <a href="guide.md">Run locally</a></p>'+
-    '<h2>Challenge a property</h2><p>'+Object.keys(cases).map(k=>'<a href="?challenge='+k+'">'+k+'</a>').join(' · ')+'</p>'+
-    (result.challenge?'<p role="status">Isolated change to '+challenge+' rejected by '+result.challenge.check+'.</p>':'')+
-    '<p>Attribution describes text retained during drafting. Seller identity, permission to sell and current source accuracy require separate evidence.</p></main></html>';
-  return new Response(request.method==='HEAD'?null:html,{status,headers:{...headers,'Content-Type':'text/html; charset=utf-8'}});
+  return new Response(request.method==='HEAD'?null:renderOffer(result,challenge),{status,headers:{...headers,'Content-Type':'text/html; charset=utf-8'}});
 }

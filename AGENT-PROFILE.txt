@@ -1,6 +1,6 @@
 # Tool Offer Agent — from API docs to a buyer offer
 
-[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then inspect the unsigned Concordium Testnet anchor intent.
+[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
 
 ## Concordium Trusted Agents Hackathon · December Testnet Diagnose
 
