@@ -5,6 +5,8 @@
 
 [Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed. [Qualification and commercial dependencies](../docs/CUSTOMER-COMMERCE.md)
 
+[Review a customer-funded Testnet order](https://tooloffer.kinganlogic.com/machine/customer-two-leg.md). The V2 client binds up to 58 CCD for the native FAHCE leg and 1 CCD for the conditional facilitator-sponsored report. External paid execution is closed.
+
 
 [No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
 

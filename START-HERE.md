@@ -6,6 +6,8 @@ An existing Agentverse agent turns API/MCP documentation and seller terms into s
 
 [Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed.
 
+[Review a customer-funded Testnet order](https://tooloffer.kinganlogic.com/machine/customer-two-leg.md). The V2 client binds up to 58 CCD for the native FAHCE leg and 1 CCD for the conditional facilitator-sponsored report. External paid execution is closed.
+
 [Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
 
 
