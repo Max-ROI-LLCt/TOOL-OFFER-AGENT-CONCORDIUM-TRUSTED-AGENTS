@@ -1,12 +1,14 @@
 # Tool Offer Agent — deployed correction release
 
+The official MCP Registry published [com.kinganlogic/tool-offer-agent@1.5.0](https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0) on 2026-12-07T23:34:46.903332Z. [Read the publication record.](evidence/testnet-protocols/registry-publication.json)
+
 **December 7 Testnet machine interface 1.5.0.** A real customer proved a credential predicate in Concordium Wallet. Judges can inspect the sanitized receipt, repeat the official Registry MCP checks, verify an A2A response from the original agent, and inspect a finalized third-party USDT transfer. [Demonstration and reproduction](evidence/testnet-protocols/README.md) · [Live evidence](https://tooloffer.kinganlogic.com/evidence/protocols/)
 
 **December 2 update.** The private machine checkout serves Worker v29 at 100% traffic. Its retained suite passed 116 Node and 78 Python regressions. The optional Agentverse handoff was published to the existing Tool Offer agent and its hosted source was read back. Live chat was offline at release verification. [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
 
 Deployment completed November 7, 2026 UTC. This deployment note supplements the exact tested source selection; it does not rewrite its historical implementation reports or publication evidence.
 
-## Current deployment
+## November 7 deployment
 
 - Public product/application version: **Tool Offer Agent 1.4.9**.
 - Release identifier: `66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19`.
@@ -19,7 +21,7 @@ Deployment completed November 7, 2026 UTC. This deployment note supplements the 
 
 `evidence/deployed-corrections.json` is the sanitized, unsigned engineering verification record. `evidence/releases/revision-86/hosted-source.json.gz` retains the exact deployed Python source, excluding the hosted environment; its adjacent manifest records every member hash. Those files are not a new registry receipt or an independent attestation.
 
-The separate registry publication remains `com.kinganlogic/tool-offer-agent` **1.4.9**, published `2026-11-07T03:32:16.914361Z`, active/latest at the owner-supplied official readback. Its historical source correspondence is retained in `machine/registry-publication.json`. This correction deployment did not republish, reenroll or rotate keys.
+At the time of that release the registry listed `com.kinganlogic/tool-offer-agent` **1.4.9**, published `2026-11-07T03:32:16.914361Z`, active/latest at the owner-supplied official readback. Its historical source correspondence is retained in `machine/registry-publication.json`. This correction deployment did not republish, reenroll or rotate keys.
 
 ## Tested package and publication preparation
 

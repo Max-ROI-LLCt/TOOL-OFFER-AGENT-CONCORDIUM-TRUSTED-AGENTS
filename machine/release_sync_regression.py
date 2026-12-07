@@ -1,0 +1,43 @@
+"""Adverse cases for the same decision function used for live release closeout."""
+import json
+from release_sync import compare
+
+def exercise(contract,bodies):
+    results=[]
+    def rejected(label, key, changed, expected):
+        sample=bodies.copy()
+        if changed is None:
+            del sample[key]
+        else:
+            sample[key]=changed
+        errors=compare(contract,sample)
+        if not any(expected in error for error in errors):
+            raise RuntimeError(f'{label} failed to reject the changed observation: {errors}')
+        results.append(label)
+    def altered(key, path, value):
+        data=json.loads(bodies[key]); parent=data
+        for field in path[:-1]:
+            parent=parent[field]
+        parent[path[-1]]=value
+        return json.dumps(data).encode()
+    cases=[
+        ('stale official latest','official latest',['server','version'],'0.0.0','official latest server'),
+        ('inactive version entry','official version',['_meta','io.modelcontextprotocol.registry/official','status'],'deprecated','official version publication state'),
+        ('live MCP schema changed','tools/list',['result','tools',0,'inputSchema'],{},'MCP definition'),
+        ('stale machine manifest','manifest.json',['version'],'0.0.0','manifest.json'),
+        ('missing REST operation','openapi.json',['paths'],{},'REST operation set'),
+        ('stale A2A endpoint','/.well-known/agent-card.json',['url'],'https://example.invalid','A2A protocol binding'),
+        ('A2A transport unavailable','A2A method check',['error','code'],-32603,'A2A route'),
+        ('wrong Agentverse identity','Agentverse',['address'],'different','original Agentverse identity'),
+        ('stale API catalog','.well-known/api-catalog',['linkset'],[],'api-catalog'),
+        ('omitted MCP descriptor tools','.well-known/mcp.json',['tools'],[],'MCP descriptor'),
+        ('stale machine capabilities','capabilities/machines',['tools'],[],'capabilities/machines full catalog'),
+        ('changed customer authority','manifest.json',['x-customer-two-leg','external_paid_settlement'],'OPEN','customer settlement'),
+        ('stale public judging contract','judging machine/release-sync.json',['server','version'],'0.0.0','published judging contract')]
+    for label,key,path,value,expected in cases:
+        rejected(label,key,altered(key,path,value),expected)
+    for key in ['/','/machine/','/examples/','/instructions.md','/llms.txt','/machine/ markdown']:
+        rejected('stale website or instructions '+key,key,b'obsolete',key)
+    rejected('altered real-holder evidence','evidence/testnet-protocols/holder-receipt.json',b'{}','judging evidence holder-receipt.json')
+    rejected('unavailable registry','official latest',None,'official registry')
+    return results

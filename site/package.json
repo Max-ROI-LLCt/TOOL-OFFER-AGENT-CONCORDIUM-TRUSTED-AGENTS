@@ -11,7 +11,7 @@
     "release:check": "python3 ../machine/release.py check",
     "discovery:check": "python3 ../machine/discovery.py check",
     "discovery:sync": "python3 ../machine/discovery.py sync",
-    "discovery:live": "python3 ../machine/discovery.py live"
+    "discovery:live": "python3 ../machine/release_sync.py"
   },
   "dependencies": {
     "@noble/curves": "2.4.0",

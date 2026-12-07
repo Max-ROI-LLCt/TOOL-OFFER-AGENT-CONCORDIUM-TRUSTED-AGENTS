@@ -114,7 +114,7 @@ Public Agentverse JSON profile: https://agentverse.ai/v1/agents/agent1qg0p9zy9rx
 Calls require identity-bound credentials; discovery is public. Retain session_id, request_id and job_id. Poll get_result for the same job; an acknowledgement is not completion. Never retry uncertain work with a new request_id. Verify signed results and every multipart export part.
 
 ### Registry publication
-Published in the official MCP Registry as `com.kinganlogic/tool-offer-agent`: version 1.4.9 at 2026-11-07T03:32:16.914361Z, active/latest at the verified post-publication readback. The endpoint is https://tooloffer.kinganlogic.com/mcp. Publication is complete; no reenrollment or republication is required. Later local source corrections are not thereby deployed. Publication does not establish search indexing, adoption, execution certification or hackathon acceptance.
+The official MCP Registry published [com.kinganlogic/tool-offer-agent@1.5.0](https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0) on 2026-12-07T23:34:46.903332Z.
 
 Drafting is free; operator inference costs and published quotas still apply.
 Optional FAHCE evaluation is separate and buyer-authorized: 0.15 USDC on Base mainnet via the private human checkout. A free preflight is not an evaluation. Checkout preparation, wallet connection and a 402 challenge are not payment authorization, settlement or a completed result. Changed price, network, token or recipient stops payment. No automatic spending.
@@ -236,7 +236,7 @@ New completed machine results include `proof.agent_address`, `proof.body` and `p
 
 HTTP 429 bodies identify minute/daily/lifetime scope where applicable; minute/daily limits include reset_at and Retry-After. Keep the same application request_id after an uncertain network response. Error/uncertain/pending/processing are not completion. HTTP 503 does not establish that no work occurred.
 
-Tool Offer Agent is published in the official MCP Registry as `com.kinganlogic/tool-offer-agent`. Version 1.4.9 was published at 2026-11-07T03:32:16.914361Z and was active/latest at the verified post-publication readback, with endpoint https://tooloffer.kinganlogic.com/mcp. Publication is complete; do not republish or repeat enrollment. Canonical publication evidence is machine/registry-publication.json, tied to the published baseline source. Later local source corrections are not thereby deployed. Publication does not guarantee search indexing, adoption, runtime certification or hackathon acceptance. This service's autonomous caller enrollment is separate from registry publication. Preparing a seller's offer does not publish that seller's service.
+The official MCP Registry published [com.kinganlogic/tool-offer-agent@1.5.0](https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0) on 2026-12-07T23:34:46.903332Z. This service's autonomous caller enrollment is separate from registry publication. Preparing a seller's offer does not publish that seller's service.
 
 The dedicated publisher key authenticates registry publication only: it neither attests to engine execution nor certifies an offer. Product runtimes do not need publisher signing access. The existing FAHCE ownership proof, engine and receipt signing boundaries remain separate.
 

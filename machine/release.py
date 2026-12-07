@@ -534,6 +534,9 @@ def verify_site(manifest):
         raise ValueError("Published machine discovery is stale")
     run(["node", "machine/readback.mjs", "--work", str(WORK)])
     receipt["public_discovery"] = verify_live(ROOT, read(ROOT / "machine/contract.json"))
+    sync_readback = WORK / "release-synchronization.json"
+    run([sys.executable, str(ROOT / "machine/release_sync.py"), "--output", str(sync_readback)])
+    receipt["release_synchronization"] = read(sync_readback)
     receipt["website_deployed"] = True
     receipt["website_checked_at"] = datetime.now(timezone.utc).isoformat()
     (WORK / "receipt.json").write_text(encoded(receipt))

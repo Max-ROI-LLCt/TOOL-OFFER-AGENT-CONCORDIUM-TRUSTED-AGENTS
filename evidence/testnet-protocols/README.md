@@ -1,5 +1,7 @@
 # Tool Offer on Concordium Testnet
 
+The official MCP Registry published [com.kinganlogic/tool-offer-agent@1.5.0](https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0) on 2026-12-07T23:34:46.903332Z. [Publication record](registry-publication.json)
+
 ## Verify the holder demonstration
 
 [Read the sanitized receipt](holder-receipt.json). A consenting customer used Concordium Wallet for Web. Tool Offer verified the exact date-of-birth range predicate against the deployed credential commitments at finalized block 51,811,522, identity provider 0. The date stayed in the wallet. The receipt records a relying-party observation. Public replay of the holder’s private presentation is unavailable.

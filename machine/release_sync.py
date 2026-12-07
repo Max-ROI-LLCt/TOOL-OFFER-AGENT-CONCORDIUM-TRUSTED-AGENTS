@@ -1,0 +1,240 @@
+"""Read the public production interfaces and compare them with the reviewed release contract."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from hashlib import sha256
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import sys
+import time
+from urllib.error import HTTPError
+from urllib.parse import quote, urljoin
+from urllib.request import Request, urlopen
+
+SITE = 'https://tooloffer.kinganlogic.com'
+REPO = 'Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS'
+REGISTRY = 'https://registry.modelcontextprotocol.io/v0.1/servers/'
+PROOF = '/evidence/protocols/'
+JUDGING = 'evidence/testnet-protocols/'
+CONTRACT = Path(__file__).with_name('release-sync.json')
+DOCUMENTS = ['manifest.json','capabilities/machines','.well-known/mcp.json','.well-known/api-catalog','openapi.json','discovery-surfaces.json']
+
+def utc():
+    return datetime.now(timezone.utc).isoformat()
+
+def canonical(value):
+    return sha256(json.dumps(value, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode()).hexdigest()
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = set()
+        self.version = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == 'a' and a.get('href'):
+            self.hrefs.add(urljoin(SITE, a['href']))
+        if tag == 'meta' and a.get('name') == 'tool-offer-version':
+            self.version = a.get('content')
+
+def request(url, rpc=None, accept=None):
+    headers = {'User-Agent':'ToolOffer-public-read/1.0', 'Cache-Control':'no-cache', 'Accept':accept or 'application/json'}
+    body = None
+    if rpc is not None:
+        headers.update({'Content-Type':'application/json','Accept':'application/json, text/event-stream'})
+        body = json.dumps({'jsonrpc':'2.0', 'id':1, **rpc}).encode()
+    for attempt in range(2):
+        try:
+            with urlopen(Request(url, data=body, headers=headers), timeout=20) as r:
+                if r.status != 200 or r.url != url:
+                    raise ValueError(f'unexpected response {r.status} at {r.url}')
+                return r.read()
+        except (OSError, HTTPError) as exc:
+            if attempt or (isinstance(exc, HTTPError) and exc.code < 500):
+                raise
+            time.sleep(1)
+
+def sources(contract, head):
+    server = contract['server']
+    version = server['version']
+    ref = REGISTRY + quote(server['name'],safe='') + '/versions/'
+    raw = f'https://raw.githubusercontent.com/{REPO}/{head}/'
+    urls = {p:(SITE+'/'+p,None,None) for p in DOCUMENTS}
+    for path in ['/', '/machine/', '/examples/']:
+        urls[path] = (SITE+path,None,'text/html')
+        urls[path+' markdown'] = (SITE+path,None,'text/markdown')
+    for path in ['/instructions.md','/llms.txt','/.well-known/agent-card.json','/machine/concordium-holder-identity.json']:
+        urls[path] = (SITE+path,None,None)
+    urls.update({
+        'official latest':(ref+'latest',None,None), 'official version':(ref+version,None,None),
+        'Agentverse':('https://agentverse.ai/v1/agents/'+contract['agent_address']+'/profile',None,None),
+        'initialize':(SITE+'/mcp',{'method':'initialize','params':{'protocolVersion':contract['mcp_protocol'],'capabilities':{},'clientInfo':{'name':'tool-offer-release-check','version':'1'}}},None),
+        'tools/list':(SITE+'/mcp',{'method':'tools/list','params':{}},None),
+        'A2A method check':(SITE+'/a2a',{'method':'tools/list','params':{}},None),
+    })
+    for filename in contract['evidence_sha256']:
+        urls[PROOF+filename]=(SITE+PROOF+filename,None,None)
+        urls[JUDGING+filename]=(raw+JUDGING+filename,None,None)
+    for path in ['machine/release-sync.json','README.md','DISCOVERY.md','AGENT-PROFILE.md','AGENT-PROFILE.txt']:
+        urls['judging '+path]=(raw+path,None,None)
+    return urls
+
+def compare(contract, bodies):
+    failures = []
+    def equal(label, actual, expected):
+        if actual != expected:
+            failures.append(label)
+    def check(label, fn):
+        try:
+            fn()
+        except (KeyError, ValueError, TypeError, IndexError, AttributeError) as exc:
+            failures.append(f'{label}: {exc}')
+    def doc(key):
+        return json.loads(bodies[key])
+    def rpc(key):
+        response = doc(key)
+        equal(key+' JSON-RPC envelope', (response['jsonrpc'], response['id']), ('2.0',1))
+        return response
+    server = contract['server']
+    version = server['version']
+    label = server['name']+'@'+version
+    version_url = REGISTRY+quote(server['name'],safe='')+'/versions/'+version
+    entry = {'name':server['name'], 'version':version,'published_at':contract['published_at'],'url':version_url}
+    def registry():
+        for key in ['official latest','official version',PROOF+'registry-publication.json',JUDGING+'registry-publication.json']:
+            value=doc(key)
+            equal(key+' server',value['server'],server)
+            meta=value['_meta']['io.modelcontextprotocol.registry/official']
+            equal(key+' publication state',(meta['status'],meta['isLatest'],meta['publishedAt']),('active',True,contract['published_at']))
+        equal('reviewed MCP remote',server['remotes'],[{'type':'streamable-http','url':SITE+'/mcp'}])
+        equal('prepared server document',doc(PROOF+'registry-server.json'),server)
+    check('official registry',registry)
+
+    def interfaces():
+        names = set(contract['tool_sha256'])
+        init = rpc('initialize')['result']
+        equal('MCP initialization',(init['serverInfo'],init['protocolVersion']),({'name':'tool-offer-agent','version':version},contract['mcp_protocol']))
+        tools = rpc('tools/list')['result']
+        equal('unexamined MCP tools page',tools.get('nextCursor'),None)
+        wire = tools['tools']
+        equal('MCP tool count',len(wire),len(names))
+        definitions = {t['name']:t for t in wire}
+        equal('MCP tool names',set(definitions),names)
+        for key,tool in definitions.items():
+            equal('MCP definition '+key,canonical(tool),contract['tool_sha256'].get(key))
+        for key in DOCUMENTS:
+            value=doc(key)
+            equal(key+' reviewed contents',canonical(value),contract['document_sha256'][key])
+            if key!='discovery-surfaces.json':
+                equal(key+' Registry reference',value['x-registry-publication'],entry)
+        for key in ['manifest.json','capabilities/machines']:
+            m=doc(key)
+            equal(key+' full catalog',m['tools'],wire)
+            equal(key+' identity and release',(m['version'],m['agent_address'],m['release_id']),(version,contract['agent_address'],contract['native_release_id']))
+            equal(key+' A2A binding',m['invocation']['a2a'],{'url':SITE+'/a2a','method':'message/send','card':SITE+'/.well-known/agent-card.json'})
+            equal(key+' customer settlement',m['x-customer-two-leg']['external_paid_settlement'],'CLOSED')
+        descriptor=doc('.well-known/mcp.json')
+        equal('MCP descriptor',(descriptor['version'],descriptor['url'],descriptor['tools']),(version,SITE+'/mcp',[t['name'] for t in wire]))
+        api=doc('openapi.json')
+        equal('OpenAPI origin and version',(api['servers'],api['info']['version']),([{'url':SITE}],version))
+        prefix='/api/machine/'
+        routes={k[len(prefix):]:v['post'] for k,v in api['paths'].items() if k.startswith(prefix)}
+        equal('REST operation set',set(routes),names)
+        for n,op in routes.items():
+            equal('REST schema '+n,(op['operationId'],op['requestBody']['content']['application/json']['schema']),(n,definitions[n]['inputSchema']))
+        equal('OpenAPI A2A card',api['paths']['/a2a']['post']['externalDocs']['url'],SITE+'/.well-known/agent-card.json')
+        guide=doc('/machine/concordium-holder-identity.json')
+        equal('holder guide and MCP schema',guide['tool'],definitions['concordium_holder_identity'])
+        equal('holder authority',(guide['optional'],guide['payment_authorized'],guide['dispatch_authorized']),(True,False,False))
+    check('machine contract',interfaces)
+
+    def agents():
+        card=doc('/.well-known/agent-card.json')
+        equal('A2A card contents',canonical(card),contract['a2a_card_sha256'])
+        equal('A2A protocol binding',(card['version'],card['url'],card['preferredTransport']),(version,SITE+'/a2a','JSONRPC'))
+        equal('A2A route responds to JSON-RPC',rpc('A2A method check')['error']['code'],-32601)
+        profile=doc('Agentverse')
+        equal('original Agentverse identity',profile['address'],contract['agent_address'])
+        for p in ['AGENT-PROFILE.md','AGENT-PROFILE.txt']:
+            equal('Agentverse and judging '+p,profile['readme'].encode(),bodies['judging '+p])
+        for marker in [label,version_url,SITE+'/.well-known/agent-card.json',SITE+'/manifest.json',SITE+PROOF]:
+            equal('Agentverse guide '+marker,marker in profile['readme'],True)
+    check('agent discovery',agents)
+
+    def guides():
+        for path in ['/','/machine/','/examples/']:
+            page=Links();page.feed(bodies[path].decode())
+            equal(path+' interface version',page.version,version)
+            equal(path+' publication link',version_url in page.hrefs,True)
+            equal(path+' manifest link',SITE+'/manifest.json' in page.hrefs,True)
+        for key in ['/ markdown','/machine/ markdown','/examples/ markdown','/instructions.md','/llms.txt']:
+            text=bodies[key].decode()
+            for marker in [label,version_url,SITE+'/manifest.json']:
+                equal(key+' '+marker,marker in text,True)
+    check('website and machine guides',guides)
+
+    def judging():
+        equal('published judging contract',doc('judging machine/release-sync.json'),contract)
+        for name,digest in contract['evidence_sha256'].items():
+            equal('judging evidence '+name,sha256(bodies[JUDGING+name]).hexdigest(),digest)
+            equal('published evidence '+name,bodies[JUDGING+name],bodies[PROOF+name])
+        for name in ['README.md','DISCOVERY.md']:
+            text=bodies['judging '+name].decode()
+            for marker in [label,version_url,JUDGING+'README.md']:
+                equal('judging '+name+' '+marker,marker in text,True)
+    check('judging evidence',judging)
+    return failures
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output',type=Path,help='Write a JSON readback including each URL, UTC time and digest')
+    parser.add_argument('--exercise-drift',action='store_true',help='Also verify that each integration rejects an isolated stale or missing observation')
+    args=parser.parse_args()
+    contract=json.loads(CONTRACT.read_bytes())
+    result={'started_utc':utc(),'reads':{},'failures':[]}
+    bodies={}
+    def fetch_one(item):
+        key,(url,method,accept)=item
+        row={'url':url}
+        try:
+            raw=request(url,method,accept)
+            row.update(sha256=sha256(raw).hexdigest(),bytes=len(raw))
+        except (ValueError,OSError) as exc:
+            raw=None
+            row['error']=str(exc)
+        row['utc']=utc()
+        return key,raw,row
+    try:
+        github='https://api.github.com/repos/'+REPO+'/git/ref/heads/main'
+        head=json.loads(request(github))['object']['sha']
+        if not re.fullmatch(r'[0-9a-f]{40}',head):
+            raise ValueError('Invalid judging commit')
+        result['judging_commit']=head
+        result['reads']['judging main']={'url':github,'utc':utc(),'commit':head}
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for key,raw,row in pool.map(fetch_one,sources(contract,head).items()):
+                result['reads'][key]=row
+                if raw is None:
+                    result['failures'].append(key+': '+row['error'])
+                else:
+                    bodies[key]=raw
+        result['failures'].extend(compare(contract,bodies))
+        if args.exercise_drift and not result['failures']:
+            from release_sync_regression import exercise
+            result['adverse_checks']=exercise(contract,bodies)
+    except (ValueError,OSError,KeyError,RuntimeError) as exc:
+        result['failures'].append(str(exc))
+    result.update(completed_utc=utc(),passed=not result['failures'])
+    if args.output:
+        args.output.write_text(json.dumps(result,indent=2)+'\n')
+    if result['failures']:
+        print('\n'.join(result['failures']),file=sys.stderr)
+        return 1
+    print(f"Verified {contract['server']['name']}@{contract['server']['version']}, {len(contract['tool_sha256'])} tools, {len(result['reads'])} public observations and judging commit {head}.")
+    return 0
+
+if __name__=='__main__':
+    sys.exit(main())

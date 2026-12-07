@@ -1,0 +1,52 @@
+{
+  "server": {
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "com.kinganlogic/tool-offer-agent",
+    "description": "Draft offers, verify Testnet holder proofs and registry cards, and inspect settlement assets.",
+    "title": "Tool Offer Agent",
+    "version": "1.5.0",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://tooloffer.kinganlogic.com/mcp"
+      }
+    ]
+  },
+  "published_at": "2026-12-07T23:34:46.903332Z",
+  "agent_address": "agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a",
+  "native_release_id": "66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19",
+  "mcp_protocol": "2025-11-25",
+  "tool_sha256": {
+    "start_session": "29d2e42bf9abaa99aca6420b3c34e83dbe486be120983c367e53fe3942177775",
+    "send_message": "77371dad282eb6a4de887e58818e14b56e28017b58b6579edb6f0e178a85c6e0",
+    "get_status": "ab1933b497dab4e58d70b4fc028a84b210ad5888aa4b4186ddf183d6bc06c936",
+    "assess_offer_readiness": "2212afa671a7bc326cb4b979cde610d623f1c78fbe6e665ef416412473e99d74",
+    "export_offer": "f79fc9a22cefc144e9d6fc0f33a2e67c89a740410d37c492bd0fcb5d714f08cc",
+    "get_export_part": "37f4bef4752fe919dcc7caa26ef90c5df28f4c5d933b4ef9fa26000a50f81741",
+    "get_result": "8df3b4cc83a3de6ffd815154e240643de6c0000c6358b952d5f96bf9fccc97ac",
+    "verify_seller_onboarding": "a8b4ae164e07a2b8e961a07b0e85ff8abc5228c479e572b425008fe5e0869bc8",
+    "review_testnet_report_decision": "df13a36cbb3ebcf431cfc032260c9b26f6bafef8a502901c32180974f941351f",
+    "review_report_checkout": "ecdd41034739b5cbd16b2ac075dfe9d7752caef69646fba2d4b15e040e8d0a04",
+    "concordium_holder_identity": "9684c69840b5b94b3b51c4a5d50e9af337f5b3057c03545ff874378f000685fd",
+    "verify_testnet_counterparty": "05425c6859068a37dffe102f940217ee99d5347bf47663f515d5234414ee6318",
+    "inspect_testnet_settlement_asset": "2c7e35a2d1f183f181644e800b9e1115df9543f6602f1655227e9c2386171ece"
+  },
+  "document_sha256": {
+    "manifest.json": "2d5469687420b16f48ad654a14b55cef643d4e86d2d5cd49c20dbf1cf75fbeb7",
+    "capabilities/machines": "e9217896d8d0002fefc5d11622ea1ea1e6c1e2ffc405f580078f74d777bac27d",
+    ".well-known/mcp.json": "9af632f4bb693daee45f5d538feb3bd30cdd6f0a2f2d0c81a2acec941a1615b5",
+    ".well-known/api-catalog": "d63f15721abf5670cc4872a8ab26834449ca53b5d880780f6e99d19251bdfd5a",
+    "openapi.json": "6ab08d192489f19f6ec87f0d10d10e95b722df7672e2f9d89f0f56bee2279554",
+    "discovery-surfaces.json": "0e03455704971a3a1a02b35b529910a61fb7adb68a19dbc14a5c244b5d22209d"
+  },
+  "a2a_card_sha256": "d8c5b360983919090b15ee2a708c93e146792b32b5a83e26a15c65f646c67357",
+  "evidence_sha256": {
+    "holder-receipt.json": "1fb2dc637ee6aa2b03bce95a17a0704edee46b3dca0591eb3b92b0c636b60ede",
+    "a2a.json": "04b84e134780636b9d49dfb8d9298fb4d79fa3c936208ec02a9d6ab23f147375",
+    "registry.json": "903bb2ad33109ba32aaaea3d31db31f978b39f5c77008d025c10bb2cee7adb92",
+    "plt.json": "2825f2a18d9b008ba79caa76166d5c6745b2b05835b86dff5985aef1b3ed8067",
+    "registry-publication.json": "19a9d29bd476db224dfbf0caff3cc7f717afb91b6f13b8deff8ec2fa41eb370a",
+    "registry-server.json": "9f7ac5ade8f146134844ce721173eee25c8d9e90c02d3fe26becddf6b43deafb",
+    "README.md": "a5db3a328338b731b090c2694a2d9f6afb98384ddbff4cd4a19ce05c2af89648"
+  }
+}

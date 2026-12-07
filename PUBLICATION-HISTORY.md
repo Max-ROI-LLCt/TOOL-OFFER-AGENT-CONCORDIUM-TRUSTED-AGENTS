@@ -1,5 +1,7 @@
 # Tool Offer Agent — public snapshot and evidence history
 
+The official MCP Registry published [com.kinganlogic/tool-offer-agent@1.5.0](https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0) on 2026-12-07T23:34:46.903332Z. [Read the publication record.](evidence/testnet-protocols/registry-publication.json)
+
 On **December 2, 2026**, FAHCE recorded owner-sponsored Testnet Diagnose invoice `3c31fe11-03e8-468f-bec5-f7a775b640b3` as **PAID**. The buyer transferred **52 CCD** with **zero network fee**. The owner sponsor paid **5.576501 CCD**. The transfer finalized in block **51,574,856**. The original Diagnose input matched the signed response, which returned **`CLEAR_WITH_CEILING`**. [Finalized transfer](https://ccdexplorer.io/testnet/transaction/a16d59f7455ef0e4d96c5a18423f36885b6a05f84a6fb3b9cc049fd86487fa14) · [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
 
 This page records the owner-authorized public snapshot and its documentation/license follow-ups on **November 7, 2026 UTC**. The original private development repository, its history, untracked working files and private authentication are not mirrored here. Product attribution is **By Kingan Logic**; the public repository's GitHub owner is the organization **Max-ROI-LLCt**. These are attribution facts, not a claim about a corporate or DBA relationship.

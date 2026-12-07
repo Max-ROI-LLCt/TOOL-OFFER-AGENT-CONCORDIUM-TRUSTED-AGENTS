@@ -34,7 +34,7 @@ Public Agentverse JSON profile: https://agentverse.ai/v1/agents/agent1qg0p9zy9rx
 Calls require identity-bound credentials; discovery is public. Retain session_id, request_id and job_id. Poll get_result for the same job; an acknowledgement is not completion. Never retry uncertain work with a new request_id. Verify signed results and every multipart export part.
 
 ### Registry publication
-Published in the official MCP Registry as `com.kinganlogic/tool-offer-agent`: version 1.4.9 at 2026-11-07T03:32:16.914361Z, active/latest at the verified post-publication readback. The endpoint is https://tooloffer.kinganlogic.com/mcp. Publication is complete; no reenrollment or republication is required. Later local source corrections are not thereby deployed. Publication does not establish search indexing, adoption, execution certification or hackathon acceptance.
+The official MCP Registry published [com.kinganlogic/tool-offer-agent@1.5.0](https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0) on 2026-12-07T23:34:46.903332Z.
 
 Drafting is free; operator inference costs and published quotas still apply.
 Optional FAHCE evaluation is separate and buyer-authorized: 0.15 USDC on Base mainnet via the private human checkout. A free preflight is not an evaluation. Checkout preparation, wallet connection and a 402 challenge are not payment authorization, settlement or a completed result. Changed price, network, token or recipient stops payment. No automatic spending.
@@ -47,7 +47,13 @@ page, capabilities endpoint, OpenAPI and Agentverse README are mirrors, not comp
 authorities. The public Agentverse v1 JSON profile returns the README directly;
 its v2 administration endpoint is authenticated and is not a discovery link.
 
-## Discovery-only repairs to the current deployed release
+## Published release check
+
+Run `python3 machine/release_sync.py --exercise-drift --output /tmp/tool-offer-release-sync.json` from a fresh checkout. Exit 0 records agreement between the reviewed contract, the official latest and version-specific listings, the live MCP and REST schemas, A2A, Agentverse, website representations, machine instructions and judging evidence at the resolved public commit. Each dependency has a URL, observation time and digest. A failed read or comparison exits nonzero.
+
+For a new release, review the candidate definitions and hashes in `machine/release-sync.json` against staged source before updating production. The asset and schema commitments use SHA-256. JSON contracts use sorted keys, compact separators and UTF-8. Judging artifacts use exact file bytes. The live command reads public data and never enrolls a customer.
+
+## Historical native discovery release procedure
 
 For presentation/metadata repairs that do not change product behavior:
 
@@ -78,8 +84,8 @@ treated as byte-identical source.
 
 Cloudflare and Agentverse cannot publish atomically across providers. A partial
 failure is an incomplete release, never success; the audit directory retains the
-evidence for retry. Arbitrary later dashboard edits are not automatically monitored.
-Use the publishing workflow for changes. No A2A protocol or agent card is added.
+evidence for retry. The current release check also compares public provider data after deployment.
+The historical workflow below qualified the native drafting service. The current release also exposes A2A 0.3.0.
 
 ## Full product releases
 
