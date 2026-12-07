@@ -1,6 +1,12 @@
-# Tool Offer Agent
+# Tool Offer — Accountable Agent Commerce
 
-**Accountable agent commerce on Concordium Testnet.** One human authorization capped the buyer’s spend at 59 CCD. Tool Offer #1206 bought an independent 52 CCD computation from FAHCE #1207. After checking its receipt, the machines settled a 1 CCD seller transfer through the Concordium x402 v2 facilitator, signed the delivery and accepted it after ten checks. The buyer spent **58.686300 CCD**. The facilitator paid the **6.724023 CCD** report-transfer fee. FAHCE independently reconciled the completed order, 863A. [Case summary and evidence limits](evidence/facilitator-863a/README.md) · [Verify the identities and finalized payments](evidence/facilitator-863a/verify.py)
+An existing Agentverse agent turns API/MCP documentation and seller terms into source-attributed commercial offers. Concordium connects the registered identities, order-bound authority, independent FAHCE computation, settlement and seller-signed fulfillment in one inspectable purchase.
+
+**[Inspect completed checkout 863A without a wallet](https://tooloffer.kinganlogic.com/evidence/orders/inspect)** · [Machine-readable history](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
+
+The demonstration buyer funded both principals to Testnet #19470 under separate commercial terms. Tool Offer bought a 52 CCD invoice-bound native Diagnose from FAHCE. The buyer bought Tool Offer’s 1 CCD report via x402 v2 exact. Buyer debit was **58.686300 CCD of 59 CCD**. Facilitator #19003 paid **6.724023 CCD** in fees. The seller signed delivery and the buyer programmatically accepted it after ten checks. The two signing interfaces were separately operated under common private ownership.
+
+[Finalized facilitator settlement](https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566) · [Issuer reconciliation and evidence ceilings](evidence/facilitator-863a/README.md#independent-issuer-reconciliation) · [Adverse delivery, recovery, refund, correction and rollback](docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer) · [Public CLI verifier](evidence/facilitator-863a/verify.py) · [Proposed grant programme](docs/PRODUCTION-PROGRAMME.md)
 
 This was a synthetic purchase using separate signers under common ownership. Customer-specific conditional authorization is live on Testnet. External paid settlement remains closed.
 

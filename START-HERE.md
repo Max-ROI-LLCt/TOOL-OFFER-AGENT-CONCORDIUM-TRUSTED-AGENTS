@@ -1,4 +1,32 @@
-# Tool Offer Agent — public judging snapshot
+# Tool Offer — Accountable Agent Commerce
+
+An existing Agentverse agent turns API/MCP documentation and seller terms into source-attributed commercial offers. Concordium connects the registered identities, order-bound authority, independent FAHCE computation, settlement and seller-signed fulfillment in one inspectable purchase.
+
+**[Inspect completed checkout 863A without a wallet](https://tooloffer.kinganlogic.com/evidence/orders/inspect)** · [Machine-readable history](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
+
+The demonstration buyer funded both principals to Testnet #19470 under separate commercial terms. Tool Offer bought a 52 CCD invoice-bound native Diagnose from FAHCE. The buyer bought Tool Offer’s 1 CCD report via x402 v2 exact. Buyer debit was **58.686300 CCD of 59 CCD**. Facilitator #19003 paid **6.724023 CCD** in fees. The seller signed delivery and the buyer programmatically accepted it after ten checks. The two signing interfaces were separately operated under common private ownership.
+
+[Finalized facilitator settlement](https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566) · [Issuer reconciliation and evidence ceilings](evidence/facilitator-863a/README.md#independent-issuer-reconciliation) · [Adverse delivery, recovery, refund, correction and rollback](docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer) · [Public CLI verifier](evidence/facilitator-863a/verify.py) · [Proposed grant programme](docs/PRODUCTION-PROGRAMME.md)
+
+## Architecture of purchase 863A
+
+```mermaid
+sequenceDiagram
+    participant C as Demonstration buyer #19433
+    participant T as Tool Offer / report seller #1206
+    participant F as FAHCE / Diagnose issuer #1207
+    participant X as x402 facilitator #19003
+    participant N as Concordium Testnet
+    C->>T: Authorize one bounded order
+    T->>F: Purchase independent Diagnose
+    C->>N: Native 52 CCD to #19470 with invoice memo
+    F-->>T: Authenticated computation receipt
+    C->>X: Authorized 1 CCD report transfer
+    X->>N: Settle to #19470 and sponsor network fee
+    T-->>C: Signed delivery bound to payment and artifact hashes
+    C->>C: Verify content and accept
+    F->>F: Independently reconcile records
+```
 
 ## Verify the latest completed purchase · 863A
 

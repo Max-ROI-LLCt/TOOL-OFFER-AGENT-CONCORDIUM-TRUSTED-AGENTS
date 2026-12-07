@@ -1,5 +1,7 @@
 # Tool Offer machine entrance: operator workflow
 
+[No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
+
 **Customer-specific Testnet authority.** Discover `review_report_checkout` with MCP `tools/list`. Authenticated REST and MCP clients use `customer_review`, `customer_authorize` and `customer_status` with their own registered account. A verified conditional instruction leaves external settlement closed. Order 863A used specific demonstration funding and separate machine signing operations. [863A case and verifier](../evidence/facilitator-863a/README.md)
 
 **December Testnet Diagnose.** [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)

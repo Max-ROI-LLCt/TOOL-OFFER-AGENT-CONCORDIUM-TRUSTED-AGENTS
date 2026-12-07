@@ -1,5 +1,7 @@
 # 863A · One authorization, two finalized payments, one accepted delivery
 
+[No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
+
 On December 6, 2026, a buyer authorized one Concordium Testnet order capped at **59 CCD**. Tool Offer #1206 bought an independent computation from FAHCE #1207. A fresh verified receipt and the buyer’s spending policy allowed the report payment to proceed. The Concordium x402 facilitator sponsored and settled that transfer. At **16:13:19 UTC** the buyer’s journal recorded **DELIVERY_ACCEPTED**, one fulfillment and ten passed checks. The buyer spent **58.686300 CCD**.
 
 The product was a synthetic Berlin report. The buyer and seller used distinct account identities and separate signing interfaces under common private ownership. This controlled purchase establishes neither unrelated economic counterparties nor Mainnet revenue.
@@ -51,3 +53,9 @@ FAHCE matched all 36,469 receipt bytes to its held response and independently re
 | 863A | After callback and seller-client repairs and nonspending qualification, a new order completed under one human commercial authorization. Its seller transfer finalized with facilitator sponsorship. FAHCE’s earlier CFF9 and 8DA4 issuer records remained intact. |
 
 **Current customer access.** Authenticated machine clients can review and sign a customer-specific conditional Testnet instruction using their own account. External paid settlement is closed. The demo owner’s authority ended with 863A. External fulfillment still needs an authorized merchant funding source and fee budget for Diagnose, order-bound settlement and customer delivery. The human browser wallet’s sponsor-first interface and the facilitator’s sender-first flow remain incompatible for this report settlement. [Machine discovery](https://tooloffer.kinganlogic.com/machine/) · [MCP endpoint for `tools/list`](https://tooloffer.kinganlogic.com/mcp)
+
+## Reproduce the inspector offline
+
+Run `node evidence/facilitator-863a/inspect.mjs` in Node.js 22.12 or newer. The CLI runs the shared inspector checks on the retained public files. Add `--live` to read both transactions and Concordium’s current badge responses, then hash the retained public cards against the registry commitments. The Python verifier above also fetches both registered card URLs directly. A missing required input or a mismatch gives a nonzero exit. The three `reference_matched` results identify public commitments to records held privately. Their originals remain unavailable for public replay.
+
+[Retained proof files](retained/) · [Shared verifier](commerce-inspection.mjs) · [Issuer and chain CLI](verify.py)
