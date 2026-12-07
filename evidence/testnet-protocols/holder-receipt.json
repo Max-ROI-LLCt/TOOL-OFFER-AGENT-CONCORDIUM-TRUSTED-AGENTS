@@ -1,0 +1,41 @@
+{
+  "schema": "tool-offer.judging.holder-predicate.v1",
+  "evidence_type": "sanitized relying-party observation",
+  "holder_flow": "customer-controlled Concordium Wallet for Web on Testnet",
+  "receipt": {
+    "state": "verified",
+    "network": "concordium:testnet",
+    "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+    "finalized_block": "ffe504a93cd47086e1c7956971ab49979e91ebbc56c1a4c9dc9c3fbbd04efb00",
+    "finalized_height": "51811522",
+    "finalized_at": "2026-12-07T22:23:39.366Z",
+    "identity_provider": 0,
+    "predicate": [
+      {
+        "type": "AttributeInRange",
+        "attributeTag": "dob",
+        "lower": "18000101",
+        "upper": "99990101"
+      }
+    ],
+    "underlying_attribute_disclosed": false,
+    "payment_authorized": false,
+    "dispatch_authorized": false,
+    "verified_at": 1796682222
+  },
+  "challenge_lifetime_seconds": 300,
+  "challenge_consumed": true,
+  "recovered_over": [
+    "authenticated REST",
+    "authenticated MCP"
+  ],
+  "consumed_challenge_http": 409,
+  "repeat_submission_http": 409,
+  "published_sdk_fixture": {
+    "use": "engineering control",
+    "locally_valid": true,
+    "production_submission_http": 422,
+    "result": "PRESENTATION_REJECTED"
+  },
+  "verification_scope": "This is a published observation of an independent live check. The raw presentation and credential identifier are private. Independent public cryptographic replay of this holder is unavailable."
+}

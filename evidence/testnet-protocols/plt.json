@@ -1,0 +1,528 @@
+{
+  "network": "concordium:testnet",
+  "inventory": {
+    "net": {
+      "network": "concordium:testnet",
+      "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "observed_at": "2026-12-07T22:37:28.737Z",
+      "finalized_at": "2026-12-07T22:37:27.193Z",
+      "finalized_block": "c5f28fc12028260a27fca83365ea75cb8a12011d39aebbb439453f35d95fb65e",
+      "finalized_height": "51811936",
+      "verification_scope": "TLS node observation checked against published genesis",
+      "independent_consensus_verification": false
+    },
+    "rows": [
+      {
+        "id": "hh-KYAJPY",
+        "decimals": 2,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "KYA Test Yen",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "VCHF",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "VNX Swiss Franc",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "hh-HTUSD",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Herald Test Dollar",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "hh-VFUSD",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "VeriFlow Test Dollar",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "hh-NTAG",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "NairaTag",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "hh-WRNT",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Warrant Test Euro",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "hh-ORVT",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Orvyn Test Dollar",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "hh-EURD",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "dareskro euro de test",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "EURQ",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Quantoz EURQ",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "USDTL",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "USDTL",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "USDT",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "utexo-usdt",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "TN",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "PartnerPLT_TN",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "UPEU",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Upwood Test Euro",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "t-USD",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "t-USD",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "tUSDC",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "tUSDC",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "tUSDT",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "tUSDT",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "trTT",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "trTestToken",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "tokmet",
+        "decimals": 2,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Token With valid metadata",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "USC",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Colb USC",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "trUSDT",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Tricorn USDT",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "VEUR3N",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "VEUR3N",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "VGBP3N",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "VGBP3N",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "eUSD",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Aryze eUSD",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "eEUR",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Aryze eEUR",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "eGBP",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Aryze eGBP",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "eGOLD",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Aryze eGOLD",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "eSGD",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "Aryze eSGD",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "VCHF3N",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "VCHF3N",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "SPT",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "SPT",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "USDR",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "StablR USD",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "EURR",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "StablR Euro",
+        "paused": false,
+        "allow_list": false,
+        "deny_list": true,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "EUDemo",
+        "decimals": 6,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "EUDemo",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      },
+      {
+        "id": "Token1",
+        "decimals": 2,
+        "module_ref": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+        "name": "automated Test Protocol-level Token",
+        "paused": false,
+        "allow_list": true,
+        "deny_list": false,
+        "mintable": true,
+        "burnable": true
+      }
+    ]
+  },
+  "historical_example": {
+    "input": {
+      "action": "verify_transfer",
+      "token_id": "USDT",
+      "transaction_hash": "24d059af9197a8aea30f3905f12a45253b7a6de52c4becb2c09c38ecb6bcdf2f",
+      "sender": "4N5UhfcdczAyD3pKgWsGmUbRAim4iNcr3cMBeNG2XRrLmq83Qf",
+      "recipient": "38Ks6h72gqukT6U6DRv9fXfPyiMaAWR4p3uHkVtWWZ1sMEaQKa",
+      "amount_atomic": "8526",
+      "decimals": 6
+    },
+    "finalized_block": "5bacce5df8f540428ebef531e4ea6b6edf32e03c2c4dbffde6b369efb35e9f53",
+    "fee_microccd": "5540871",
+    "source": "Public historical third-party USDT transfer. Independently read from the TLS Testnet node after discovery via CCDExplorer.",
+    "tool_offer_order": false
+  },
+  "seller_quote": {
+    "asset": "CCD",
+    "report_price_microccd": "1000000",
+    "external_paid_settlement": "CLOSED"
+  },
+  "wallet_support": {
+    "documented": "Official Testnet setup uses Browser Wallet. The SDK guide documents wallet connections for browser and mobile dApps.",
+    "demonstrated": "Independent read of a historical transfer using SDK 12.0.2. Customer transfer and device-specific transaction signing were outside this read-only run.",
+    "integration_limits": "The published report quote and observed facilitator evidence specify native CCD. No PLT quote or facilitator PLT acceptance was observed."
+  },
+  "references": [
+    "https://docs.concordium.com/en/mainnet/tutorials/plt/operations.html",
+    "https://docs.concordium.com/en/mainnet/tutorials/plt/web-sdk.html",
+    "https://docs.concordium.com/en/mainnet/tutorials/plt/request-plt.html"
+  ],
+  "deployed": {
+    "selection": {
+      "schema": "tool-offer.testnet-asset-selection.v1",
+      "network": "concordium:testnet",
+      "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "finalized_block": "e1726ce0c0472c11d784efbf3fdc9ec64fa88ae1ca53bb9f14f3df00adba661c",
+      "finalized_height": "51812346",
+      "token_id": "USDT",
+      "decimals": 6,
+      "token_module": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+      "paused": false,
+      "allow_list_enabled": false,
+      "deny_list_enabled": false,
+      "account_list_membership": "unassessed",
+      "customer_limit": {
+        "token_id": "USDT",
+        "maximum_amount_atomic": "1000000",
+        "maximum_fee_microccd": "6000000"
+      },
+      "offer": {
+        "url": "https://tooloffer.kinganlogic.com/offers/tooloffer-testnet-v1",
+        "settlement_asset": "CCD",
+        "report_principal_microccd": "1000000"
+      },
+      "fee_asset": "CCD",
+      "state": "asset_not_quoted",
+      "transferable_for_this_order": false,
+      "plt_price_atomic": null,
+      "facilitator_plt_support": "unqualified",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "settlement_enabled": false
+    },
+    "list_restricted_example": {
+      "schema": "tool-offer.testnet-asset-selection.v1",
+      "network": "concordium:testnet",
+      "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "finalized_block": "e1726ce0c0472c11d784efbf3fdc9ec64fa88ae1ca53bb9f14f3df00adba661c",
+      "finalized_height": "51812346",
+      "token_id": "hh-KYAJPY",
+      "decimals": 2,
+      "token_module": "5c5c2645db84a7026d78f2501740f60a8ccb8fae5c166dc2428077fd9a699a4a",
+      "paused": false,
+      "allow_list_enabled": true,
+      "deny_list_enabled": true,
+      "account_list_membership": "unassessed",
+      "customer_limit": {
+        "token_id": "hh-KYAJPY",
+        "maximum_amount_atomic": "1000000",
+        "maximum_fee_microccd": "6000000"
+      },
+      "offer": {
+        "url": "https://tooloffer.kinganlogic.com/offers/tooloffer-testnet-v1",
+        "settlement_asset": "CCD",
+        "report_principal_microccd": "1000000"
+      },
+      "fee_asset": "CCD",
+      "state": "asset_not_quoted",
+      "transferable_for_this_order": false,
+      "plt_price_atomic": null,
+      "facilitator_plt_support": "unqualified",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "settlement_enabled": false
+    },
+    "verified_historical_transfer": {
+      "schema": "tool-offer.plt-transfer-observation.v1",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "settlement_enabled": false,
+      "network": "concordium:testnet",
+      "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "state": "verified",
+      "verified": true,
+      "transaction_hash": "24d059af9197a8aea30f3905f12a45253b7a6de52c4becb2c09c38ecb6bcdf2f",
+      "finalized_block": "5bacce5df8f540428ebef531e4ea6b6edf32e03c2c4dbffde6b369efb35e9f53",
+      "token_id": "USDT",
+      "amount_atomic": "8526",
+      "decimals": 6,
+      "sender": "4N5UhfcdczAyD3pKgWsGmUbRAim4iNcr3cMBeNG2XRrLmq83Qf",
+      "recipient": "38Ks6h72gqukT6U6DRv9fXfPyiMaAWR4p3uHkVtWWZ1sMEaQKa",
+      "fee_asset": "CCD",
+      "charged_microccd": "5540871",
+      "classification": "public chain observation; no association with a Tool Offer order"
+    },
+    "wrong_amount": {
+      "schema": "tool-offer.plt-transfer-observation.v1",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "settlement_enabled": false,
+      "network": "concordium:testnet",
+      "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "state": "unmatched",
+      "verified": false,
+      "transaction_hash": "24d059af9197a8aea30f3905f12a45253b7a6de52c4becb2c09c38ecb6bcdf2f",
+      "classification": "public chain observation; no association with a Tool Offer order"
+    },
+    "different_transaction_type": {
+      "schema": "tool-offer.plt-transfer-observation.v1",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "settlement_enabled": false,
+      "network": "concordium:testnet",
+      "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+      "state": "unmatched",
+      "verified": false,
+      "transaction_hash": "612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566",
+      "classification": "public chain observation; no association with a Tool Offer order"
+    },
+    "unknown_asset": {
+      "http": 404,
+      "error": "TESTNET_ITEM_UNKNOWN",
+      "status": 404,
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "settlement_enabled": false
+    }
+  }
+}

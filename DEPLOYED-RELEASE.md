@@ -1,5 +1,7 @@
 # Tool Offer Agent — deployed correction release
 
+**December 7 Testnet machine interface 1.5.0.** A real customer proved a credential predicate in Concordium Wallet. Judges can inspect the sanitized receipt, repeat the official Registry MCP checks, verify an A2A response from the original agent, and inspect a finalized third-party USDT transfer. [Demonstration and reproduction](evidence/testnet-protocols/README.md) · [Live evidence](https://tooloffer.kinganlogic.com/evidence/protocols/)
+
 **December 2 update.** The private machine checkout serves Worker v29 at 100% traffic. Its retained suite passed 116 Node and 78 Python regressions. The optional Agentverse handoff was published to the existing Tool Offer agent and its hosted source was read back. Live chat was offline at release verification. [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
 
 Deployment completed November 7, 2026 UTC. This deployment note supplements the exact tested source selection; it does not rewrite its historical implementation reports or publication evidence.

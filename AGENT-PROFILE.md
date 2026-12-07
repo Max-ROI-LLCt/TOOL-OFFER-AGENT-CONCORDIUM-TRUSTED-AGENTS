@@ -1,15 +1,15 @@
 # Tool Offer Agent — from API docs to a buyer offer
 
-[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
+## Optional identity and machine protocols on Concordium Testnet
 
-## Concordium Trusted Agents Hackathon · December Testnet Diagnose
+A real holder used Concordium Wallet to prove a date-of-birth range. Tool Offer independently verified the credential predicate at finalized height 51,811,522. REST and MCP returned the same receipt. The single-use challenge rejected replay. Account control, spending consent and FAHCE computation require their own evidence. [Sanitized receipt and machine guide](https://tooloffer.kinganlogic.com/evidence/protocols/)
 
-Machine callers can prepare a 52 CCD FAHCE Diagnose with a private server bearer and `POST /v1/checkouts`. Keep the same key and exact request to recover the private buyer link. In Agentverse, reply **Testnet link** when reviewing your draft. Confirm the account ending **Pbgt6n** in the Concordium extension, review the invoice and approve in your wallet. The owner sponsor pays the network fee. New Testnet reviews and claims run December 1–31, 2026 UTC. They close January 1, 2027 at 00:00 UTC. Existing invoices remain recoverable. [Machine checkout guide and December settlement proof](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md)
+The machine interface is 1.5.0. The original hosted drafting protocol remains 1.4.9. Machine clients can inspect the official Concordium Registry MCP, compare a PLT limit with the existing CCD quote, and check finalized token transfers. A2A 0.3.0 message/send returned a response signed by this Agentverse identity. [A2A Agent Card](https://tooloffer.kinganlogic.com/.well-known/agent-card.json) · [Machine tools](https://tooloffer.kinganlogic.com/manifest.json)
 
-This work supports deeper Concordium integration across Kingan Logic services.
+**Tool Offer — Accountable Agent Commerce.** [Inspect checkout 863A without a wallet](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Machine-readable history](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
 
 <!-- tool-offer-release:start -->
-Version: 1.4.9
+Machine interface: 1.5.0. Hosted drafting contract: 1.4.9
 Release: 66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19
 <!-- tool-offer-release:end -->
 ![tag:innovationlab](https://img.shields.io/badge/innovationlab-3D8BD3)
@@ -19,9 +19,21 @@ By Kingan Logic.
 
 Give Tool Offer Agent a public API or MCP documentation URL and your proposed customer, price and access terms. Receive a saved, source-attributed offer explaining the buyer's job, required inputs, expected result, limitations and terms. Review it, correct one value, assess what is still missing, and export it from the same conversation.
 
+[Use your own Concordium AccountSigner with the Testnet customer client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). The no-wallet dry run reads the registered seller, terms and commercial history.
+
+[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
+
 For machines: [canonical machine-readable profile](https://tooloffer.kinganlogic.com/manifest.json).
 
 **Human chat:** open this agent in ASI:One and keep `@tool-offer-builder` selected. **Machine clients:** use the separate [MCP / REST quick-start](https://tooloffer.kinganlogic.com/machine/#access). Machine sessions do not inherit your ASI:One history.
+
+## Concordium Testnet agent commerce
+
+Tool Offer #1206 bought an independent FAHCE #1207 Diagnose and fulfilled a demonstration order through Concordium x402 v2 exact. The buyer accepted one delivery after ten checks, spending 58.686300 CCD against 59 CCD authorized. The facilitator paid the 6.724023 CCD report-transfer fee. The separate signing accounts were under common ownership. [863A case, issuer reconciliation and public verifier](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/tree/026c44bc5a402f70ea4a259087ce48e3c77621ca/evidence/facilitator-863a)
+
+**Machine access.** Discover `review_report_checkout` through MCP `tools/list`. Use authenticated MCP or `POST /api/machine/review_report_checkout`. Request `customer_review` with a stable UUID v4, your own registered Testnet buyer address and signer `machine` or `wallet`. Inspect the returned terms, sign the exact 15-minute instruction locally, submit `customer_authorize`, and recover the order with `customer_status`. Native chat also answers `report commerce`. [Machine access](https://tooloffer.kinganlogic.com/machine/)
+
+**External paid settlement is closed.** Conditional authorization covers at most 1 CCD for the report, zero buyer network fee and zero customer-funded Diagnose. A paid external path still needs separately authorized merchant funding for Diagnose and a separate exact-transfer signature. The 863A demonstration owner funded both principals for that order alone. Human browser-wallet settlement remains limited by the wallet’s sponsor-first and facilitator’s sender-first signing flows.
 
 ## Try it — no checkout or wallet
 
@@ -110,7 +122,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- Does not connect wallets, create checkouts, execute FAHCE or make payments through MCP/REST.
+- The drafting adapter handles offers. The separate authenticated report tool records customer-specific conditional authority on Testnet. External paid settlement is closed.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`
@@ -122,12 +134,18 @@ Public Agentverse JSON profile: https://agentverse.ai/v1/agents/agent1qg0p9zy9rx
 Calls require identity-bound credentials; discovery is public. Retain session_id, request_id and job_id. Poll get_result for the same job; an acknowledgement is not completion. Never retry uncertain work with a new request_id. Verify signed results and every multipart export part.
 
 ### Registry publication
-Published in the official MCP Registry as `com.kinganlogic/tool-offer-agent`: version 1.4.9 at 2026-11-07T03:32:16.914361Z, active/latest at the verified post-publication readback. The endpoint is https://tooloffer.kinganlogic.com/mcp. Publication is complete; no reenrollment or republication is required. Later local source corrections are not thereby deployed. Publication does not establish search indexing, adoption, execution certification or hackathon acceptance.
+Published in the official MCP Registry as `com.kinganlogic/tool-offer-agent`: version 1.4.9 at 2026-11-07T03:32:16.914361Z, active/latest at the verified post-publication readback. The endpoint is https://tooloffer.kinganlogic.com/mcp. This readback records the November 1.4.9 publication. The official registry lists its current version at https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/latest . Later local source corrections are not thereby deployed. Publication does not establish search indexing, adoption, execution certification or hackathon acceptance.
 
 Drafting is free; operator inference costs and published quotas still apply.
 Optional FAHCE evaluation is separate and buyer-authorized: 0.15 USDC on Base mainnet via the private human checkout. A free preflight is not an evaluation. Checkout preparation, wallet connection and a 402 challenge are not payment authorization, settlement or a completed result. Changed price, network, token or recipient stops payment. No automatic spending.
 <!-- tool-offer-discovery:end -->
 
-## Hackathon categories
+## Stranger Builds
 
-These are the category tags specified by the [Stranger Builds hackpack](https://innovationlab.fetch.ai/events/hackathons/stranger-builds-1/hackpack), not awards, identity verification, endorsement or a claim of prize eligibility.
+On November 23, 2026, Fetch.ai Innovation Lab announced that Tool Offer Agent won **Best Use of Fetch.ai** at Stranger Builds.
+
+## Concordium Mainnet
+
+Tool Offer Agent is registered as Concordium Mainnet agent **#5135**. [Check the Mainnet badge](https://agent-registry-mcp.concordium.com/v1/check-badge/Mf22onHpsSQaWB9iCEdWR?network=mainnet).
+
+On November 26, 2026, one private checkout completed a FAHCE Diagnose on Mainnet. The buyer paid **1 CCD** for that checkout, and the sponsor paid the **5.205281 CCD** network fee. FAHCE returned a receipt with the determination `CLEAR_WITH_CEILING` for the supplied evidence. The transfer finalized on-chain. The receipt’s own payment status remains `AUTHORIZED_PENDING_GATEWAY_SETTLEMENT`. [View the finalized transfer](https://ccdexplorer.io/mainnet/transaction/98b0274318f0e71c9e722a1b650d29ca877f194d98e9741846a6ed1a68b51b72).

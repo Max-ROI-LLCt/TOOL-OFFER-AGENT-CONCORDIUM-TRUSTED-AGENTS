@@ -1,0 +1,220 @@
+{
+  "source": "https://agent-registry-mcp.concordium.com/mcp",
+  "negotiated_protocol": "2024-11-05",
+  "server": {
+    "name": "concordium-agent-registry-mcp",
+    "version": "0.1.0"
+  },
+  "discovery_utc": "2026-12-07T22:34:04.048Z",
+  "tools_discovered": 41,
+  "calls": {
+    "tool_offer": {
+      "resolution": {
+        "network": "testnet",
+        "token_address": "JyP9XKcq6jVeeKxnfj2Rk",
+        "token_id": "1206",
+        "token_id_u64": 1206,
+        "owner_account": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "agent_uri": "https://tooloffer.kinganlogic.com/.well-known/agent-card-tooloffer-testnet-1206-v1.json",
+        "metadata_hash_hex": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c",
+        "agent_wallet": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "status": "Active",
+        "registered_at": "2026-11-16T08:51:02.162+00:00"
+      },
+      "is_active": {
+        "exists": true,
+        "status": "Active",
+        "active": true
+      },
+      "check_badge": {
+        "valid": true,
+        "checks": {
+          "on_chain_agent_found": true,
+          "status_active": true,
+          "has_agent_uri": true,
+          "card_fetched": true,
+          "hash_matches_on_chain": true,
+          "badge_present": true,
+          "badge_embedding": "extension",
+          "badge_well_formed": true,
+          "token_address_matches": true,
+          "owner_matches": true,
+          "contracts_match": true,
+          "verify_present": true,
+          "extension_conformant": true,
+          "verification_present": true,
+          "verify_url_matches": true
+        }
+      },
+      "verify_agent_card": {
+        "on_chain_hash": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c",
+        "fetched_hash": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c",
+        "match": true
+      }
+    },
+    "fahce": {
+      "resolution": {
+        "network": "testnet",
+        "token_address": "JyP9XLiK2kzaUTCXVCeWL",
+        "token_id": "1207",
+        "token_id_u64": 1207,
+        "owner_account": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "agent_uri": "https://fahce.kinganlogic.com/.well-known/agent-card-fahce-testnet-1207-v1.json",
+        "metadata_hash_hex": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb",
+        "agent_wallet": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "status": "Active",
+        "registered_at": "2026-11-16T09:56:42.162+00:00"
+      },
+      "is_active": {
+        "exists": true,
+        "status": "Active",
+        "active": true
+      },
+      "check_badge": {
+        "valid": true,
+        "checks": {
+          "on_chain_agent_found": true,
+          "status_active": true,
+          "has_agent_uri": true,
+          "card_fetched": true,
+          "hash_matches_on_chain": true,
+          "badge_present": true,
+          "badge_embedding": "extension",
+          "badge_well_formed": true,
+          "token_address_matches": true,
+          "owner_matches": true,
+          "contracts_match": true,
+          "verify_present": true,
+          "extension_conformant": true,
+          "verification_present": true,
+          "verify_url_matches": true
+        }
+      },
+      "verify_agent_card": {
+        "on_chain_hash": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb",
+        "fetched_hash": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb",
+        "match": true
+      }
+    }
+  },
+  "inactive_registration": {
+    "observed_at": "2026-12-07T22:49:13.522Z",
+    "token_id": "11",
+    "exists": true,
+    "status": "Revoked",
+    "active": false
+  },
+  "unavailable_deployed": {
+    "schema": "tool-offer.registry-mcp.v1",
+    "endpoint": "https://agent-registry-mcp.concordium.com/mcp",
+    "network": "testnet",
+    "subject": "tool_offer",
+    "token_id": "1206",
+    "observed_at": "2026-12-07T22:46:42.085Z",
+    "payment_authorized": false,
+    "dispatch_authorized": false,
+    "state": "unavailable",
+    "verified": false
+  },
+  "adverse_regression": [
+    "inactive status",
+    "badge invalid",
+    "on-chain and fetched hash mismatch",
+    "unexpected owner",
+    "unavailable official service"
+  ],
+  "deployed": {
+    "tool_offer": {
+      "schema": "tool-offer.registry-mcp.v1",
+      "endpoint": "https://agent-registry-mcp.concordium.com/mcp",
+      "network": "testnet",
+      "subject": "tool_offer",
+      "token_id": "1206",
+      "observed_at": "2026-12-07T22:53:13.272Z",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "state": "verified",
+      "verified": true,
+      "protocol_version": "2024-11-05",
+      "tools": [
+        "agent_by_token_address",
+        "is_active",
+        "check_badge",
+        "verify_agent_card"
+      ],
+      "token_address": "JyP9XKcq6jVeeKxnfj2Rk",
+      "registered_uri": "https://tooloffer.kinganlogic.com/.well-known/agent-card-tooloffer-testnet-1206-v1.json",
+      "active": true,
+      "badge_valid": true,
+      "registered_hash": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c",
+      "fetched_hash": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c",
+      "expected_hash": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c"
+    },
+    "fahce": {
+      "schema": "tool-offer.registry-mcp.v1",
+      "endpoint": "https://agent-registry-mcp.concordium.com/mcp",
+      "network": "testnet",
+      "subject": "fahce",
+      "token_id": "1207",
+      "observed_at": "2026-12-07T22:53:14.342Z",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "state": "verified",
+      "verified": true,
+      "protocol_version": "2024-11-05",
+      "tools": [
+        "agent_by_token_address",
+        "is_active",
+        "check_badge",
+        "verify_agent_card"
+      ],
+      "token_address": "JyP9XLiK2kzaUTCXVCeWL",
+      "registered_uri": "https://fahce.kinganlogic.com/.well-known/agent-card-fahce-testnet-1207-v1.json",
+      "active": true,
+      "badge_valid": true,
+      "registered_hash": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb",
+      "fetched_hash": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb",
+      "expected_hash": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb"
+    },
+    "expected_hash_mismatch": {
+      "schema": "tool-offer.registry-mcp.v1",
+      "endpoint": "https://agent-registry-mcp.concordium.com/mcp",
+      "network": "testnet",
+      "subject": "tool_offer",
+      "token_id": "1206",
+      "observed_at": "2026-12-07T22:53:14.989Z",
+      "payment_authorized": false,
+      "dispatch_authorized": false,
+      "state": "mismatch",
+      "verified": false,
+      "protocol_version": "2024-11-05",
+      "tools": [
+        "agent_by_token_address",
+        "is_active",
+        "check_badge",
+        "verify_agent_card"
+      ],
+      "token_address": "JyP9XKcq6jVeeKxnfj2Rk",
+      "registered_uri": "https://tooloffer.kinganlogic.com/.well-known/agent-card-tooloffer-testnet-1206-v1.json",
+      "active": true,
+      "badge_valid": true,
+      "registered_hash": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c",
+      "fetched_hash": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c",
+      "expected_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "existing_commerce_inspector": [
+    {
+      "id": "registry_1206",
+      "mode": "live_registry",
+      "status": "verified",
+      "detail": "Official Concordium Registry MCP resolved the active registration, owner and badge. The fetched card hash matches the on-chain commitment and retained evidence."
+    },
+    {
+      "id": "registry_1207",
+      "mode": "live_registry",
+      "status": "verified",
+      "detail": "Official Concordium Registry MCP resolved the active registration, owner and badge. The fetched card hash matches the on-chain commitment and retained evidence."
+    }
+  ]
+}

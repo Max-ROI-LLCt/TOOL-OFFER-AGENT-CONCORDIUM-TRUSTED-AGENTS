@@ -1,0 +1,27 @@
+{
+  "schema": "tool-offer.a2a-qualification.v1",
+  "observed_at": "2026-12-07T22:49:10.948Z",
+  "card": "https://tooloffer.kinganlogic.com/.well-known/agent-card.json",
+  "protocol": "0.3.0",
+  "method": "message/send",
+  "actions": [
+    "start_session",
+    "get_status"
+  ],
+  "response_kind": "message",
+  "response_role": "agent",
+  "original_agent_address": "agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a",
+  "status": "complete",
+  "message_parts": [
+    "DataPart"
+  ],
+  "native_signature_verified": true,
+  "signed_body_sha256": "228462ce6cc22207402d7f77020019477b9da04861de5e871f5cd72fcff5467b",
+  "agent_signature": "sig16mwsgejcd45pjnre96lmysl3kxkahj4ua5mgjk2yjd2adtr32n5t4v3qkwa7del04gnlf4rz2x4dhmj2flvf922476t4fee849uhvhg0vl00r",
+  "native_release_id": "66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19",
+  "request_context_binding_verified": true,
+  "opening_retry_same_context": true,
+  "unauthenticated_http": 401,
+  "unsupported_method_error": -32601,
+  "qualification": "Sanitized deployed exchange. The signed-body digest and agent signature are public; the machine principal and session are private. No checkout or settlement."
+}
