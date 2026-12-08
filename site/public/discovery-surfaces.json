@@ -1,25 +1,31 @@
 {
   "schema": "TOOL_OFFER_DISCOVERY_SURFACES_V1",
-  "version": "1.4.9",
+  "version": "1.5.0",
   "release_id": "66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19",
   "surfaces": [
     {
       "path": "/",
       "file": "index.html",
       "content_type": "text/html",
-      "sha256": "b87feb6cb723c309f46248da14c34831c4d7968c9cb34461d0179c7ac5fcfe72"
+      "sha256": "d5dbfb4c038e7f91953b0dac7954915e7d44c796a6c2e9e416cb1b77e6699cdb"
+    },
+    {
+      "path": "/.well-known/agent-card-tool-offer-initial-v1.json",
+      "file": ".well-known/agent-card-tool-offer-initial-v1.json",
+      "content_type": "application/json",
+      "sha256": "4816e2cee0f7c384b798d9cbf603cdf809c486b684ca20d8229ecb527689b6aa"
     },
     {
       "path": "/.well-known/api-catalog",
       "file": ".well-known/api-catalog",
       "content_type": "application/json",
-      "sha256": "3cb46819d1564cc1e93186e31898e14221e1575eb58b2a13e781be064ab93605"
+      "sha256": "3c9bdcb1eb77139cf755ae16732ccf7e46eb3e892628d311d2a95439599c93e5"
     },
     {
       "path": "/.well-known/mcp.json",
       "file": ".well-known/mcp.json",
       "content_type": "application/json",
-      "sha256": "701acfbf004975e740a7ce9f9b4824fa236ee2a46e79fd72e1f647a71ae07445"
+      "sha256": "bd2b73c125089b6f45de98b28495d6469112e9de260b135d7888f82da9a29fdf"
     },
     {
       "path": "/.well-known/oauth-authorization-server",
@@ -77,12 +83,372 @@
       "path": "/capabilities/machines",
       "file": "capabilities/machines",
       "content_type": "application/json",
-      "sha256": "c9a595fc97ad0d397b97400243a9b913e0de28300e07efd725581c0a7bfef90c"
+      "sha256": "11e7e1fc9e1dcede70af1b8334d248e0a0d8d8b6b2d27404646f082dbaa17acc"
     },
     {
       "path": "/discovery-surfaces.json",
       "file": "discovery-surfaces.json",
       "content_type": "application/json"
+    },
+    {
+      "path": "/evidence/concordium-testnet-diagnose-2026-12-02.json",
+      "file": "evidence/concordium-testnet-diagnose-2026-12-02.json",
+      "content_type": "application/json",
+      "sha256": "3531c3e15128a4864bc1fb70cd4cb5dcf3f8b0a459a92faec8b267340d4badaf"
+    },
+    {
+      "path": "/evidence/orders/",
+      "file": "evidence/orders/index.html",
+      "content_type": "text/html",
+      "sha256": "65ecc47913e3f73e0bb7cb81ce0e6df3d17568ccd867d9f11fcfb670a9efb122"
+    },
+    {
+      "path": "/evidence/orders/03b352b4-d915-4b45-91ac-1be894100b1a",
+      "file": "evidence/orders/03b352b4-d915-4b45-91ac-1be894100b1a.html",
+      "content_type": "text/html",
+      "sha256": "8c2008d09246be6fda6901f044d6a791cd4664da060bbd0f4841292e39b8c1c6"
+    },
+    {
+      "path": "/evidence/orders/03b352b4-d915-4b45-91ac-1be894100b1a.html",
+      "redirect": "/evidence/orders/03b352b4-d915-4b45-91ac-1be894100b1a"
+    },
+    {
+      "path": "/evidence/orders/03b352b4-d915-4b45-91ac-1be894100b1a.json",
+      "file": "evidence/orders/03b352b4-d915-4b45-91ac-1be894100b1a.json",
+      "content_type": "application/json",
+      "sha256": "56eeef70d34a61a43791fc522077675bcea4aceff06a05b0bb505da12168539b"
+    },
+    {
+      "path": "/evidence/orders/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+      "file": "evidence/orders/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404.html",
+      "content_type": "text/html",
+      "sha256": "5b851e5fd56a3188613efd2709e8eea272fbcfb4fa87c9f8b72701ce7c758773"
+    },
+    {
+      "path": "/evidence/orders/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404.html",
+      "redirect": "/evidence/orders/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404"
+    },
+    {
+      "path": "/evidence/orders/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404.json",
+      "file": "evidence/orders/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404.json",
+      "content_type": "application/json",
+      "sha256": "26453f81f072dffa2deb4772cca9cb3a2c02889df8a52235101aef7c685b7ba5"
+    },
+    {
+      "path": "/evidence/orders/3c31fe11-03e8-468f-bec5-f7a775b640b3",
+      "file": "evidence/orders/3c31fe11-03e8-468f-bec5-f7a775b640b3.html",
+      "content_type": "text/html",
+      "sha256": "18486ffa19a098b41282152700f9dd24d7b3df34419ecb6ad4963990d85011b1"
+    },
+    {
+      "path": "/evidence/orders/3c31fe11-03e8-468f-bec5-f7a775b640b3.html",
+      "redirect": "/evidence/orders/3c31fe11-03e8-468f-bec5-f7a775b640b3"
+    },
+    {
+      "path": "/evidence/orders/3c31fe11-03e8-468f-bec5-f7a775b640b3.json",
+      "file": "evidence/orders/3c31fe11-03e8-468f-bec5-f7a775b640b3.json",
+      "content_type": "application/json",
+      "sha256": "15a9485937537704f2a54255467e065289e614751b4186f6c22f9d176f17b566"
+    },
+    {
+      "path": "/evidence/orders/52b8554b-7267-4ea9-b55c-48c46064d22c",
+      "file": "evidence/orders/52b8554b-7267-4ea9-b55c-48c46064d22c.html",
+      "content_type": "text/html",
+      "sha256": "5b59d43e52859b45da983b535a4d4d364c41da8380cccc49ef89bc12b5483ac2"
+    },
+    {
+      "path": "/evidence/orders/52b8554b-7267-4ea9-b55c-48c46064d22c.html",
+      "redirect": "/evidence/orders/52b8554b-7267-4ea9-b55c-48c46064d22c"
+    },
+    {
+      "path": "/evidence/orders/52b8554b-7267-4ea9-b55c-48c46064d22c.json",
+      "file": "evidence/orders/52b8554b-7267-4ea9-b55c-48c46064d22c.json",
+      "content_type": "application/json",
+      "sha256": "75cf0a27c939545fa9ef15d59b752b702b08b803b1ec9e05faeea8365e821e68"
+    },
+    {
+      "path": "/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950",
+      "file": "evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950.html",
+      "content_type": "text/html",
+      "sha256": "dbe168cba68352e06a56cdfe393cc60cc08cc51d5412004eaa16543d8bead753"
+    },
+    {
+      "path": "/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950.html",
+      "redirect": "/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950"
+    },
+    {
+      "path": "/evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950.json",
+      "file": "evidence/orders/TESTNET_PUBLIC_BERLIN_20261117_1794813950.json",
+      "content_type": "application/json",
+      "sha256": "e680cc07d7ab2d645a736939eb0ee17ba2f913ccab49a9bdff156b9129163c6c"
+    },
+    {
+      "path": "/evidence/orders/index.html",
+      "redirect": "/evidence/orders/"
+    },
+    {
+      "path": "/evidence/orders/index.json",
+      "file": "evidence/orders/index.json",
+      "content_type": "application/json",
+      "sha256": "10812c4d44cece8eef5994cf8ce117d465dd5978dd517245fdd82cd3b6a39d91"
+    },
+    {
+      "path": "/evidence/orders/orders.css",
+      "file": "evidence/orders/orders.css",
+      "content_type": "text/css",
+      "sha256": "cbca1a0259bf9a7f27b70144b2084aadff11f4345e45c97c0c59e8b21181e080"
+    },
+    {
+      "path": "/evidence/orders/proofs.sha256",
+      "file": "evidence/orders/proofs.sha256",
+      "content_type": "application/json",
+      "sha256": "63ed288380d2701a41fff70045fb1121a9969a95c18853e06859c385372c02fe"
+    },
+    {
+      "path": "/evidence/orders/proofs/03b352b4-d915-4b45-91ac-1be894100b1a-readback.json",
+      "file": "evidence/orders/proofs/03b352b4-d915-4b45-91ac-1be894100b1a-readback.json",
+      "content_type": "application/json",
+      "sha256": "f72b4bfa4448c0b76e33dad7d693ac5c64f6a1d40bbb904d21351288a141f3b8"
+    },
+    {
+      "path": "/evidence/orders/proofs/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404-readback.json",
+      "file": "evidence/orders/proofs/1e12642c-a1a0-4cdb-a8fd-ba1c71c54404-readback.json",
+      "content_type": "application/json",
+      "sha256": "3de222701f2f8b2dfe84e94a7c5906f633ed185c0660f02b32de3e37acfa12ef"
+    },
+    {
+      "path": "/evidence/orders/proofs/3c31fe11-03e8-468f-bec5-f7a775b640b3-readback.json",
+      "file": "evidence/orders/proofs/3c31fe11-03e8-468f-bec5-f7a775b640b3-readback.json",
+      "content_type": "application/json",
+      "sha256": "e1ba945d4ae29718c6d43f1934cdf65d1d09cb1ef9b4b36f8bb332b2e2e62c88"
+    },
+    {
+      "path": "/evidence/orders/proofs/LICENSE",
+      "file": "evidence/orders/proofs/LICENSE",
+      "content_type": "application/json",
+      "sha256": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/attested-response.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/attested-response.json",
+      "content_type": "application/json",
+      "sha256": "26390e9198fd756e6137cbbfa3ad1aaf74142701acc3cf8f7ccab00553ab100f"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/fahce-receipt-verifier.mjs",
+      "file": "evidence/orders/proofs/adverse-diagnose/fahce-receipt-verifier.mjs",
+      "content_type": "text/javascript",
+      "sha256": "a13a1f34090ef9f30006fb46f315d106158581eba991d5e9545a13e57e27899a"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/finalized-transfer.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/finalized-transfer.json",
+      "content_type": "application/json",
+      "sha256": "618e883ca9e396467c4a25f8e9f264f7989b4d14d889742b0e73237f0846a866"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/invoice.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/invoice.json",
+      "content_type": "application/json",
+      "sha256": "a0655a6d42892a2973fa91dc32c45df7ad65626e10ca2801975ab7ee9689cc17"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/issuer-public-key.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/issuer-public-key.json",
+      "content_type": "application/json",
+      "sha256": "ec187917927da265fd135f070d44cf8b1371c45bf03134a405634841665289b9"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/original-recovery.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/original-recovery.json",
+      "content_type": "application/json",
+      "sha256": "1a846cc27db74652c8d8553c8cb19e047534a8141abc5569b61ae476f97c9d50"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/original-request.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/original-request.json",
+      "content_type": "application/json",
+      "sha256": "2add42260676350f4b29fb653b7749a9044bc587a5a5e5cf6d19d362f6289c2b"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/pinned-source.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/pinned-source.json",
+      "content_type": "application/json",
+      "sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/recovery-observations.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/recovery-observations.json",
+      "content_type": "application/json",
+      "sha256": "5b76522dcb7da91c09e6d0db2069a0d219d408c28284bb8bd91edce7a882574c"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/repair-handoff.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/repair-handoff.json",
+      "content_type": "application/json",
+      "sha256": "d5dc3e1a354914981dbb2601646dcb7a7fecbf63c5510f2bd406a0da5ab0b733"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/repeated-recovery.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/repeated-recovery.json",
+      "content_type": "application/json",
+      "sha256": "1a846cc27db74652c8d8553c8cb19e047534a8141abc5569b61ae476f97c9d50"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/seller-badge.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/seller-badge.json",
+      "content_type": "application/json",
+      "sha256": "9e6c9977ec7f078fc3d7244e299df475338a35a334715baff7983dc29b6975f9"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/seller-card.json",
+      "file": "evidence/orders/proofs/adverse-diagnose/seller-card.json",
+      "content_type": "application/json",
+      "sha256": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb"
+    },
+    {
+      "path": "/evidence/orders/proofs/adverse-diagnose/verify.mjs",
+      "file": "evidence/orders/proofs/adverse-diagnose/verify.mjs",
+      "content_type": "text/javascript",
+      "sha256": "d35e188f158e0e54f21547a37d2536c86ee20dd440ff37e3a4d8b65201a254a5"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-repair-2026-12-04/pins.json",
+      "file": "evidence/orders/proofs/evidence/berlin-repair-2026-12-04/pins.json",
+      "content_type": "application/json",
+      "sha256": "6515634605b7e9b0ea9e98b99d3d3966789658bac02a491f9efb26bc76542402"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-repair-2026-12-04/replay.json",
+      "file": "evidence/orders/proofs/evidence/berlin-repair-2026-12-04/replay.json",
+      "content_type": "application/json",
+      "sha256": "48fab2bd76f10b49385854f0d442da2fb76a5c1a704c58133b1ed669bdc76959"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-repair-2026-12-04/settlement-observations.json",
+      "file": "evidence/orders/proofs/evidence/berlin-repair-2026-12-04/settlement-observations.json",
+      "content_type": "application/json",
+      "sha256": "0c674182816d60b89b909673a4d619df1d57508de1eb2eff3d827423185103ae"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-repair-2026-12-04/signed-correction.json",
+      "file": "evidence/orders/proofs/evidence/berlin-repair-2026-12-04/signed-correction.json",
+      "content_type": "application/json",
+      "sha256": "7c7f00876566afe52c046144193e170a051890dbf697989f57c9725692cac3a1"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-repair-2026-12-04/signer.json",
+      "file": "evidence/orders/proofs/evidence/berlin-repair-2026-12-04/signer.json",
+      "content_type": "application/json",
+      "sha256": "f4a2854fdbe64b8f438719640654b33728a5dc1f6a415462724408689e45f786"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-repair-2026-12-04/verify.mjs",
+      "file": "evidence/orders/proofs/evidence/berlin-repair-2026-12-04/verify.mjs",
+      "content_type": "text/javascript",
+      "sha256": "d500daab7bb3d475e5c4b8fb9a72b60df8821063c5dffe6621896aa77e3b7497"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-synthetic-source-2026-11-17.json",
+      "file": "evidence/orders/proofs/evidence/berlin-synthetic-source-2026-11-17.json",
+      "content_type": "application/json",
+      "sha256": "0f701cb7e2bdb1a28830afa38f27db68057091b8c28bfb195e6fb9a3e62acbe8"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-workshop-2026-12-04/generation-1-redacted.json",
+      "file": "evidence/orders/proofs/evidence/berlin-workshop-2026-12-04/generation-1-redacted.json",
+      "content_type": "application/json",
+      "sha256": "4e61f1a715f3516e4577857b7376511ed87401f234c4315621541642de819476"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-workshop-2026-12-04/generation-2-redacted.json",
+      "file": "evidence/orders/proofs/evidence/berlin-workshop-2026-12-04/generation-2-redacted.json",
+      "content_type": "application/json",
+      "sha256": "8e136a7840d3136a1f5a22eeb335e386a66956da6b2f4a15e12e48fa6572cd64"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/berlin-workshop-2026-12-04/journal-readback.json",
+      "file": "evidence/orders/proofs/evidence/berlin-workshop-2026-12-04/journal-readback.json",
+      "content_type": "application/json",
+      "sha256": "959c6bf7e4e5fa2774d2eb1621db6fdecba03b0c49691a2d9014ba8d4755122f"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/concordium-testnet-berlin-repair-2026-12-03.json",
+      "file": "evidence/orders/proofs/evidence/concordium-testnet-berlin-repair-2026-12-03.json",
+      "content_type": "application/json",
+      "sha256": "3293aa8ba89bdd9d0783409149a6e4e259c9161a324663c98d3f9c29b2fa9df4"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/concordium-testnet-diagnose-2026-11-26.json",
+      "file": "evidence/orders/proofs/evidence/concordium-testnet-diagnose-2026-11-26.json",
+      "content_type": "application/json",
+      "sha256": "731d02d5fe4ee701cae25a775875ef0b38be25b2329447ee502c40ece38617fc"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/concordium-testnet-diagnose-2026-12-02.json",
+      "file": "evidence/orders/proofs/evidence/concordium-testnet-diagnose-2026-12-02.json",
+      "content_type": "application/json",
+      "sha256": "3531c3e15128a4864bc1fb70cd4cb5dcf3f8b0a459a92faec8b267340d4badaf"
+    },
+    {
+      "path": "/evidence/orders/proofs/evidence/concordium-testnet-diagnose-recovery-2026-11-27.json",
+      "file": "evidence/orders/proofs/evidence/concordium-testnet-diagnose-recovery-2026-11-27.json",
+      "content_type": "application/json",
+      "sha256": "bb1bc1ad0010a0c95d27c7f30d197b1535b729d70eb8cb34a7c0b0113bb4831e"
+    },
+    {
+      "path": "/evidence/orders/proofs/repair-readback.json",
+      "file": "evidence/orders/proofs/repair-readback.json",
+      "content_type": "application/json",
+      "sha256": "c7d23e9b5a4c22206726211fc9c1d103e82b0c7266ea1e946e20a6d4c1b32dcd"
+    },
+    {
+      "path": "/evidence/orders/proofs/report-source.json",
+      "file": "evidence/orders/proofs/report-source.json",
+      "content_type": "application/json",
+      "sha256": "55b0387a85623cb4444e12472f5579641c7eb8e6f2ca7fcce379ac2161fbeade"
+    },
+    {
+      "path": "/evidence/orders/proofs/seller-onboarding/evidence.json",
+      "file": "evidence/orders/proofs/seller-onboarding/evidence.json",
+      "content_type": "application/json",
+      "sha256": "cede3325dd929d35bc33467169a850d23f0a84c6b90d943e25ea4053501fa72c"
+    },
+    {
+      "path": "/evidence/orders/proofs/seller-onboarding/review-signing.mjs",
+      "file": "evidence/orders/proofs/seller-onboarding/review-signing.mjs",
+      "content_type": "text/javascript",
+      "sha256": "26d5a6efe04523458f07fd530b5c23204714e81d0814de1060c6f93c3fdb1cdd"
+    },
+    {
+      "path": "/evidence/orders/proofs/seller-onboarding/seller-message.json",
+      "file": "evidence/orders/proofs/seller-onboarding/seller-message.json",
+      "content_type": "application/json",
+      "sha256": "b02835340caf8d49dba05fe934b7c61c6506acb09c7fe37684a2a77042cebbe1"
+    },
+    {
+      "path": "/evidence/orders/proofs/seller-onboarding/verify.mjs",
+      "file": "evidence/orders/proofs/seller-onboarding/verify.mjs",
+      "content_type": "text/javascript",
+      "sha256": "9f5960f97dd47fab906967cfe58b7c9878b212cfb17f72b083faa501a3560c49"
+    },
+    {
+      "path": "/evidence/orders/proofs/tests/__init__.py",
+      "file": "evidence/orders/proofs/tests/__init__.py",
+      "content_type": "text/x-python",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/evidence/orders/proofs/tests/verify_berlin_repair.py",
+      "file": "evidence/orders/proofs/tests/verify_berlin_repair.py",
+      "content_type": "text/x-python",
+      "sha256": "191b2b289b083e1f293ab55451310db7400ea77dd970df937288a67480be793a"
+    },
+    {
+      "path": "/evidence/orders/proofs/tests/verify_berlin_workshop.py",
+      "file": "evidence/orders/proofs/tests/verify_berlin_workshop.py",
+      "content_type": "text/x-python",
+      "sha256": "063d7bf24faf7b6161f402dc850c21ae76bba35ba4928d9730c67daf8ff534b5"
     },
     {
       "path": "/examples",
@@ -92,13 +458,13 @@
       "path": "/examples/",
       "file": "examples/index.html",
       "content_type": "text/html",
-      "sha256": "86616e3b58b3044f9e820070674fde158b2aa3c62969082de577156a31a2e0ee"
+      "sha256": "99f56c7625db292c3947b17f64bc5a29a20d5b26f175abe459c64041e2c28de6"
     },
     {
       "path": "/examples/fictional-seller.json",
       "file": "examples/fictional-seller.json",
       "content_type": "application/json",
-      "sha256": "112c21280e2c768a86ca702e9a926aeaf1fc51adcaf534de2b8cf51f24c30af8"
+      "sha256": "aad262e55909939f8f67b60b82c0b3ebbc53b92d2423fc2d6f61cb85e85488d3"
     },
     {
       "path": "/examples/index.html",
@@ -120,7 +486,7 @@
       "path": "/examples/quickstart.json",
       "file": "examples/quickstart.json",
       "content_type": "application/json",
-      "sha256": "da35898d41c298662e750559244f81a1fe20f3b0797b83a5b0184b9e5b775802"
+      "sha256": "2a1cd80afcc40f429d94c9fbc8a3068f511983b0841f5f692e4ffb5d619c9658"
     },
     {
       "path": "/index.html",
@@ -130,19 +496,19 @@
       "path": "/instructions.md",
       "file": "instructions.txt",
       "content_type": "text/markdown",
-      "sha256": "a2d864ff2721b109e67146b29d6a8a57975009e25f4c4f199492b91939d00401"
+      "sha256": "9ea9fe0b8abe993acb9b4d21c7967549fc5586c84eff0cae60f503f1b505a155"
     },
     {
       "path": "/instructions.txt",
       "file": "instructions.txt",
       "content_type": "text/plain",
-      "sha256": "a2d864ff2721b109e67146b29d6a8a57975009e25f4c4f199492b91939d00401"
+      "sha256": "9ea9fe0b8abe993acb9b4d21c7967549fc5586c84eff0cae60f503f1b505a155"
     },
     {
       "path": "/llms.txt",
       "file": "llms.txt",
       "content_type": "text/plain",
-      "sha256": "8aa01cc14fd98023b095776dd21b3909226a5c48d5fbcfbc4bd303809d20f3f2"
+      "sha256": "fe198e76f7cca75f5ff5ccc12f1341821744149a66c74069c54783a0f1650d5b"
     },
     {
       "path": "/machine",
@@ -152,7 +518,13 @@
       "path": "/machine/",
       "file": "machine/index.html",
       "content_type": "text/html",
-      "sha256": "354439f1a3186d1555e362b724031a2977fb288a8acdf0e06565b2625371f139"
+      "sha256": "2fbd180ee3e105331d9a1a2334e8dfd37b8887c4ce836263851484cda2eed615"
+    },
+    {
+      "path": "/machine/concordium-diagnose.md",
+      "file": "machine/concordium-diagnose.md",
+      "content_type": "text/markdown",
+      "sha256": "2a070b82d66d161fc2030aed534667aec4b86a936577a3ca543210b3ef11f8bd"
     },
     {
       "path": "/machine/index.html",
@@ -162,7 +534,7 @@
       "path": "/manifest.json",
       "file": "manifest.json",
       "content_type": "application/json",
-      "sha256": "b8e6e7132d2df117916857deb8e054e4cdaf2d712393fe574e672acc8eba0349"
+      "sha256": "261d80ae3ca4e7603c5d262b8a29e2979ee6453ab31de6157054709cac613d88"
     },
     {
       "path": "/mcp/.well-known/owners.json",
@@ -171,10 +543,16 @@
       "sha256": "42a9794ca029cdab7c17f7a1e0ee68fa3b84ea3f20625bead7da0da4046e3297"
     },
     {
+      "path": "/offers/public-synthetic-report.json",
+      "file": "offers/public-synthetic-report.json",
+      "content_type": "application/json",
+      "sha256": "4866cf1b48585a9f8d0c7c3c815615c4e16fdc35146fb96649dff0de45d2f320"
+    },
+    {
       "path": "/openapi.json",
       "file": "openapi.json",
       "content_type": "application/json",
-      "sha256": "621c6d450a9aa7ba9a12e0291b14139f1bec90e69bdba97d9982b6599c825acd"
+      "sha256": "0e9d92346eb9fc9ffff200d288d6e7806c4a1f916d2d40d23104f78317df3790"
     },
     {
       "path": "/product.css",
@@ -198,22 +576,230 @@
       "path": "/sitemap.xml",
       "file": "sitemap.xml",
       "content_type": "application/xml",
-      "sha256": "057d06da8ad00f4975f4f089e423a23662126be1fbb7010a8d0438c709c69f07"
+      "sha256": "4302c38c551f47e2b2748ee6b38b431fc4878216d6be029a311729fe7f26f0d1"
     },
     {
       "path": "/styles.css",
       "file": "styles.css",
       "content_type": "text/css",
       "sha256": "a5696bd27486779a6447e8844e32e5629c383cc68bbd9d1d3baa8fea59caf4e5"
+    },
+    {
+      "path": "/evidence/orders/commercial-history.json",
+      "file": "evidence/orders/commercial-history.json",
+      "content_type": "application/json",
+      "sha256": "d08100cbeee833d82448917e668c4c85c83899ce0f0c66e13c2c2ca55e391c11"
+    },
+    {
+      "path": "/evidence/orders/registered-identities.json",
+      "file": "evidence/orders/registered-identities.json",
+      "content_type": "application/json",
+      "sha256": "998d864b08ec35b0d0874871fa59099413e75ed50c27df06927d73118d835592"
+    },
+    {
+      "path": "/evidence/orders/commercial-history.schema.json",
+      "file": "evidence/orders/commercial-history.schema.json",
+      "content_type": "application/json",
+      "sha256": "d2bfddc366c19810af2c56e53ef18987d8825450975efa1fc26d40a1559809df"
+    },
+    {
+      "path": "/evidence/orders/inspection.schema.json",
+      "file": "evidence/orders/inspection.schema.json",
+      "content_type": "application/json",
+      "sha256": "9e002500c584dc976509ffbc914d00d0d5906a3afbdef71ec8425e24520439a1"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/case.json",
+      "file": "evidence/orders/proofs/facilitator-863a/case.json",
+      "content_type": "application/json",
+      "sha256": "31e86927fdfd6c195cb7051d9e164ee394db5e91ceecccc6cfa7f8a571c40113"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/facilitator-settle.json",
+      "file": "evidence/orders/proofs/facilitator-863a/facilitator-settle.json",
+      "content_type": "application/json",
+      "sha256": "80ea629f049399a1c6e7b2e0d03e9a352c87393e8a6b8ed07f2dfa7748cfbea8"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/facilitator-verify.json",
+      "file": "evidence/orders/proofs/facilitator-863a/facilitator-verify.json",
+      "content_type": "application/json",
+      "sha256": "c4071995ac9da3990a6fcdf100ba7c3a3345ab9a949ce8bae5802b51f40d41d1"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/forecast-source.json",
+      "file": "evidence/orders/proofs/facilitator-863a/forecast-source.json",
+      "content_type": "application/json",
+      "sha256": "1d3ba6859cd4d37d4947af86ae7825acca88ea96ac3fc9d83cdc369d4b6462f5"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/invoice.json",
+      "file": "evidence/orders/proofs/facilitator-863a/invoice.json",
+      "content_type": "application/json",
+      "sha256": "885d9751d56e24418b39a51466b9a2428f33d915a1538edfcc801d68f4364d98"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/report.json",
+      "file": "evidence/orders/proofs/facilitator-863a/report.json",
+      "content_type": "application/json",
+      "sha256": "c51a98bf17cec1984285a8aa7e20cb2b179588d37a32195e322de5b767e10278"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/seller-delivery.json",
+      "file": "evidence/orders/proofs/facilitator-863a/seller-delivery.json",
+      "content_type": "application/json",
+      "sha256": "ca3f3eb3b0dc5deafa2875e7273a296c0c8b243058d274ce82d68a20b43dfa66"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/seller-quote.json",
+      "file": "evidence/orders/proofs/facilitator-863a/seller-quote.json",
+      "content_type": "application/json",
+      "sha256": "26142d75af3e523bbc8463baafed4250d863ea333294d7741dca15fc1b85c19c"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/sponsored-block-item.bin",
+      "file": "evidence/orders/proofs/facilitator-863a/sponsored-block-item.bin",
+      "content_type": "application/octet-stream",
+      "sha256": "612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/card-1207.json",
+      "file": "evidence/orders/proofs/facilitator-863a/card-1207.json",
+      "content_type": "application/json",
+      "sha256": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb"
+    },
+    {
+      "path": "/evidence/orders/proofs/facilitator-863a/card-1206.json",
+      "file": "evidence/orders/proofs/facilitator-863a/card-1206.json",
+      "content_type": "application/json",
+      "sha256": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c"
+    },
+    {
+      "path": "/evidence/protocols/README.md",
+      "file": "evidence/protocols/README.md",
+      "sha256": "a5db3a328338b731b090c2694a2d9f6afb98384ddbff4cd4a19ce05c2af89648"
+    },
+    {
+      "path": "/evidence/protocols/a2a.json",
+      "file": "evidence/protocols/a2a.json",
+      "sha256": "04b84e134780636b9d49dfb8d9298fb4d79fa3c936208ec02a9d6ab23f147375"
+    },
+    {
+      "path": "/evidence/protocols/agent-card.json",
+      "file": "evidence/protocols/agent-card.json",
+      "sha256": "ce007353358c127255661576cb6fefe4dc66cf5e74f4c7048ca2dab8d0f64de8"
+    },
+    {
+      "path": "/evidence/protocols/holder-receipt.json",
+      "file": "evidence/protocols/holder-receipt.json",
+      "sha256": "1fb2dc637ee6aa2b03bce95a17a0704edee46b3dca0591eb3b92b0c636b60ede"
+    },
+    {
+      "path": "/evidence/protocols/",
+      "file": "evidence/protocols/index.html",
+      "sha256": "45f5203d0b0ab30bceddb4ec4ed39a64114f3e4b1ee614b5866c7d159da21cb8"
+    },
+    {
+      "path": "/evidence/protocols/live-registry.mjs",
+      "file": "evidence/protocols/live-registry.mjs",
+      "sha256": "be27d2476a1b65d711827fa2cdd5289f3c483f6839f3fd7f2e6c656dfaf2333f"
+    },
+    {
+      "path": "/evidence/protocols/plt.json",
+      "file": "evidence/protocols/plt.json",
+      "sha256": "2825f2a18d9b008ba79caa76166d5c6745b2b05835b86dff5985aef1b3ed8067"
+    },
+    {
+      "path": "/evidence/protocols/publish-registry.sh",
+      "file": "evidence/protocols/publish-registry.sh",
+      "sha256": "bdf645bb11cec8f8269915f39a56ce84d0a6603c2b34c7d7a0a17a4db6db7f1f"
+    },
+    {
+      "path": "/evidence/protocols/registry-mcp.mjs",
+      "file": "evidence/protocols/registry-mcp.mjs",
+      "sha256": "4dac02855567afc03104902387f2040fe1c8efeeaeb99ab5158585bf47813120"
+    },
+    {
+      "path": "/evidence/protocols/registry-publication.json",
+      "file": "evidence/protocols/registry-publication.json",
+      "sha256": "19a9d29bd476db224dfbf0caff3cc7f717afb91b6f13b8deff8ec2fa41eb370a"
+    },
+    {
+      "path": "/evidence/protocols/registry-server.json",
+      "file": "evidence/protocols/registry-server.json",
+      "sha256": "9f7ac5ade8f146134844ce721173eee25c8d9e90c02d3fe26becddf6b43deafb"
+    },
+    {
+      "path": "/evidence/protocols/registry.json",
+      "file": "evidence/protocols/registry.json",
+      "sha256": "903bb2ad33109ba32aaaea3d31db31f978b39f5c77008d025c10bb2cee7adb92"
+    },
+    {
+      "path": "/evidence/protocols/verify.py",
+      "file": "evidence/protocols/verify.py",
+      "sha256": "c263e233bbb0f0698fedb43d7d1556ac66032deb214540dd614ed1fa4175ff3e"
+    },
+    {
+      "path": "/identity/concordium/holder.js",
+      "file": "identity/concordium/holder.js",
+      "sha256": "101b3bef66d6f341d1860b063597b74777da0cecf549cdbaa812896ed75cdabd"
+    },
+    {
+      "path": "/identity/concordium/",
+      "file": "identity/concordium/index.html",
+      "sha256": "d35ab353afe2991ef6677d8e5bb55810ce6843c729726aaea4b4b7a99c02f930"
+    },
+    {
+      "path": "/identity/concordium/provider.js",
+      "file": "identity/concordium/provider.js",
+      "sha256": "958d3e6df7af6153c06f4e494b710e8aa95f6d6c314241ccfba8e8c105e434d8"
+    },
+    {
+      "path": "/machine/concordium-holder-prover.mjs",
+      "file": "machine/concordium-holder-prover.mjs",
+      "sha256": "d845f34dcfd185193998b1eb56e50c7b823e28b5a16ca4b57f585d0a2177a678"
+    },
+    {
+      "file": "evidence/orders/accountability.json",
+      "path": "/evidence/orders/accountability.json",
+      "sha256": "146334b7ccc58a0906f20385f7424bcd23d813d8a6a9ba97552a84a439de1802"
     }
   ],
   "dynamic_discovery": [
     "/mcp initialize",
     "/mcp tools/list",
-    "https://agentverse.ai/v1/agents/agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a/profile"
+    "https://agentverse.ai/v1/agents/agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a/profile",
+    "/evidence/orders/inspect",
+    "/evidence/orders/inspect.json",
+    "/.well-known/agent-card.json",
+    "POST /a2a message/send",
+    "/machine/concordium-holder-identity.json"
   ],
   "excluded": {
     "/.webmcp/bridge.js": "Cloudflare-managed injection, not a Tool Offer release asset.",
     "/cdn-cgi/": "Cloudflare-managed infrastructure, not Tool Offer product documentation."
-  }
+  },
+  "x-concordium-diagnose-guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md",
+  "x-commerce-status": {
+    "network": "concordium:testnet",
+    "completed_native_report_purchases": [
+      "CFF9",
+      "8DA4"
+    ],
+    "completed_facilitator_settled_report_purchase": "863A",
+    "evidence": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/tree/026c44bc5a402f70ea4a259087ce48e3c77621ca/evidence/facilitator-863a",
+    "customer_authority": "CONDITIONAL",
+    "authority_tool": "review_report_checkout",
+    "external_paid_settlement": "CLOSED",
+    "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md"
+  },
+  "x-commercial-evidence": {
+    "history": "https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json",
+    "inspector": "https://tooloffer.kinganlogic.com/evidence/orders/inspect",
+    "inspection_json": "https://tooloffer.kinganlogic.com/evidence/orders/inspect.json",
+    "registry": "https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json",
+    "schema": "https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.schema.json",
+    "accountability_record": "https://tooloffer.kinganlogic.com/evidence/orders/accountability.json"
+  },
+  "hosted_drafting_version": "1.4.9"
 }

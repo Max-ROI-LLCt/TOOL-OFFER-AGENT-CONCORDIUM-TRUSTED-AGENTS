@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tooloffer.kinganlogic.com/evidence/orders/inspection.schema.json",
+  "type": "object",
+  "required": [
+    "schema",
+    "checkout",
+    "checked_at",
+    "checks"
+  ],
+  "properties": {
+    "schema": {
+      "const": "tool-offer.commercial-inspection.v1"
+    },
+    "checkout": {
+      "type": "string"
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "mode",
+          "status",
+          "detail"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "mode": {
+            "enum": [
+              "retained",
+              "issuer_report",
+              "live_chain",
+              "live_registry"
+            ]
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "reference_matched",
+              "mismatch",
+              "unavailable"
+            ]
+          },
+          "detail": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "simulation": {
+      "type": "object",
+      "required": [
+        "mode",
+        "property",
+        "status",
+        "detail"
+      ],
+      "properties": {
+        "mode": {
+          "const": "isolated_simulation"
+        },
+        "property": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "unavailable",
+            "rejected",
+            "not_rejected"
+          ]
+        },
+        "detail": {
+          "type": "string"
+        }
+      }
+    },
+    "accountability_record": {
+      "type": "string",
+      "format": "uri"
+    }
+  }
+}

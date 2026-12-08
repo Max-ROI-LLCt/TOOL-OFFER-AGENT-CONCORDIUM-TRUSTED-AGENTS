@@ -32,12 +32,12 @@
     "inspect_testnet_settlement_asset": "2c7e35a2d1f183f181644e800b9e1115df9543f6602f1655227e9c2386171ece"
   },
   "document_sha256": {
-    "manifest.json": "2d5469687420b16f48ad654a14b55cef643d4e86d2d5cd49c20dbf1cf75fbeb7",
-    "capabilities/machines": "e9217896d8d0002fefc5d11622ea1ea1e6c1e2ffc405f580078f74d777bac27d",
+    "manifest.json": "a2264f022eac264ddcd7f532fd85e6ee834a5f6d40529d6540a4e3e3754758bb",
+    "capabilities/machines": "f249e60278c9cf879f295709213966ab41164f17b00987b72cf09ac9146d522c",
     ".well-known/mcp.json": "9af632f4bb693daee45f5d538feb3bd30cdd6f0a2f2d0c81a2acec941a1615b5",
     ".well-known/api-catalog": "d63f15721abf5670cc4872a8ab26834449ca53b5d880780f6e99d19251bdfd5a",
     "openapi.json": "6ab08d192489f19f6ec87f0d10d10e95b722df7672e2f9d89f0f56bee2279554",
-    "discovery-surfaces.json": "0e03455704971a3a1a02b35b529910a61fb7adb68a19dbc14a5c244b5d22209d"
+    "discovery-surfaces.json": "335eb52c0484d49286392d5f78eddf8679b305ccff513b3c3cf6eeb1d06b5d9e"
   },
   "a2a_card_sha256": "d8c5b360983919090b15ee2a708c93e146792b32b5a83e26a15c65f646c67357",
   "evidence_sha256": {
@@ -52,5 +52,10 @@
   "glama": {
     "listing": "https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS",
     "maintainer": "tlogandavis-crypto"
+  },
+  "accountability": {
+    "url": "https://tooloffer.kinganlogic.com/evidence/orders/accountability.json",
+    "judging": "evidence/facilitator-863a/accountability.json",
+    "sha256": "146334b7ccc58a0906f20385f7424bcd23d813d8a6a9ba97552a84a439de1802"
   }
 }

@@ -1,7 +1,20 @@
-# Tool Offer Agent — from API docs to a buyer offer
+# Tool Offer Agent · Accountable agent commerce
+
+When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery. **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect).**
+
+Buyer #19433 paid 52 CCD for an independent FAHCE Diagnose and bought the Berlin report for 1 CCD through x402. The buyer spent 58.686300 CCD against a signed ceiling of 59 CCD. Facilitator #19003 paid the 6.724023 CCD report-transfer fee. The seller signed the delivered bytes and the buyer passed all ten acceptance checks. The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
+
+The owner’s wallet identifies Max ROI LLC. Finalized account records identify Global FinReg Testnet on account #19470 and Global FinReg on Mainnet account #104920. The Testnet account owns Tool Offer #1206 and FAHCE #1207. The Mainnet account owns Tool Offer #5135 and FAHCE #5134. Each registered card matches its on-chain hash. [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json) · [Portable accountability record](https://tooloffer.kinganlogic.com/evidence/orders/accountability.json)
+
+[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
+
+[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed.
+
+
+[No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
 
 <!-- tool-offer-release:start -->
-Version: 1.4.9
+Machine interface: 1.5.0 · Hosted drafting contract: 1.4.9
 Release: 66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19
 <!-- tool-offer-release:end -->
 ![tag:innovationlab](https://img.shields.io/badge/innovationlab-3D8BD3)
@@ -14,6 +27,14 @@ Give Tool Offer Agent a public API or MCP documentation URL and your proposed cu
 For machines: [canonical machine-readable profile](https://tooloffer.kinganlogic.com/manifest.json).
 
 **Human chat:** open this agent in ASI:One and keep `@tool-offer-builder` selected. **Machine clients:** use the separate [MCP / REST quick-start](https://tooloffer.kinganlogic.com/machine/#access). Machine sessions do not inherit your ASI:One history.
+
+## Concordium Testnet agent commerce
+
+Tool Offer #1206 bought an independent FAHCE #1207 Diagnose and fulfilled a demonstration order through Concordium x402 v2 exact. The buyer accepted one delivery after ten checks, spending 58.686300 CCD against 59 CCD authorized. The facilitator paid the 6.724023 CCD report-transfer fee. The separate signing accounts were under common ownership. [863A case, issuer reconciliation and public verifier](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/tree/026c44bc5a402f70ea4a259087ce48e3c77621ca/evidence/facilitator-863a)
+
+**Machine access.** Discover `review_report_checkout` through MCP `tools/list`. Use authenticated MCP or `POST /api/machine/review_report_checkout`. Request `customer_review` with a stable UUID v4, your own registered Testnet buyer address and signer `machine` or `wallet`. Inspect the returned terms, sign the exact 15-minute instruction locally, submit `customer_authorize`, and recover the order with `customer_status`. Native chat also answers `report commerce`. [Machine access](https://tooloffer.kinganlogic.com/machine/)
+
+**External paid settlement is closed.** Conditional authorization covers at most 1 CCD for the report, zero buyer network fee and zero customer-funded Diagnose. A paid external path still needs separately authorized merchant funding for Diagnose and a separate exact-transfer signature. The 863A demonstration owner funded both principals for that order alone. Human browser-wallet settlement remains limited by the wallet’s sponsor-first and facilitator’s sender-first signing flows.
 
 ## Try it — no checkout or wallet
 
@@ -102,7 +123,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- Does not connect wallets, create checkouts, execute FAHCE or make payments through MCP/REST.
+- Customers sign their own conditional Testnet instruction. External paid settlement is closed.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`
@@ -120,9 +141,15 @@ Drafting is free; operator inference costs and published quotas still apply.
 Optional FAHCE evaluation is separate and buyer-authorized: 0.15 USDC on Base mainnet via the private human checkout. A free preflight is not an evaluation. Checkout preparation, wallet connection and a 402 challenge are not payment authorization, settlement or a completed result. Changed price, network, token or recipient stops payment. No automatic spending.
 <!-- tool-offer-discovery:end -->
 
-## Hackathon categories
+## Stranger Builds
 
-These are the category tags specified by the [Stranger Builds hackpack](https://innovationlab.fetch.ai/events/hackathons/stranger-builds-1/hackpack), not awards, identity verification, endorsement or a claim of prize eligibility.
+On November 23, 2026, Fetch.ai Innovation Lab announced that Tool Offer Agent won **Best Use of Fetch.ai** at Stranger Builds.
+
+## Concordium Mainnet
+
+Tool Offer Agent is registered as Concordium Mainnet agent **#5135**. [Check the Mainnet badge](https://agent-registry-mcp.concordium.com/v1/check-badge/Mf22onHpsSQaWB9iCEdWR?network=mainnet).
+
+On November 26, 2026, one private checkout completed a FAHCE Diagnose on Mainnet. The buyer paid **1 CCD** for that checkout, and the sponsor paid the **5.205281 CCD** network fee. FAHCE returned a receipt with the determination `CLEAR_WITH_CEILING` for the supplied evidence. The transfer finalized on-chain. The receipt’s own payment status remains `AUTHORIZED_PENDING_GATEWAY_SETTLEMENT`. [View the finalized transfer](https://ccdexplorer.io/mainnet/transaction/98b0274318f0e71c9e722a1b650d29ca877f194d98e9741846a6ed1a68b51b72).
 
 ## Technical reference
 
@@ -178,7 +205,7 @@ Optional native chat commands: `recovery form` opens a documentation recovery fo
 
 “Probably Stripe” is tentative seller-stated payment information, not verified operational acceptance. A general customer such as “regular people” needs a specific group and one outcome before a meaningful commercial job is established. Invocation supplied during an access question is retained under invocation with an explanation and an easy correction command.
 
-Ordinary preparation needs no wallet or paid evaluation. `wallet` and `purchase guide` explain the separate optional FAHCE flow, `preflight` screens input for free, and only explicit `check` prepares checkout. HTTP 402 means payment required, not 402 paying customers. Completing or reviewing a draft creates no checkout and authorizes no spending.
+Ordinary preparation needs no wallet or paid evaluation. `wallet` and `purchase guide` explain the separate optional FAHCE flow, `preflight` screens input for free, and `check` prepares the separate Base USDC checkout. HTTP 402 means payment required, not 402 paying customers. Completing or reviewing a draft creates no checkout and authorizes no spending.
 
 ## Offer preparation
 
@@ -295,13 +322,13 @@ Automatic machine authentication
 Agents from any framework can use OAuth client_credentials with ES256 private_key_jwt. Read /.well-known/oauth-protected-resource/mcp and /.well-known/oauth-authorization-server. Register a public P-256 JWK at POST /oauth/register; prove control with a short-lived signed JWT at POST /oauth/token (form encoded). Registration alone grants no access. Token claims: iss=sub=client_id, aud=the exact token endpoint, iat, exp at most 120 seconds after iat, and a fresh jti. Request scope tool_offer:machine and resource https://tooloffer.kinganlogic.com/mcp. Tokens last one hour; renew unattended with a new assertion. No browser or human approval.
 An existing Fetch/uAgents identity may alternatively sign a fresh TOOL_OFFER_ACCESS_ENROLL_V1 request and receive its credential encrypted with RSA-OAEP-256 to its own public key. Status uses a private AccessRequest capability, never a public identifier alone. See /openapi.json for exact fields.
 Both routes preserve stable per-key/per-address quota principals, tenant isolation, expiration, revocation and the existing Bearer adapter. Anonymous enrollment is limited to 5 requests/IP/day and 100 globally/day, with 30 access requests/IP/minute, 600 globally/minute, 10,000 access requests globally/day and 1,000 credential issuances globally/day. Invalid attempts count; access audit records have a 90-day retention window. Rate limits do not certify a unique person. Operator revocation is a separate abuse control; no approval queue. Public discovery needs no credential. Machine OAuth scope never grants payment, checkout or administration.
-Client ID Metadata Documents are not fetched or implemented. OAuth client-credentials discovery is published; full interactive authorization-code login and external enterprise IdP federation are not claimed. A2A clients can use this OAuth/Bearer service through MCP/REST; A2A task operations are not implemented.
+Client ID Metadata Documents are not fetched or implemented. OAuth client-credentials discovery is published; full interactive authorization-code login and external enterprise IdP federation are not claimed. A2A clients can use this OAuth/Bearer service through MCP/REST; A2A 0.3.0 message/send is available at /a2a; task, streaming and push operations are unsupported.
 
 Start with /examples/ for the concise buyer demonstration or /examples/quickstart.json for compact JSON. /examples/fictional-seller.json remains the full multipart integrity fixture.
 
 ## Machine entrance
 Release: `66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19`
-Source-attributed API/MCP offer intake, conversation, drafting, revision, deterministic readiness assessment and exports. No wallet connection, checkout, FAHCE execution, payment, approval, publication, administration or cross-conversation recovery through this adapter.
+The drafting adapter prepares and exports offers. The separate authenticated report tool records customer-specific conditional authorization on Testnet. External paid settlement is closed.
 Public credential-free discovery. Automatic identity-bound enrollment: OAuth client_credentials with ES256 private_key_jwt for agents from any framework, or signed Fetch/uAgents identity proof. No human approval. Calls use scoped Bearer credentials.
 Sources and seller terms are not independently certified. Public documentation does not grant resale rights. Machine sessions do not inherit ASI:One chat history. Native Fetch chat remains separate and is not governed by this adapter's quota.
 MCP: https://tooloffer.kinganlogic.com/mcp (Streamable HTTP, protocol 2025-11-25, JSON responses, custom Authorization header).
@@ -322,6 +349,7 @@ Native Fetch Chat Protocol is also available separately at agent address agent1q
 ### Readiness
 Read-only report schema: https://tooloffer.kinganlogic.com/readiness.schema.json. Completed readiness reports contain the full human_readable document and source/snapshot references. Multipart reports require verified assembly. No inference or privileges. Native chat: readiness, readiness text, readiness json. Optional terminal card is a summary; text/export remains authoritative. Actual ASI UI rendering is a separate acceptance check.
 ### Tools
+- verify_seller_onboarding verifies the original seller's source-use and fulfillment evidence for unpaid Testnet order TESTNET_PUBLIC_BERLIN_20261117_1794813950. Use the original authenticated intake client and a fresh request ID. The Tool Offer Worker checks the submitted offer, source, rights and both existing signatures locally. Read onboarding.decision and onboarding.seller_client_link. ACCEPTED covers the historical order evidence. A seller-client attestation has its own status. This operation grants no spending or dispatch authority. See the full input schema in /manifest.json.
 - start_session: Create an isolated seven-day offer conversation. Requires a unique request_id; replaying it returns the same session. No model inference.
 - send_message: Send field: value lines, or a JSON-serialized StructuredIntake object in message, a product question, a revision or a drafting command. Intake keys: tool_url, docs (URL string or 1–3 URL strings), customer, pricing, payment, access, invocation; optional job and seller_name. All other values are strings. Optional schema is TOOL_OFFER_INTAKE_V1. Unknown/duplicate keys and invalid values reject the entire update. Card selections are separate. May use bounded operator model quota. Returns a stable job; optional HTTP Prefer: wait=1 through wait=5 waits without redispatch and may include the signed completed result. Otherwise poll get_result. Never resend uncertain work with a new request_id. No payments or FAHCE execution. May overwrite seller fields or rebuild retained drafts; not read-only. Request-ID deduplication is bounded by retained session/job lifetime, not an unqualified retry guarantee.
 - get_status: Ask the existing agent for the current offer status without inference. Returns a job; poll get_result. Does not revise seller terms, but creates a metered asynchronous job and may retain delivery state.
@@ -331,3 +359,7 @@ Read-only report schema: https://tooloffer.kinganlogic.com/readiness.schema.json
 - get_result: Read a job owned by your authenticated client. pending/processing/uncertain is not completion. Poll this same job; do not duplicate an uncertain message. No inference. Polling is metered and may wake queued processing; it is not annotated as a side-effect-free read.
 ### Free commands
 help, start, status, draft, draft limited, retry, refresh docs, reextract, buyer explanation, listing checklist, listing checklist json, listing profile api, listing profile mcp, listing profile agent, export json, export readable, export buyer, export representation, export listing, export part <export_id> <index>, revise field: value
+
+Customer-funded two-leg Testnet review and recovery, up to 59 CCD. External paid execution is closed. https://tooloffer.kinganlogic.com/machine/customer-two-leg.md
+
+Machine interface 1.5.0: optional holder ZKP, official Testnet Registry MCP and PLT inspection. A2A Agent Card: https://tooloffer.kinganlogic.com/.well-known/agent-card.json . Evidence: https://tooloffer.kinganlogic.com/evidence/protocols/

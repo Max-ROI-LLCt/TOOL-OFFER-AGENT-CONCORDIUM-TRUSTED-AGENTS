@@ -1,3 +1,12 @@
+# Tool Offer Agent · Accountable agent commerce
+
+When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery. **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect).**
+
+Buyer #19433 paid 52 CCD for an independent FAHCE Diagnose and bought the Berlin report for 1 CCD through x402. The buyer spent 58.686300 CCD against a signed ceiling of 59 CCD. Facilitator #19003 paid the 6.724023 CCD report-transfer fee. The seller signed the delivered bytes and the buyer passed all ten acceptance checks. The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
+
+The owner’s wallet identifies Max ROI LLC. Finalized account records identify Global FinReg Testnet on account #19470 and Global FinReg on Mainnet account #104920. The Testnet account owns Tool Offer #1206 and FAHCE #1207. The Mainnet account owns Tool Offer #5135 and FAHCE #5134. Each registered card matches its on-chain hash. [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json) · [Portable accountability record](https://tooloffer.kinganlogic.com/evidence/orders/accountability.json)
+
+
 # Tool Offer Agent
 ## Source-attributed API/MCP offers and buyer-approved evaluation
 ### By Kingan Logic
@@ -22,7 +31,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- Does not connect wallets, create checkouts, execute FAHCE or make payments through MCP/REST.
+- The drafting tools prepare and export offers. Authenticated report operations review terms, record customer-local signed conditional instructions and recover status. Payment signatures, settlement and FAHCE dispatch require their separate authority. External paid settlement is closed.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`

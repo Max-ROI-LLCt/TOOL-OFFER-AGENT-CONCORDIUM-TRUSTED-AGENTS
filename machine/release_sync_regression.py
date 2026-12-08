@@ -21,6 +21,8 @@ def exercise(contract,bodies):
         parent[path[-1]]=value
         return json.dumps(data).encode()
     cases=[
+        ('substituted accountability record','accountability record',['checkout'],'other','portable accountability record digest'),
+        ('missing inspector link','863A verification',['accountability_record'],'https://example.invalid','inspection accountability link'),
         ('missing Glama maintainer','Glama maintainer declaration',['maintainers'],[],'Glama declared maintainer'),
         ('stale default publisher manifest','judging machine/registry-server.json',['version'],'0.0.0','default publisher manifest'),
         ('stale official latest','official latest',['server','version'],'0.0.0','official latest server'),

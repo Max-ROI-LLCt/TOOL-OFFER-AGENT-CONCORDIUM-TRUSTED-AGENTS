@@ -1,5 +1,7 @@
 # Trusted Agents: what judges can verify
 
+[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Read the short judge walkthrough](../START-HERE.md) · [Portable accountability record](../evidence/facilitator-863a/accountability.json)
+
 ## Verify the facilitator-settled milestone · 863A
 
 Start with the two Concordium registry checks and finalized payments. Follow the 52 CCD independent FAHCE invoice and the 1 CCD x402 seller transfer through signed fulfillment, ten buyer checks and issuer reconciliation. The buyer stayed 0.313700 CCD inside the authorized ceiling. The walkthrough below preserves the earlier native purchases and historical repair exercises. [863A case and public verification command](../evidence/facilitator-863a/README.md)

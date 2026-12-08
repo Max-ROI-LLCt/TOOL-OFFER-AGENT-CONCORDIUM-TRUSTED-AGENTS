@@ -200,5 +200,5 @@ export async function inspect({read,liveRead,live=false,challenge,expiryCheck}) 
       }
     }
   }
-  return {schema:'tool-offer.commercial-inspection.v1',checkout,checked_at:new Date().toISOString(),checks,...(simulation?{simulation}:{})};
+  return {schema:'tool-offer.commercial-inspection.v1',checkout,accountability_record:'https://tooloffer.kinganlogic.com/evidence/orders/accountability.json',checked_at:new Date().toISOString(),checks,...(simulation?{simulation}:{})};
 }

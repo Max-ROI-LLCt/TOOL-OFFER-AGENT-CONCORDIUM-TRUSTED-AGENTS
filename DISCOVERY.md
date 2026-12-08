@@ -1,5 +1,7 @@
 # Discovery and synchronized release procedure
 
+[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Source and payment commitments, fulfillment and related history](https://tooloffer.kinganlogic.com/evidence/orders/accountability.json)
+
 **December 7 Testnet machine interface 1.5.0.** A real customer proved a credential predicate in Concordium Wallet. Judges can inspect the sanitized receipt, repeat the official Registry MCP checks, verify an A2A response from the original agent, and inspect a finalized third-party USDT transfer. [Demonstration and reproduction](evidence/testnet-protocols/README.md) · [Live evidence](https://tooloffer.kinganlogic.com/evidence/protocols/)
 
 **December Testnet Diagnose.** [Machine checkout guide](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md) · [December settlement and attestation evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
@@ -22,7 +24,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- Does not connect wallets, create checkouts, execute FAHCE or make payments through MCP/REST.
+- The drafting tools prepare and export offers. Authenticated report operations review terms, record customer-local signed conditional instructions and recover status. Payment signatures, settlement and FAHCE dispatch require their separate authority. External paid settlement is closed.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`

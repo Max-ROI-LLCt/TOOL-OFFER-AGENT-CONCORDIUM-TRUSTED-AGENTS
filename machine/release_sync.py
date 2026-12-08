@@ -113,6 +113,12 @@ def sources(contract, head):
         'tools/list':(SITE+'/mcp',{'method':'tools/list','params':{}},None),
         'A2A method check':(SITE+'/a2a',{'method':'tools/list','params':{}},None),
     })
+    entry = contract['accountability']
+    urls['accountability record'] = (entry['url'],None,None)
+    urls['judging accountability record'] = (raw + entry['judging'],None,None)
+    urls['863A inspector'] = (SITE+'/evidence/orders/inspect',None,'text/html')
+    urls['863A verification'] = (SITE+'/evidence/orders/inspect.json',None,None)
+    urls['judging START-HERE.md'] = (raw+'START-HERE.md',None,None)
     for filename in contract['evidence_sha256']:
         urls[PROOF+filename]=(SITE+PROOF+filename,None,None)
         urls[JUDGING+filename]=(raw+JUDGING+filename,None,None)
@@ -251,6 +257,25 @@ def compare(contract, bodies):
             for marker in [label,version_url,JUDGING+'README.md']:
                 equal('judging '+name+' '+marker,marker in text,True)
     check('judging evidence',judging)
+    def commerce():
+        record = contract['accountability']
+        raw = bodies['accountability record']
+        equal('portable accountability record digest', sha256(raw).hexdigest(), record['sha256'])
+        equal('judging accountability record', bodies['judging accountability record'], raw)
+        data = json.loads(raw)
+        checks = doc('863A verification')
+        equal('inspection accountability link', checks['accountability_record'], record['url'])
+        equal('inspection checkout',checks['checkout'],data['checkout'])
+        verified = {c['id']: c['status'] for c in checks['checks']}
+        for key in ('evaluator','settlement','fees','delivery','acceptance','identities'):
+            equal('863A retained '+key,verified.get(key),'verified')
+        page = DirectoryPage(bodies['863A inspector'], SITE+'/evidence/orders/inspect')
+        for payment in data['payments']:
+            equal('inspector finalized '+payment['operation'],payment['verification_url'] in page.links,True)
+        for key in ('judging START-HERE.md','judging README.md','Agentverse','/instructions.md','/llms.txt'):
+            equal(key+' commerce entrance', b'Global FinReg' in bodies[key] and b'accountability.json' in bodies[key],True)
+        equal('optional holder practice',doc('/machine/concordium-holder-identity.json')['practice']['path'],'/identity/concordium/practice')
+    check('commercial evidence',commerce)
     return failures
 
 def main():

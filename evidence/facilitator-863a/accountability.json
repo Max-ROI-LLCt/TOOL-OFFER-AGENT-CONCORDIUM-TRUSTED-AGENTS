@@ -1,0 +1,348 @@
+{
+  "schema": "tool-offer.accountability.863a.v1",
+  "network": "concordium:testnet",
+  "checkout": "863a0755-a466-44e1-a9ae-8738cbbe4313",
+  "order": "TESTNET_PUBLIC_BERLIN_20261207_1796573458_863a0755-a466-44e1-a9ae-8738cbbe4313",
+  "portable_root": "60dac236d96282724ab492604595edfab83052421f047dd75ef4973543c24402",
+  "evidence_scope": "Controlled Testnet purchase by separately signed accounts under common ownership. Testnet currency has no monetary value. The independent FAHCE service performed a real evaluation.",
+  "identity": {
+    "company": "Max ROI LLC",
+    "legal_name_source": "Owner-supplied wallet evidence",
+    "accounts": [
+      {
+        "network": "testnet",
+        "account_index": 19470,
+        "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "providers": [
+          {
+            "provider": "Global FinReg Testnet",
+            "provider_id": 4
+          }
+        ],
+        "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796"
+      },
+      {
+        "network": "mainnet",
+        "account_index": 104920,
+        "address": "4VgCemxxqBmz5nzxPWYQUqFgKtLkecFb6Jdx4D73bBTCfiQXEc",
+        "providers": [
+          {
+            "provider": "Global FinReg",
+            "provider_id": 3
+          }
+        ],
+        "genesis": "9dd9ca4d19e9393877d2c44b70f89acbfc0883c2243e5eeaecc0d1cd0503f478"
+      }
+    ],
+    "agents": [
+      {
+        "network": "testnet",
+        "name": "Tool Offer",
+        "token_id": 1206,
+        "owner_account": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "badge_url": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XKcq6jVeeKxnfj2Rk",
+        "card_url": "https://tooloffer.kinganlogic.com/.well-known/agent-card-tooloffer-testnet-1206-v1.json",
+        "card_sha256": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c"
+      },
+      {
+        "network": "testnet",
+        "name": "FAHCE",
+        "token_id": 1207,
+        "owner_account": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "badge_url": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XLiK2kzaUTCXVCeWL",
+        "card_url": "https://fahce.kinganlogic.com/.well-known/agent-card-fahce-testnet-1207-v1.json",
+        "card_sha256": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb"
+      },
+      {
+        "network": "mainnet",
+        "name": "Tool Offer",
+        "token_id": 5135,
+        "owner_account": "4VgCemxxqBmz5nzxPWYQUqFgKtLkecFb6Jdx4D73bBTCfiQXEc",
+        "badge_url": "https://agent-registry-mcp.concordium.com/v1/badge-check/Mf22onHpsSQaWB9iCEdWR",
+        "card_url": "https://tooloffer.kinganlogic.com/.well-known/agent-card-tool-offer-5135-v1.json",
+        "card_sha256": "fcef512865df5557e7ee8938077eb9069014b884c3a948148a245c95a7c36143"
+      },
+      {
+        "network": "mainnet",
+        "name": "FAHCE",
+        "token_id": 5134,
+        "owner_account": "4VgCemxxqBmz5nzxPWYQUqFgKtLkecFb6Jdx4D73bBTCfiQXEc",
+        "badge_url": "https://agent-registry-mcp.concordium.com/v1/badge-check/Mf22omCLwQueg3uzDoucr",
+        "card_url": "https://fahce.kinganlogic.com/.well-known/agent-card-5134-v1.json",
+        "card_sha256": "b73d4629f22cf94734acb4061a55650fd5e2496e597983392265af05ede0c639"
+      }
+    ],
+    "registry_evidence": "https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json"
+  },
+  "authority": {
+    "buyer_account": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+    "buyer_index": 19433,
+    "ceiling_microccd": "59000000",
+    "seller_quote_sha256": "26142d75af3e523bbc8463baafed4250d863ea333294d7741dca15fc1b85c19c",
+    "signed_authority": "private, matched in issuer reconciliation"
+  },
+  "source_commitments": {
+    "terms_sha256": "ccffcc1cdfa18eeb7399975c2c1eededc5222ac4219a70ea87db91073b7cf6cb",
+    "order_revision_sha256": "79bc375684bfc831fa81653b310697cc291e98a8dbad71d8a85a6791743c3f8e",
+    "artifacts_sha256": {
+      "forecast-source.json": "1d3ba6859cd4d37d4947af86ae7825acca88ea96ac3fc9d83cdc369d4b6462f5",
+      "report.json": "c51a98bf17cec1984285a8aa7e20cb2b179588d37a32195e322de5b767e10278"
+    }
+  },
+  "evaluation": {
+    "operation": "diagnose",
+    "result": "CLEAR_WITH_CEILING",
+    "supported": 48,
+    "contradictions": 0,
+    "missing_evidence": 0,
+    "claim_ceiling": "PILOT_DETERMINISTIC_HEURISTIC_ONLY_NO_MODEL_ANALYSIS",
+    "input_sha256": "8a37be606aa309195ef4eed80a27898fc4050bd2eb1799de14828291f0c72808",
+    "receipt_id": "5c20ade6-63a0-443d-927e-46c45d06161f",
+    "receipt_sha256": "3bf9a10303455cc2a1213e667e7964fc39585037466cc56eb0786a66a2b499be",
+    "issuer_evidence_sha256": "d596e07ae33255f0dcd6799221d13c8a312ff5cfb951e46286cab44df0bd529f",
+    "invoice_sha256": "885d9751d56e24418b39a51466b9a2428f33d915a1538edfcc801d68f4364d98",
+    "public_scope": "Invoice input and reported receipt digest can be matched. Reconciliation records its public replay limits."
+  },
+  "payments": [
+    {
+      "operation": "FAHCE Diagnose",
+      "rail": "native_ccd",
+      "tx_hash": "2f3d5fdedc19416786353f2072ecb00e0b9e46c77346b270fadb0fea32652a05",
+      "finalized_block": "472cbb7e1a75a5acf3de4356c6618837818f1eb26429addb2bac0fcec9019c4e",
+      "sender": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+      "recipient": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "principal_microccd": "52000000",
+      "sender_fee_microccd": "5686300",
+      "network_fee_microccd": "5686300",
+      "fee_payer": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+      "memo_hex": "5820885d9751d56e24418b39a51466b9a2428f33d915a1538edfcc801d68f4364d98",
+      "verification_url": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/2f3d5fdedc19416786353f2072ecb00e0b9e46c77346b270fadb0fea32652a05"
+    },
+    {
+      "operation": "Tool Offer report",
+      "rail": "concordium_x402_v2_exact",
+      "tx_hash": "612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566",
+      "finalized_block": "e60a71f6db7c4f62ae978a82382fcdf36a65b542ddd5a7417024475fbc0e5ac6",
+      "sender": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+      "recipient": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "principal_microccd": "1000000",
+      "sender_fee_microccd": "0",
+      "network_fee_microccd": "6724023",
+      "fee_payer": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+      "memo_hex": null,
+      "verification_url": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566"
+    }
+  ],
+  "buyer_total_microccd": "58686300",
+  "fulfillment": {
+    "count": 1,
+    "seller_delivery_sha256": "ca3f3eb3b0dc5deafa2875e7273a296c0c8b243058d274ce82d68a20b43dfa66",
+    "bound_transaction": "612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566"
+  },
+  "acceptance": {
+    "checked_at_utc": "2026-12-06T16:13:19Z",
+    "delivered_at_utc": "2026-12-06T16:13:14Z",
+    "state": "DELIVERY_ACCEPTED",
+    "validated_checks": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10"
+    ],
+    "failed_checks": [],
+    "delivery_sha256": {
+      "forecast-source.json": "1d3ba6859cd4d37d4947af86ae7825acca88ea96ac3fc9d83cdc369d4b6462f5",
+      "report.json": "c51a98bf17cec1984285a8aa7e20cb2b179588d37a32195e322de5b767e10278"
+    }
+  },
+  "issuer_reconciliation": {
+    "source": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/026c44bc5a402f70ea4a259087ce48e3c77621ca/evidence/facilitator-863a/README.md#independent-issuer-reconciliation",
+    "disposition": "RECONCILED — DELIVERY_ACCEPTED",
+    "issuer": "FAHCE",
+    "issuer_reported_sha256": "151779f88b52deb3aaa513107515e2a11143a8f12461017f450025891cf6e7cd",
+    "result_preimage_verified": false,
+    "caller_challenge_verified": false
+  },
+  "related_history": {
+    "relationship": "Separate earlier cases. 863A passed on its first delivery.",
+    "history_url": "https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json",
+    "events": [
+      {
+        "id": "8da46977-9122-41a8-ac18-23e620c0c1ed",
+        "category": "completed_purchase",
+        "network": "testnet",
+        "operation": "Tool Offer report with independent FAHCE Diagnose",
+        "disposition": "DELIVERY_ACCEPTED"
+      },
+      {
+        "id": "cff9c5a6-6615-4ab4-8dc2-5f67bc11902f",
+        "category": "completed_purchase",
+        "network": "testnet",
+        "operation": "Tool Offer report with independent FAHCE Diagnose",
+        "disposition": "DELIVERY_ACCEPTED"
+      },
+      {
+        "id": "4f47f8de-0a00-4f59-88cb-a081132bb8f9",
+        "category": "incomplete_order",
+        "network": "testnet",
+        "operation": "Report checkout",
+        "disposition": "EVALUATOR_PAID_SELLER_UNSETTLED"
+      },
+      {
+        "id": "9ccfb5f42aba74003a0caefb1b90387cc5a4dfad32870a68d5e6c5ee8a7bbbc9",
+        "category": "historical_fahce_pilot",
+        "network": "testnet",
+        "operation": "FAHCE Diagnose",
+        "disposition": "FINALIZED"
+      },
+      {
+        "id": "03b352b4-d915-4b45-91ac-1be894100b1a",
+        "category": "historical_fahce_pilot",
+        "network": "testnet",
+        "operation": "FAHCE Diagnose",
+        "disposition": "FINALIZED"
+      },
+      {
+        "id": "3c31fe11-03e8-468f-bec5-f7a775b640b3",
+        "category": "historical_fahce_pilot",
+        "network": "testnet",
+        "operation": "FAHCE Diagnose",
+        "disposition": "FINALIZED"
+      },
+      {
+        "id": "e78b972e-ba60-44ea-8e23-8d5610d5e870",
+        "category": "historical_fahce_pilot",
+        "network": "mainnet",
+        "operation": "FAHCE Diagnose",
+        "disposition": "FINALIZED"
+      },
+      {
+        "id": "519b4542-fd48-496c-8938-66bc0e3f941f",
+        "category": "incomplete_order",
+        "network": "testnet",
+        "operation": "FAHCE Repair",
+        "disposition": "EXPIRED_UNPAID"
+      },
+      {
+        "id": "1e12642c-a1a0-4cdb-a8fd-ba1c71c54404",
+        "category": "historical_fahce_pilot",
+        "network": "testnet",
+        "operation": "Adverse FAHCE Diagnose",
+        "disposition": "QUARANTINE"
+      },
+      {
+        "id": "52b8554b-7267-4ea9-b55c-48c46064d22c",
+        "category": "repair",
+        "network": "testnet",
+        "operation": "FAHCE Repair",
+        "disposition": "HOLD"
+      },
+      {
+        "id": "refund-52b8554b-7267-4ea9-b55c-48c46064d22c",
+        "category": "refund",
+        "network": "testnet",
+        "operation": "Return Repair principal",
+        "disposition": "FINALIZED"
+      },
+      {
+        "id": "berlin-signed-correction",
+        "category": "correction",
+        "network": "testnet",
+        "operation": "One-use issuer-signed correction",
+        "disposition": "VERIFIED_ONE_CLAIM"
+      },
+      {
+        "id": "berlin-workshop-rollback",
+        "category": "rollback",
+        "network": "testnet",
+        "operation": "Workshop generations 1 and 2",
+        "disposition": "BASELINE_RESTORED"
+      },
+      {
+        "id": "5addf462-cd58-4c6c-8988-38418197046f",
+        "category": "incomplete_order",
+        "network": "mainnet",
+        "operation": "FAHCE Diagnose invoice",
+        "disposition": "EXPIRED_REPLACED"
+      },
+      {
+        "id": "5dd72dfa-7ae3-4f1b-ad48-70c05e294426",
+        "category": "incomplete_order",
+        "network": "testnet",
+        "operation": "Report checkout admission",
+        "disposition": "EVALUATION_DENIED"
+      },
+      {
+        "id": "8835b19c-5c15-4f93-836e-a997269d4398",
+        "category": "incomplete_order",
+        "network": "testnet",
+        "operation": "Report checkout admission",
+        "disposition": "ADMISSION_INCOMPLETE"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "file": "retained/card-1206.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/card-1206.json",
+      "sha256": "dfb041bb00712f18d0bc5906045f1e18c23cb0fd1a32124e5a56d2201b27df7c"
+    },
+    {
+      "file": "retained/card-1207.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/card-1207.json",
+      "sha256": "deec6d1182e0c77474ccc40aa445a734334e49e18af0423e2bf48dfc7c6c10bb"
+    },
+    {
+      "file": "retained/case.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/case.json",
+      "sha256": "31e86927fdfd6c195cb7051d9e164ee394db5e91ceecccc6cfa7f8a571c40113"
+    },
+    {
+      "file": "retained/facilitator-settle.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/facilitator-settle.json",
+      "sha256": "80ea629f049399a1c6e7b2e0d03e9a352c87393e8a6b8ed07f2dfa7748cfbea8"
+    },
+    {
+      "file": "retained/facilitator-verify.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/facilitator-verify.json",
+      "sha256": "c4071995ac9da3990a6fcdf100ba7c3a3345ab9a949ce8bae5802b51f40d41d1"
+    },
+    {
+      "file": "retained/forecast-source.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/forecast-source.json",
+      "sha256": "1d3ba6859cd4d37d4947af86ae7825acca88ea96ac3fc9d83cdc369d4b6462f5"
+    },
+    {
+      "file": "retained/invoice.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/invoice.json",
+      "sha256": "885d9751d56e24418b39a51466b9a2428f33d915a1538edfcc801d68f4364d98"
+    },
+    {
+      "file": "retained/report.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/report.json",
+      "sha256": "c51a98bf17cec1984285a8aa7e20cb2b179588d37a32195e322de5b767e10278"
+    },
+    {
+      "file": "retained/seller-delivery.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/seller-delivery.json",
+      "sha256": "ca3f3eb3b0dc5deafa2875e7273a296c0c8b243058d274ce82d68a20b43dfa66"
+    },
+    {
+      "file": "retained/seller-quote.json",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/seller-quote.json",
+      "sha256": "26142d75af3e523bbc8463baafed4250d863ea333294d7741dca15fc1b85c19c"
+    },
+    {
+      "file": "retained/sponsored-block-item.bin",
+      "url": "https://tooloffer.kinganlogic.com/evidence/orders/proofs/facilitator-863a/sponsored-block-item.bin",
+      "sha256": "612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566"
+    }
+  ],
+  "checks": "https://tooloffer.kinganlogic.com/evidence/orders/inspect.json?live=1"
+}

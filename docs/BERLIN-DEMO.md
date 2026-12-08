@@ -1,4 +1,9 @@
-# Berlin Testnet demonstration · 3 minutes
+# Judge walkthrough · 863A
+
+[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Follow the buyer authority, both payments, signed fulfillment and acceptance](../START-HERE.md) · [Machine-readable accountability record](../evidence/facilitator-863a/accountability.json)
+
+## Earlier adverse-delivery walkthrough
+
 
 ## Verify the facilitator-settled milestone · 863A
 

@@ -34,7 +34,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- Does not connect wallets, create checkouts, execute FAHCE or make payments through MCP/REST.
+- The drafting tools prepare and export offers. Authenticated report operations review terms, record customer-local signed conditional instructions and recover status. Payment signatures, settlement and FAHCE dispatch require their separate authority. External paid settlement is closed.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`

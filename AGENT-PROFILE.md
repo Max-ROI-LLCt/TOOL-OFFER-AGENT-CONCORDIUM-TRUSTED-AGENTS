@@ -1,12 +1,16 @@
-# Tool Offer Agent — from API docs to a buyer offer
+# Tool Offer Agent · Accountable agent commerce
+
+When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery. **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect).**
+
+Buyer #19433 paid 52 CCD for an independent FAHCE Diagnose and bought the Berlin report for 1 CCD through x402. The buyer spent 58.686300 CCD against a signed ceiling of 59 CCD. Facilitator #19003 paid the 6.724023 CCD report-transfer fee. The seller signed the delivered bytes and the buyer passed all ten acceptance checks. The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
+
+The owner’s wallet identifies Max ROI LLC. Finalized account records identify Global FinReg Testnet on account #19470 and Global FinReg on Mainnet account #104920. The Testnet account owns Tool Offer #1206 and FAHCE #1207. The Mainnet account owns Tool Offer #5135 and FAHCE #5134. Each registered card matches its on-chain hash. [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json) · [Portable accountability record](https://tooloffer.kinganlogic.com/evidence/orders/accountability.json)
 
 ## Optional identity and machine protocols on Concordium Testnet
 
 A real holder used Concordium Wallet to prove a date-of-birth range. Tool Offer independently verified the credential predicate at finalized height 51,811,522. REST and MCP returned the same receipt. The single-use challenge rejected replay. Account control, spending consent and FAHCE computation require their own evidence. [Sanitized receipt and machine guide](https://tooloffer.kinganlogic.com/evidence/protocols/)
 
 The machine interface is 1.5.0. The original hosted drafting protocol remains 1.4.9. Machine clients can inspect the official Concordium Registry MCP, compare a PLT limit with the existing CCD quote, and check finalized token transfers. A2A 0.3.0 message/send returned a response signed by this Agentverse identity. [A2A Agent Card](https://tooloffer.kinganlogic.com/.well-known/agent-card.json) · [Machine tools](https://tooloffer.kinganlogic.com/manifest.json)
-
-**Tool Offer — Accountable Agent Commerce.** [Inspect checkout 863A without a wallet](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Machine-readable history](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
 
 <!-- tool-offer-release:start -->
 Machine interface: 1.5.0. Hosted drafting contract: 1.4.9

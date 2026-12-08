@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Optional identity proof | Tool Offer</title><link rel="stylesheet" href="/product.css"><script type="module" src="/identity/concordium/holder.js"></script></head>
+<body><main><a href="/">Tool Offer</a><h1>Optional Testnet identity proof</h1>
+<p>Choose a Concordium Testnet identity in your wallet to prove the credential’s date of birth falls on or after January 1, 1800 and before January 1, 9999. Your date stays in your wallet. On first use, the wallet also asks to connect a Testnet account to this site. The page keeps that address in your browser.</p>
+<p>Tool Offer sees the public credential identifier and its identity provider during verification. The identifier can be linked to its Testnet account. The receipt records the predicate, provider and finalized block.</p>
+<p>This request is for an identity proof only. It grants no spending or commercial authority. You can close this page to decline.</p>
+<p><label><input type="checkbox" id="practice"> Use this fresh proof to open a private fee-reconciliation exercise.</label> The exercise gives you a practice order to audit. Only your browser checks your answer. It uses the same broad Testnet credential predicate and grants no commercial authority.</p>
+<p id="session"></p><button type="button" id="prove" disabled>Connect Concordium Wallet</button><p role="status" id="status"></p>
+<section id="worksheet" hidden><h2>Your fee-reconciliation exercise</h2><p id="terms"></p><label>Buyer budget remaining, in microCCD <input type="text" inputmode="numeric" id="answer"></label> <button type="button" id="check">Check answer</button><p id="feedback" role="status"></p></section>
+<a href="/machine/concordium-holder-identity.json">Machine instructions</a></main></body></html>
