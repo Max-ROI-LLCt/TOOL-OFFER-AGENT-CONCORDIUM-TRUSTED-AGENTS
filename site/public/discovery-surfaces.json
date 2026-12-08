@@ -7,7 +7,7 @@
       "path": "/",
       "file": "index.html",
       "content_type": "text/html",
-      "sha256": "b47df8ac34f2e100544d311f0893c5f30333a5b30603c062caf211203cea0549"
+      "sha256": "e1dd401cd698a024d40c315b62a74701f08fbb14a297179dca12b1f3942a7bdb"
     },
     {
       "path": "/.well-known/agent-card-tool-offer-initial-v1.json",
@@ -19,13 +19,13 @@
       "path": "/.well-known/api-catalog",
       "file": ".well-known/api-catalog",
       "content_type": "application/json",
-      "sha256": "d883a464cef010993098b9b91c32f4a48c1f50437bb40fe814094b24bf4073ed"
+      "sha256": "fddb75d24e9fe7457b88b4d1fac036178a2a0f5f8b28479eef160ae6c01c5be5"
     },
     {
       "path": "/.well-known/mcp.json",
       "file": ".well-known/mcp.json",
       "content_type": "application/json",
-      "sha256": "98b27cd640b24b11ab370afbcdbae332224fc3d2ad048b3be45d6e163f9a8b45"
+      "sha256": "511295d1e7e7f48a744711e0a5f6919168c64b45905604d981658165a46fa287"
     },
     {
       "path": "/.well-known/oauth-authorization-server",
@@ -83,7 +83,7 @@
       "path": "/capabilities/machines",
       "file": "capabilities/machines",
       "content_type": "application/json",
-      "sha256": "a40645b1e8b6fcdf7f6a20ba9862652a309037d8b8db1ca004838c8dc6835b73"
+      "sha256": "00a0085c58038bec176a563e7ac633f504fee58a21483bbd8aa4913abeb7b683"
     },
     {
       "path": "/discovery-surfaces.json",
@@ -496,19 +496,19 @@
       "path": "/instructions.md",
       "file": "instructions.txt",
       "content_type": "text/markdown",
-      "sha256": "80f86fa944250f039cd00396673f2b5a8a970c1025c2af27bde040845a0cb19d"
+      "sha256": "6bfd75cb2dd588974ae7a62c2e2e0a52ffb616eca47e654817ec343a0fc40873"
     },
     {
       "path": "/instructions.txt",
       "file": "instructions.txt",
       "content_type": "text/plain",
-      "sha256": "80f86fa944250f039cd00396673f2b5a8a970c1025c2af27bde040845a0cb19d"
+      "sha256": "6bfd75cb2dd588974ae7a62c2e2e0a52ffb616eca47e654817ec343a0fc40873"
     },
     {
       "path": "/llms.txt",
       "file": "llms.txt",
       "content_type": "text/plain",
-      "sha256": "2bd6774dcbbeb0315c700b113f3b553804e37449213288451b3ddc540aefe8d9"
+      "sha256": "0cb72bb831c9516d464c4c7e4c12a658f92ba6110b76833f4148fcf2b7dc151f"
     },
     {
       "path": "/machine",
@@ -518,13 +518,13 @@
       "path": "/machine/",
       "file": "machine/index.html",
       "content_type": "text/html",
-      "sha256": "f765cad0adcb1a2b6b6818748ad06c0b25481cfc262bb2d8beab3453374220b0"
+      "sha256": "d04c85ee193c9478269b3f3f87742bb84145868cb33d3a359af9bce4a44fded3"
     },
     {
       "path": "/machine/concordium-diagnose.md",
       "file": "machine/concordium-diagnose.md",
       "content_type": "text/markdown",
-      "sha256": "5c0763f6315a2fb5aed40ddb95a617f1cf9532177813c533f28851f53c9e3018"
+      "sha256": "76e8b99abd716fdeb343bafab9f69d3e31c72e5a098dad09cef1c222ffe1db77"
     },
     {
       "path": "/machine/index.html",
@@ -534,7 +534,7 @@
       "path": "/manifest.json",
       "file": "manifest.json",
       "content_type": "application/json",
-      "sha256": "d8e90fe3a53afe141ba136cf33ff19dab48305e810c7e3d8876098023098d646"
+      "sha256": "0bb666cb32267d8704b8e0b980b9c07df9464cae9e6d0246ee1226774be39ba1"
     },
     {
       "path": "/mcp/.well-known/owners.json",
@@ -552,7 +552,7 @@
       "path": "/openapi.json",
       "file": "openapi.json",
       "content_type": "application/json",
-      "sha256": "ae16c4006fb109349d32eb30c7207249db439c96e81bc3ef691680ab37a02ef4"
+      "sha256": "0f6d4ef41ac9c89ce527d4e26689ff4f6cbf5ebbfdd92da9b2e2bb70cd99bf58"
     },
     {
       "path": "/product.css",
@@ -576,7 +576,7 @@
       "path": "/sitemap.xml",
       "file": "sitemap.xml",
       "content_type": "application/xml",
-      "sha256": "4302c38c551f47e2b2748ee6b38b431fc4878216d6be029a311729fe7f26f0d1"
+      "sha256": "3f0222f082c17442a26473fe418cb96d0a38615c865880c6823bb69548064f74"
     },
     {
       "path": "/styles.css",
@@ -697,7 +697,7 @@
     {
       "path": "/evidence/protocols/",
       "file": "evidence/protocols/index.html",
-      "sha256": "8280cb8e1065f220694b501daeb2b9250fbc72642f7cfa9b5a5cba83e3973b46"
+      "sha256": "6372aab1df6caf2e43cc6ae4dc232457b33b0c95441028fb02be2373368c9bde"
     },
     {
       "path": "/evidence/protocols/live-registry.mjs",
@@ -788,6 +788,21 @@
       "file": "evidence/orders/plt/verify.mjs",
       "path": "/evidence/orders/plt/verify.mjs",
       "sha256": "317051f08c60abb17c301566e7204f4f2c376701761f98722ee45fb33d45bc8b"
+    },
+    {
+      "file": "evidence/orders/merchant-funded/verify.mjs",
+      "path": "/evidence/orders/merchant-funded/verify.mjs",
+      "sha256": "59b2c82df925b9f1cc3b0dad3af63c0df6f530fdea2fb0087029702ba9ecf112"
+    },
+    {
+      "file": "evidence/orders/merchant-funded/statement.json",
+      "path": "/evidence/orders/merchant-funded/statement.json",
+      "sha256": "c9155d78d9fbe8f3e73b50df4b150c5df3e411c0b253de5be42b2078fd130e67"
+    },
+    {
+      "file": "evidence/orders/merchant-funded/index.html",
+      "path": "/evidence/orders/merchant-funded/",
+      "sha256": "ecb23965d03653cada3a91862197fc8c42c0ebb7cf61419d461f9d024c04bb45"
     }
   ],
   "dynamic_discovery": [
@@ -839,5 +854,15 @@
     "buyer_fee_microccd": "0",
     "controlled": true,
     "external_paid_settlement": "CLOSED"
+  },
+  "x-merchant-funded-report": {
+    "page": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/",
+    "statement": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/statement.json",
+    "product": "PUBLIC_SYNTHETIC_REPORT_V1",
+    "customer_microccd": "1000000",
+    "customer_network_fee_microccd": "0",
+    "customer_evaluator_microccd": "0",
+    "merchant_evaluation_microccd": "52000000",
+    "state": "SELLER_DELIVERED"
   }
 }

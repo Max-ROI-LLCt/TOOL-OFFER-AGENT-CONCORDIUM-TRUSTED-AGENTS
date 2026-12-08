@@ -166,5 +166,15 @@
     "buyer_fee_microccd": "0",
     "controlled": true,
     "external_paid_settlement": "CLOSED"
+  },
+  "x-merchant-funded-report": {
+    "page": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/",
+    "statement": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/statement.json",
+    "product": "PUBLIC_SYNTHETIC_REPORT_V1",
+    "customer_microccd": "1000000",
+    "customer_network_fee_microccd": "0",
+    "customer_evaluator_microccd": "0",
+    "merchant_evaluation_microccd": "52000000",
+    "state": "SELLER_DELIVERED"
   }
 }

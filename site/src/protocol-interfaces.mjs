@@ -21,7 +21,7 @@ export async function protocolCall(name,args,principal,journal){
     return journal({mode:'plt_inspection',request:args},principal);
 }
 const description='Open a Tool Offer drafting session, send a seller message or recover its signed status through the existing Tool Offer machine gateway.';
-export const agentCard={protocolVersion:'0.3.0',name:'Tool Offer Agent',description,url:origin+'/a2a',preferredTransport:'JSONRPC',
+export const agentCard={protocolVersion:'0.3.0',name:'Tool Offer Agent',description:description+' Completed merchant-funded report evidence: https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/',url:origin+'/a2a',preferredTransport:'JSONRPC',
     documentationUrl:'https://tooloffer.kinganlogic.com/evidence/orders/plt/',version:protocolVersion,provider:{organization:'Max ROI LLC (Kingan Logic)',url:'https://kinganlogic.com'},
     capabilities:{streaming:false,pushNotifications:false},defaultInputModes:['application/json','text/plain'],defaultOutputModes:['application/json'],
     securitySchemes:{machine:{type:'http',scheme:'bearer',description:'Tool Offer machine OAuth client_credentials or an enrolled Fetch identity bearer.'}},

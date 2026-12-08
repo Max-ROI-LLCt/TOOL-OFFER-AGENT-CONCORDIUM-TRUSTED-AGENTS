@@ -1,5 +1,7 @@
 # Judge walkthrough · One order from authority to acceptance
 
+An independently operated customer agent bought the existing synthetic report for exactly 1 Testnet CCD. Tool Offer paid 52 CCD for FAHCE’s CLEAR_WITH_CEILING evaluation. Sponsor #19709 paid the 7.112027 CCD evaluator fee and #19003 paid the 6.768192 CCD report fee. The seller signed the two delivered files. [Verify the seller’s completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/).
+
 Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.
 
 When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery. **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect).** The public inspector reads the evidence without a login or wallet.
@@ -10,7 +12,7 @@ When an agent buys a report, the buyer needs to know who supplied it, how much t
 
 The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
 
-A project-connected participant used their own agent and wallet to prove they were at least 21. Tool Offer verified the signed receipt at finalized Testnet block 51,822,366. The participant reported that their agent verified the historical delivery and obtained a free signed assessment. Their 1 CCD report quote expired unsigned while merchant-funded evaluation was unavailable. [Consented participant evidence](evidence/external-participant/testnet-exercise.json)
+A project-connected participant used their own agent and wallet to prove they were at least 21. Tool Offer verified the signed receipt at finalized Testnet block 51,822,366. The participant reported that their agent verified the historical delivery and obtained a free signed assessment. Their initial 1 CCD quote expired unsigned. The merchant subsequently funded the evaluation and completed the report sale on the same commercial order. [Consented participant evidence](evidence/external-participant/testnet-exercise.json)
 
 ## Follow a failure
 

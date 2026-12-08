@@ -1,0 +1,25 @@
+{
+  "message": "{\"claim_ceiling\":\"PILOT_DETERMINISTIC_HEURISTIC_ONLY_NO_MODEL_ANALYSIS\",\"customer\":\"Separately operated enrolled agent\",\"customer_evaluator_microccd\":\"0\",\"customer_network_fee_microccd\":\"0\",\"customer_report_microccd\":\"1000000\",\"decision\":\"CLEAR_WITH_CEILING\",\"delivered_files_sha256\":{\"forecast-source.json\":\"a60c2a292a165b76c4de872f96e8e5d50da3ca790357af3ac398d80a25743e03\",\"report.json\":\"1a6ceab8047f34ceef76f547096e15f8e052466d06cbfba879cfee3ce139dec9\"},\"evaluation_network_fee_microccd\":\"7112027\",\"evaluation_sponsor_index\":19709,\"evidence_basis\":\"Seller checked both finalized native payments, sponsor fees, buyer authorization and exact delivered bytes. The original checkout holds the signed transaction, receipt and delivery.\",\"finalized_evaluations\":1,\"finalized_report_transfers\":1,\"genesis\":\"4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796\",\"issuer_receipt_sha256\":\"e55650ad589fd93b64e11f3ef40d66fc733db12a057136836007cf6fce1ee9a0\",\"merchant\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"merchant_evaluation_microccd\":\"52000000\",\"network\":\"concordium:testnet\",\"report_network_fee_microccd\":\"6768192\",\"report_sponsor_index\":19003,\"schema\":\"TOOL_OFFER_MERCHANT_FUNDED_REPORT_COMPLETION_V1\",\"seller_delivery_message_sha256\":\"616b8d17fd61926a1ebd1d1702b662383f51e1d03cc7f5eff17533be23a6f29d\",\"service\":\"PUBLIC_SYNTHETIC_REPORT_V1\",\"state\":\"SELLER_DELIVERED\"}",
+  "signature": {
+    "0": {
+      "0": "9d48940e9b7c64aba9cbf4b5d88f9aa13392ebb779e63e98b09e03743033d1bddca55c8d1e7364122a5de67782f49178ba9bd7e72df3862313e203621ee72f0e"
+    }
+  },
+  "seller": {
+    "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+    "account_bytes": "acb2a3c58e633f834b69fe2ce84fc790fed19a22122f50d0b5e28c8c4ca36cd9",
+    "index": "19470",
+    "threshold": 1,
+    "credentials": {
+      "0": {
+        "threshold": 1,
+        "keys": {
+          "0": {
+            "schemeId": "Ed25519",
+            "verifyKey": "98c38f8c3758a66f596dda604ef022571dda08de06b4d28b65adce04c4ea8c4b"
+          }
+        }
+      }
+    }
+  }
+}

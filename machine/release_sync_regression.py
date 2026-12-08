@@ -21,6 +21,7 @@ def exercise(contract,bodies):
         parent[path[-1]]=value
         return json.dumps(data).encode()
     cases=[
+        ('loss of merchant-funded evidence','manifest.json',['x-merchant-funded-report','statement'],'','completed report discovery'),
         ('altered PLT buyer fee','funded export record',['orders',0,'receipt','buyer_fee_microccd'],'1','funded export buyer debit'),
         ('lost PLT acceptance','funded export record',['orders',1,'acceptance','message'],'{"decision":"pending"}','funded export buyer acceptance'),
         ('incorrect paid participant claim','participant exercise',['merchant_review','external_purchase_completed'],True,'participant unpaid quote'),

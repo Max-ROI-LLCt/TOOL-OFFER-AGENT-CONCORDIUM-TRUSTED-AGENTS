@@ -270,7 +270,7 @@ const application = {
         if (body.id === undefined) throw new MachineError('request_id_required');
         if (body.method === 'initialize') return json({ jsonrpc: '2.0', id, result: {
           protocolVersion: '2025-11-25', capabilities: { tools: {} }, serverInfo: { name: 'tool-offer-agent', version: config.contract.version },
-          instructions: `Two funded Testnet export orders: https://tooloffer.kinganlogic.com/evidence/orders/plt/. Read the canonical machine-readable profile ${config.contract.machine_readable_profile} before calling. Capabilities: ${config.contract.capabilities.join(' ')} ${config.contract.payments.drafting.terms} ${config.contract.payments.evaluation.terms} ${config.contract.scope} Release ${config.release_id}.`,
+          instructions: `Completed merchant-funded report: https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/. Two funded Testnet export orders: https://tooloffer.kinganlogic.com/evidence/orders/plt/. Read the canonical machine-readable profile ${config.contract.machine_readable_profile} before calling. Capabilities: ${config.contract.capabilities.join(' ')} ${config.contract.payments.drafting.terms} ${config.contract.payments.evaluation.terms} ${config.contract.scope} Release ${config.release_id}.`,
         } });
         if (body.method === 'ping') return json({ jsonrpc: '2.0', id, result: {} });
         if (body.method === 'tools/list') return json({ jsonrpc: '2.0', id, result: { tools: config.contract.tools } });

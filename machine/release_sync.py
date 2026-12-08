@@ -113,6 +113,9 @@ def sources(contract, head):
         'tools/list':(SITE+'/mcp',{'method':'tools/list','params':{}},None),
         'A2A method check':(SITE+'/a2a',{'method':'tools/list','params':{}},None),
     })
+    report = contract['merchant_funded_report']
+    urls.update({'completed report page':(report['page'],None,None),'completed report statement':(report['statement'],None,None),
+                 'completed report verifier':(report['page']+'verify.mjs',None,None),'judging completed report':(raw+report['judging'],None,None)})
     funded = contract['funded_export_orders']
     for name, url in [('funded export record',funded['record']), ('funded export page',funded['page']),
                       ('funded export verifier',funded['page']+'verify.mjs'), ('judging funded export',raw+funded['judging'])]:
@@ -297,6 +300,19 @@ def compare(contract, bodies):
         equal('funded order A2A guide',doc('/.well-known/agent-card.json')['documentationUrl'],entry['page'])
         equal('funded order inspection page',b'verify.mjs' in bodies['funded export page'],True)
     check('funded export evidence',funded_orders)
+    def completed_report():
+        r=contract['merchant_funded_report']; wire=bodies['completed report statement']
+        equal('seller completion statement digest',sha256(wire).hexdigest(),r['sha256'])
+        equal('judging completion statement mirror',wire,bodies['judging completed report'])
+        equal('completion signature verifier',sha256(bodies['completed report verifier']).hexdigest(),r['verify_sha256'])
+        claim=json.loads(json.loads(wire)['message'])
+        equal('customer paid only the report',(claim['customer_report_microccd'],claim['customer_network_fee_microccd'],claim['customer_evaluator_microccd']),('1000000','0','0'))
+        equal('merchant funded evaluation',(claim['merchant_evaluation_microccd'],claim['finalized_evaluations'],claim['finalized_report_transfers'],claim['state']),('52000000',1,1,'SELLER_DELIVERED'))
+        for name in DOCUMENTS:
+            equal('completed report discovery '+name,doc(name)['x-merchant-funded-report']['statement'],r['statement'])
+        for name in ['Agentverse','initialize','/instructions.md','/llms.txt','/.well-known/agent-card.json','863A verification','judging START-HERE.md','judging README.md']:
+            equal('completed report link '+name,r['page'].encode() in bodies[name],True)
+    check('merchant-funded report',completed_report)
 
     check('judging evidence',judging)
     def commerce():

@@ -1,18 +1,20 @@
 # Tool Offer Agent · Accountable agent commerce
 
+An independently operated customer agent bought the existing synthetic report for exactly 1 Testnet CCD. Tool Offer paid 52 CCD for FAHCE’s CLEAR_WITH_CEILING evaluation. Sponsor #19709 paid the 7.112027 CCD evaluator fee and #19003 paid the 6.768192 CCD report fee. The seller signed the two delivered files. [Verify the seller’s completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/).
+
 Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.
 
 When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery.
 
 **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect)** · [Portable accountability record](evidence/facilitator-863a/accountability.json) · [Judge walkthrough](START-HERE.md)
 
-## One completed purchase
+## The historical 863A purchase
 
 Buyer #19433 paid 52 CCD for an independent FAHCE Diagnose and bought the Berlin report for 1 CCD through x402. The buyer spent 58.686300 CCD against a signed ceiling of 59 CCD. Facilitator #19003 paid the 6.724023 CCD report-transfer fee. The seller signed the delivered bytes and the buyer passed all ten acceptance checks. [Evaluator transaction](https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/2f3d5fdedc19416786353f2072ecb00e0b9e46c77346b270fadb0fea32652a05) · [Report settlement](https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/612aceda86b679d6ef96f7321b001974989041f53fad0637d49f2523a2abc566) · [Issuer reconciliation](evidence/facilitator-863a/README.md#independent-issuer-reconciliation)
 
 The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
 
-A project-connected participant used their own agent and wallet to prove they were at least 21. Tool Offer verified the signed receipt at finalized Testnet block 51,822,366. The participant reported that their agent verified the historical delivery and obtained a free signed assessment. Their 1 CCD report quote expired unsigned while merchant-funded evaluation was unavailable. [Consented participant evidence](evidence/external-participant/testnet-exercise.json)
+A project-connected participant used their own agent and wallet to prove they were at least 21. Tool Offer verified the signed receipt at finalized Testnet block 51,822,366. The participant reported that their agent verified the historical delivery and obtained a free signed assessment. Their initial 1 CCD quote expired unsigned. The merchant subsequently funded the evaluation and completed the report sale on the same commercial order. [Consented participant evidence](evidence/external-participant/testnet-exercise.json)
 
 ## Who stood behind the order?
 

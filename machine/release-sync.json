@@ -32,14 +32,14 @@
     "inspect_testnet_settlement_asset": "2c7e35a2d1f183f181644e800b9e1115df9543f6602f1655227e9c2386171ece"
   },
   "document_sha256": {
-    "manifest.json": "eb22fed29c85239a0d9af939c4a8a27a9f52b074614d1686f9356de4653557c0",
-    "capabilities/machines": "8e2329d27d7ec658d3478258d6fdb8b5202b15f6470edfee7bbf3e1d2e42eda2",
-    ".well-known/mcp.json": "a5c97c01ee74200fbd4f18359583effea721092aeaa71763984c79ceecb5968f",
-    ".well-known/api-catalog": "a5027d25db725c11de9ecc6476205833b707790a455b47e0bcbf4e29c1bdda62",
-    "openapi.json": "039d63d897549f554d72db9bebb84123bb1439433e9d0402f78e6432a5843faf",
-    "discovery-surfaces.json": "8deca5f3850d78953d965ac5d402877fdce1736c1105124fa4c019c566e64437"
+    "manifest.json": "80c2448743e4a870b1c35564ee199f0237fd82c24c61f843fb4fee35e7252e1e",
+    "capabilities/machines": "0efe4a9705fe7aa7b98b34741ffc292bc59c9c2a8d757f7b73cdbf9bb985950d",
+    ".well-known/mcp.json": "4ec7f95a3ba13d09a0b049879b2fc06056944eaecbfee965b2ee5acf13b2da1f",
+    ".well-known/api-catalog": "9ea2b4e715e024958e9fdfea3118e3758e338434657e6091d6600a29f0f99073",
+    "openapi.json": "71f7f6dcabbe80de0c7cb8e2367538253c52154a8b13f5c773be69456a0d5195",
+    "discovery-surfaces.json": "9024c19ea7cc3066816715ad2fb431d351fa1811f1be4dbb9de055df6c5d65a3"
   },
-  "a2a_card_sha256": "f57eec03c28a38cb30124b49ca008093a9b34e789c2411ee594733bb2009367b",
+  "a2a_card_sha256": "cd93a455ed69552ff2a4ac6249b420cc9f9d3431018dc6529ec993c684cf06b6",
   "evidence_sha256": {
     "holder-receipt.json": "1fb2dc637ee6aa2b03bce95a17a0704edee46b3dca0591eb3b92b0c636b60ede",
     "a2a.json": "04b84e134780636b9d49dfb8d9298fb4d79fa3c936208ec02a9d6ab23f147375",
@@ -73,5 +73,18 @@
     "judging": "evidence/funded-plt-orders/orders.json",
     "sha256": "c2607ff3c95bbfc568b6ff2e57f5d226051e05e71a5902d5f32d70eab0ccd260",
     "verifier_sha256": "317051f08c60abb17c301566e7204f4f2c376701761f98722ee45fb33d45bc8b"
+  },
+  "merchant_funded_report": {
+    "page": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/",
+    "statement": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/statement.json",
+    "product": "PUBLIC_SYNTHETIC_REPORT_V1",
+    "customer_microccd": "1000000",
+    "customer_network_fee_microccd": "0",
+    "customer_evaluator_microccd": "0",
+    "merchant_evaluation_microccd": "52000000",
+    "state": "SELLER_DELIVERED",
+    "judging": "evidence/merchant-funded-report/statement.json",
+    "sha256": "c9155d78d9fbe8f3e73b50df4b150c5df3e411c0b253de5be42b2078fd130e67",
+    "verify_sha256": "59b2c82df925b9f1cc3b0dad3af63c0df6f530fdea2fb0087029702ba9ecf112"
   }
 }
