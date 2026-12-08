@@ -1,0 +1,21 @@
+{
+  "network": "concordium:testnet",
+  "predicate": [
+    {
+      "type": "AttributeInRange",
+      "attributeTag": "dob",
+      "lower": "18000101",
+      "upper": "99990101"
+    }
+  ],
+  "identity_provider": 0,
+  "finalized_block": "51a96d28d8856aa35d4ce4fa4d1383178ba92e3f3bd81b37f6eb1ef3ef947378",
+  "finalized_height": "51821343",
+  "underlying_attribute_disclosed": false,
+  "payment_authorized": false,
+  "dispatch_authorized": false,
+  "rest_and_mcp_equal": true,
+  "subsequent_submit": 409,
+  "owner_observation": "Owner completed the private exercise in the browser. Buyer budget remaining 492886 microCCD was accepted.",
+  "observed_at": "2026-12-08T03:57:00.557Z"
+}

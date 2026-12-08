@@ -153,3 +153,5 @@ On November 23, 2026, Fetch.ai Innovation Lab announced that Tool Offer Agent wo
 Tool Offer Agent is registered as Concordium Mainnet agent **#5135**. [Check the Mainnet badge](https://agent-registry-mcp.concordium.com/v1/check-badge/Mf22onHpsSQaWB9iCEdWR?network=mainnet).
 
 On November 26, 2026, one private checkout completed a FAHCE Diagnose on Mainnet. The buyer paid **1 CCD** for that checkout, and the sponsor paid the **5.205281 CCD** network fee. FAHCE returned a receipt with the determination `CLEAR_WITH_CEILING` for the supplied evidence. The transfer finalized on-chain. The receipt’s own payment status remains `AUTHORIZED_PENDING_GATEWAY_SETTLEMENT`. [View the finalized transfer](https://ccdexplorer.io/mainnet/transaction/98b0274318f0e71c9e722a1b650d29ca877f194d98e9741846a6ed1a68b51b72).
+
+[Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.

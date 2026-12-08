@@ -138,3 +138,5 @@ checkout is advertised. Verification never needs to purchase an evaluation.
 The initial inventory was completed before edits on November 6, 2026. The owner
 confirmed that the existing `tooloffer.kinganlogic.com` hostname is correct; the
 extra-letter spelling in the initial request was a typo. DNS remains unchanged.
+
+[Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.

@@ -496,19 +496,19 @@
       "path": "/instructions.md",
       "file": "instructions.txt",
       "content_type": "text/markdown",
-      "sha256": "9ea9fe0b8abe993acb9b4d21c7967549fc5586c84eff0cae60f503f1b505a155"
+      "sha256": "767af6ae0db28d699f670cf712ee59f1fc9ff617df8ee4ff4e35f2dc46bf53f6"
     },
     {
       "path": "/instructions.txt",
       "file": "instructions.txt",
       "content_type": "text/plain",
-      "sha256": "9ea9fe0b8abe993acb9b4d21c7967549fc5586c84eff0cae60f503f1b505a155"
+      "sha256": "767af6ae0db28d699f670cf712ee59f1fc9ff617df8ee4ff4e35f2dc46bf53f6"
     },
     {
       "path": "/llms.txt",
       "file": "llms.txt",
       "content_type": "text/plain",
-      "sha256": "fe198e76f7cca75f5ff5ccc12f1341821744149a66c74069c54783a0f1650d5b"
+      "sha256": "ccfded2b6dd452ff9a0bb6b3dd044a847fe194af308f06d1ed75a0d56d9304a5"
     },
     {
       "path": "/machine",
@@ -518,7 +518,7 @@
       "path": "/machine/",
       "file": "machine/index.html",
       "content_type": "text/html",
-      "sha256": "2fbd180ee3e105331d9a1a2334e8dfd37b8887c4ce836263851484cda2eed615"
+      "sha256": "3d111d5cc216821e85267d2216c533a8be1f5319fb5aeec36905d56da675ca13"
     },
     {
       "path": "/machine/concordium-diagnose.md",
@@ -697,7 +697,7 @@
     {
       "path": "/evidence/protocols/",
       "file": "evidence/protocols/index.html",
-      "sha256": "45f5203d0b0ab30bceddb4ec4ed39a64114f3e4b1ee614b5866c7d159da21cb8"
+      "sha256": "ef6d612b953143546b94eb454e2cb718006efbfa6a2d9e2900993b40a3f91d33"
     },
     {
       "path": "/evidence/protocols/live-registry.mjs",
@@ -742,12 +742,12 @@
     {
       "path": "/identity/concordium/holder.js",
       "file": "identity/concordium/holder.js",
-      "sha256": "101b3bef66d6f341d1860b063597b74777da0cecf549cdbaa812896ed75cdabd"
+      "sha256": "c56da28f4b755b1e85665f88c3c7d354af16a28fa3313e8511be0f71424f9b3d"
     },
     {
       "path": "/identity/concordium/",
       "file": "identity/concordium/index.html",
-      "sha256": "d35ab353afe2991ef6677d8e5bb55810ce6843c729726aaea4b4b7a99c02f930"
+      "sha256": "d505e46ce6ab148e04872244b0dfc38537027b24ec8bcc5a535680dc55dd7d1b"
     },
     {
       "path": "/identity/concordium/provider.js",
@@ -757,12 +757,22 @@
     {
       "path": "/machine/concordium-holder-prover.mjs",
       "file": "machine/concordium-holder-prover.mjs",
-      "sha256": "d845f34dcfd185193998b1eb56e50c7b823e28b5a16ca4b57f585d0a2177a678"
+      "sha256": "7fc8d4a26b4ebecb3e200800f90f6848c985456338feed6a9c798087e90e711c"
     },
     {
       "file": "evidence/orders/accountability.json",
       "path": "/evidence/orders/accountability.json",
       "sha256": "146334b7ccc58a0906f20385f7424bcd23d813d8a6a9ba97552a84a439de1802"
+    },
+    {
+      "file": "identity/concordium/policy.mjs",
+      "path": "/identity/concordium/policy.mjs",
+      "sha256": "59d51ff4807eba50b2f40ff3d1a1e76252144960b56fc0e37f69ab7b2d18ddc1"
+    },
+    {
+      "file": "machine/age21.md",
+      "path": "/machine/age21.md",
+      "sha256": "7e611b0eac331e3c3c34878d06a6b4e8a0a2eef3f44e062d69217dab24b4cde8"
     }
   ],
   "dynamic_discovery": [

@@ -113,6 +113,7 @@ def sources(contract, head):
         'tools/list':(SITE+'/mcp',{'method':'tools/list','params':{}},None),
         'A2A method check':(SITE+'/a2a',{'method':'tools/list','params':{}},None),
     })
+    urls['optional age21 guide'] = (SITE+contract['age21']['guide'],None,None)
     entry = contract['accountability']
     urls['accountability record'] = (entry['url'],None,None)
     urls['judging accountability record'] = (raw + entry['judging'],None,None)
@@ -274,6 +275,9 @@ def compare(contract, bodies):
             equal('inspector finalized '+payment['operation'],payment['verification_url'] in page.links,True)
         for key in ('judging START-HERE.md','judging README.md','Agentverse','/instructions.md','/llms.txt'):
             equal(key+' commerce entrance', b'Global FinReg' in bodies[key] and b'accountability.json' in bodies[key],True)
+        age = doc('/machine/concordium-holder-identity.json')['age21']
+        equal('age-21 guide content',sha256(bodies['optional age21 guide']).hexdigest(),contract['age21']['guide_sha256'])
+        equal('age-21 opt-in contract',(age['instructions'],age['policy_header'],age['optional']), (contract['age21']['guide'],contract['age21']['policy_header'],True))
         equal('optional holder practice',doc('/machine/concordium-holder-identity.json')['practice']['path'],'/identity/concordium/practice')
     check('commercial evidence',commerce)
     return failures

@@ -94,3 +94,5 @@ Native interface: Fetch Agent Chat Protocol (ACP). Agent address: `{{agent_addre
 ## Hackathon categories
 
 These are the category tags specified by the [Stranger Builds hackpack](https://innovationlab.fetch.ai/events/hackathons/stranger-builds-1/hackpack), not awards, identity verification, endorsement or a claim of prize eligibility.
+
+[Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.

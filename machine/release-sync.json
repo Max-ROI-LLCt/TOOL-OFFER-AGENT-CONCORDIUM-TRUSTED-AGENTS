@@ -37,7 +37,7 @@
     ".well-known/mcp.json": "9af632f4bb693daee45f5d538feb3bd30cdd6f0a2f2d0c81a2acec941a1615b5",
     ".well-known/api-catalog": "d63f15721abf5670cc4872a8ab26834449ca53b5d880780f6e99d19251bdfd5a",
     "openapi.json": "6ab08d192489f19f6ec87f0d10d10e95b722df7672e2f9d89f0f56bee2279554",
-    "discovery-surfaces.json": "335eb52c0484d49286392d5f78eddf8679b305ccff513b3c3cf6eeb1d06b5d9e"
+    "discovery-surfaces.json": "762e1e93ca1014f653b93ae435d48a1aba3dca14d16e6f507d8b8b380efc9f9a"
   },
   "a2a_card_sha256": "d8c5b360983919090b15ee2a708c93e146792b32b5a83e26a15c65f646c67357",
   "evidence_sha256": {
@@ -57,5 +57,10 @@
     "url": "https://tooloffer.kinganlogic.com/evidence/orders/accountability.json",
     "judging": "evidence/facilitator-863a/accountability.json",
     "sha256": "146334b7ccc58a0906f20385f7424bcd23d813d8a6a9ba97552a84a439de1802"
+  },
+  "age21": {
+    "guide": "/machine/age21.md",
+    "guide_sha256": "7e611b0eac331e3c3c34878d06a6b4e8a0a2eef3f44e062d69217dab24b4cde8",
+    "policy_header": "Tool-Offer-Identity-Policy: age-21"
   }
 }

@@ -27,17 +27,19 @@ export const guide = {
         sdk_module:'/machine/concordium-holder-prover.mjs', sdk_version:'12.0.2',
         sdk_usage:'Import proveHolderPredicate into the holder process. Pass {request,sessionId,grpc,credential}. Supply your trusted Testnet gRPC client and the selected local credential {credentialId,issuer,values:{dob},randomness:{dob}}. Serialize the returned presentation as JSON and POST it with the session-scoped holder token. Keep the credential in your process.',
         instructions:'Use challenge, genesis, expires_at and statements from the challenge response. A customer-owned prover selects a qualifying deployed account credential and uses the supported SDK with its identity witnesses locally. Send only the public presentation.'},
+    age21:{policy_header:'Tool-Offer-Identity-Policy: age-21',action:'open',wallet_fragment:'#<session_id>.<token>.age-21',instructions:'/machine/age21.md',receipt_domain:'TOOL_OFFER_AGE21_RECEIPT_V1',optional:true},
     practice:{path:holderPath+'practice',purpose:'Optional one-use fee reconciliation exercise after wallet proof. The original proof and funding permissions are separate.', eligibility:'An active Testnet credential satisfying the displayed date range. The range establishes neither adulthood nor unique personhood.'},
     status:'Call status with session_id and the original machine identity to recover the verified receipt. A fresh presentation is required for a new session.',
     trust:'TLS Concordium Testnet node, pinned genesis, recent finalized block, registered identity providers at challenge and verification, active deployed normal credential, SDK public commitments and proof verification.',
     payment_authorized:false, dispatch_authorized:false
 };
-export async function machineCall(args,principal,journal) {
+export async function machineCall(args,principal,journal,policy=null) {
     if (!args || !uuid.test(args.session_id) || !['open','status'].includes(args.action)) return invalid;
     const opening = args.action === 'open';
+    if (policy !== null && (!opening || policy !== 'age-21')) return invalid;
     if (Object.keys(args).sort().join(',') !== (opening ? 'action,holder_sha256,session_id':'action,session_id') ||
         (opening && !hex.test(args.holder_sha256))) return invalid;
-    return journal({mode:'identity_'+args.action,session_id:args.session_id,...(opening?{holder_sha256:args.holder_sha256}:{})},principal);
+    return journal({mode:'identity_'+args.action,session_id:args.session_id,...(opening?{holder_sha256:args.holder_sha256}:{}),...(policy?{profile:policy}:{})},principal);
 }
 export async function holderRoute(request, read, journal) {
     const url = new URL(request.url);

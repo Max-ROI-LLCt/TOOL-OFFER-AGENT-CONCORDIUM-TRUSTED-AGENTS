@@ -223,3 +223,5 @@ Both routes preserve stable per-key/per-address quota principals, tenant isolati
 Client ID Metadata Documents are not fetched or implemented. OAuth client-credentials discovery is published; full interactive authorization-code login and external enterprise IdP federation are not claimed. A2A clients can use this OAuth/Bearer service through MCP/REST; A2A task operations are not implemented.
 
 Start with /examples/ for the concise buyer demonstration or /examples/quickstart.json for compact JSON. /examples/fictional-seller.json remains the full multipart integrity fixture.
+
+[Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.

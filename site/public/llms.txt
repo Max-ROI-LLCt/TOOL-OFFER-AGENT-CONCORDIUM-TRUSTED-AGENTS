@@ -78,3 +78,5 @@ Optional FAHCE evaluation is separate and buyer-authorized: 0.15 USDC on Base ma
 Customer-funded two-leg Testnet review and recovery, up to 59 CCD. External paid execution is closed. https://tooloffer.kinganlogic.com/machine/customer-two-leg.md
 
 Machine interface 1.5.0: optional holder ZKP, official Testnet Registry MCP and PLT inspection. A2A Agent Card: https://tooloffer.kinganlogic.com/.well-known/agent-card.json . Evidence: https://tooloffer.kinganlogic.com/evidence/protocols/
+
+Optional 21-or-older Testnet holder proof and customer agent instructions: https://tooloffer.kinganlogic.com/machine/age21.md
