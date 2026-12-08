@@ -28,3 +28,5 @@ An earlier delivery claimed 80% where its source said 8%. FAHCE returned QUARANT
 [Production milestones](docs/PRODUCTION-PROGRAMME.md) · [Development history and Fetch AI award](README.md#run-and-verify) · [Original local setup and dated records](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/1877abaf0b62c1782595ee4457467cf196c874fd/START-HERE.md)
 
 [Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt. [Completed broad-range proof and fee exercise](evidence/testnet-protocols/holder-practice-observation.json).
+
+Through December 31, 2026 UTC, the enrolled Tool Offer merchant can request a zero-debit FAHCE Testnet admission. One company QA order received a signed ACCEPT. Its exact retry and recovery returned the same decision and enrollment. Each purchase, fee sponsorship and dispatch requires separate authority. [Merchant admission and recovery](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission)

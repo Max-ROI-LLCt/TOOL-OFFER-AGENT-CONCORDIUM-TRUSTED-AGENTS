@@ -313,6 +313,16 @@ def compare(contract, bodies):
         for name in ['Agentverse','initialize','/instructions.md','/llms.txt','/.well-known/agent-card.json','863A verification','judging START-HERE.md','judging README.md']:
             equal('completed report link '+name,r['page'].encode() in bodies[name],True)
     check('merchant-funded report',completed_report)
+    def merchant_admission():
+        expected=contract['merchant_admission']
+        for path in ('manifest.json','capabilities/machines','.well-known/mcp.json','.well-known/api-catalog','openapi.json'):
+            equal('merchant admission '+path,doc(path).get('x-merchant-admission'),expected)
+        for name in ('Agentverse','/instructions.md','/llms.txt','judging START-HERE.md'):
+            equal('merchant admission guide '+name,expected['guide'].encode() in bodies[name],True)
+        checkout=next(t for t in rpc('tools/list')['result']['tools'] if t['name']==expected['tool'])
+        equal('merchant admission modes',set(expected['modes']).issubset(checkout['inputSchema']['properties']['mode']['enum']),True)
+        equal('merchant admission zero spending',(expected['maximum_debit_microccd'],expected['payment_authorized'],expected['dispatch_authorized']),('0',False,False))
+    check('merchant admission',merchant_admission)
 
     check('judging evidence',judging)
     def commerce():

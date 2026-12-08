@@ -26,17 +26,17 @@
     "get_result": "8df3b4cc83a3de6ffd815154e240643de6c0000c6358b952d5f96bf9fccc97ac",
     "verify_seller_onboarding": "a8b4ae164e07a2b8e961a07b0e85ff8abc5228c479e572b425008fe5e0869bc8",
     "review_testnet_report_decision": "df13a36cbb3ebcf431cfc032260c9b26f6bafef8a502901c32180974f941351f",
-    "review_report_checkout": "ecdd41034739b5cbd16b2ac075dfe9d7752caef69646fba2d4b15e040e8d0a04",
+    "review_report_checkout": "29876dde2638601510e831a639ab76eb62a1a69554dd30cd76a41ac4ecfc9e40",
     "concordium_holder_identity": "9684c69840b5b94b3b51c4a5d50e9af337f5b3057c03545ff874378f000685fd",
     "verify_testnet_counterparty": "05425c6859068a37dffe102f940217ee99d5347bf47663f515d5234414ee6318",
     "inspect_testnet_settlement_asset": "2c7e35a2d1f183f181644e800b9e1115df9543f6602f1655227e9c2386171ece"
   },
   "document_sha256": {
-    "manifest.json": "80c2448743e4a870b1c35564ee199f0237fd82c24c61f843fb4fee35e7252e1e",
-    "capabilities/machines": "0efe4a9705fe7aa7b98b34741ffc292bc59c9c2a8d757f7b73cdbf9bb985950d",
-    ".well-known/mcp.json": "4ec7f95a3ba13d09a0b049879b2fc06056944eaecbfee965b2ee5acf13b2da1f",
-    ".well-known/api-catalog": "9ea2b4e715e024958e9fdfea3118e3758e338434657e6091d6600a29f0f99073",
-    "openapi.json": "71f7f6dcabbe80de0c7cb8e2367538253c52154a8b13f5c773be69456a0d5195",
+    "manifest.json": "92491857c3c803ca4f435c4a1be1d26e4430f9182c38d003bd80eb6416c6484d",
+    "capabilities/machines": "c429ba054f602e335858b9c3d2d93e556ec1ce40a4b42672b9aa74df24f59ceb",
+    ".well-known/mcp.json": "7a7384579c40bfd83c4cf61b9d96e49eda4d8d1d2dbb360839f07f9ccc0d3bf4",
+    ".well-known/api-catalog": "26a9ce6a81db30046d153dab644360d670ef2b008c11c6cf165667ecb615407c",
+    "openapi.json": "ad9b6b7a27e00dd2dbaf7f38d256caf3bd0793e324291119f51527f607ef92f6",
     "discovery-surfaces.json": "9024c19ea7cc3066816715ad2fb431d351fa1811f1be4dbb9de055df6c5d65a3"
   },
   "a2a_card_sha256": "cd93a455ed69552ff2a4ac6249b420cc9f9d3431018dc6529ec993c684cf06b6",
@@ -86,5 +86,23 @@
     "judging": "evidence/merchant-funded-report/statement.json",
     "sha256": "c9155d78d9fbe8f3e73b50df4b150c5df3e411c0b253de5be42b2078fd130e67",
     "verify_sha256": "59b2c82df925b9f1cc3b0dad3af63c0df6f530fdea2fb0087029702ba9ecf112"
+  },
+  "merchant_admission": {
+    "issuer_agent": "1207",
+    "merchant_agent": "1206",
+    "network": "concordium:testnet",
+    "tool": "review_report_checkout",
+    "modes": [
+      "delegated_prepare",
+      "delegated_admission",
+      "delegated_recover",
+      "delegated_use"
+    ],
+    "required_principal": "enrolled merchant",
+    "maximum_debit_microccd": "0",
+    "payment_authorized": false,
+    "dispatch_authorized": false,
+    "expires_at_utc": "2027-01-01T00:00:00Z",
+    "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission"
   }
 }

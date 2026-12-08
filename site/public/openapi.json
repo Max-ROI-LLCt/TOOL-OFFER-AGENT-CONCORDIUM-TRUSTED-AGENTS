@@ -6727,7 +6727,7 @@
     "/api/machine/review_report_checkout": {
       "post": {
         "operationId": "review_report_checkout",
-        "description": "Review or recover customer-specific conditional authority for one Testnet report with customer_review, customer_authorize and customer_status. Use your registered buyer account, wallet or machine signer and stable request_id. Use customer_review_v2, customer_authorize_v2 and customer_status_v2 for separate 52 CCD evaluator and conditional 1 CCD report reservations, capped at 59 CCD aggregate. External paid settlement is closed. The separate enrolled demonstration used prepare and prepare_x402. Issuer readiness and historical recovery are available for their original scope.",
+        "description": "Review or recover a Testnet report checkout. Existing customer orders use their registered buyer, signer and stable request_id with customer_review, customer_authorize or customer_status and the matching v2 modes. The enrolled merchant uses delegated_prepare with order_id and review to obtain the exact per-order caller proof and wallet messages. Retrieve a saved draft with order_id alone. After the merchant and holder sign, delegated_admission records the nonspending decision. Use delegated_recover with order_id and request_sha256 for the signed history, or delegated_use to check current authority. Standing admission authorizes zero debit and zero dispatch. Existing paid orders retain their own quoted limits, sponsor requirements and recovery paths.",
         "requestBody": {
           "required": true,
           "content": {
@@ -6755,8 +6755,52 @@
                       "status",
                       "issuer_scope",
                       "issuer_readiness",
-                      "source_proof"
+                      "source_proof",
+                      "delegated_prepare",
+                      "delegated_admission",
+                      "delegated_recover",
+                      "delegated_use"
                     ]
+                  },
+                  "review": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "holder",
+                      "holder_index",
+                      "registry_block",
+                      "issued_at",
+                      "expires_at",
+                      "report_price_microccd"
+                    ],
+                    "properties": {
+                      "holder": {
+                        "type": "string"
+                      },
+                      "holder_index": {
+                        "type": "integer"
+                      },
+                      "registry_block": {
+                        "type": "string"
+                      },
+                      "issued_at": {
+                        "type": "integer"
+                      },
+                      "expires_at": {
+                        "type": "integer"
+                      },
+                      "report_price_microccd": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  "packet": {
+                    "type": "object",
+                    "description": "Signed standing enrollment packet including the merchant, caller and holder evidence."
+                  },
+                  "request_sha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
                   },
                   "request_id": {
                     "type": "string",
@@ -7395,5 +7439,23 @@
     "customer_evaluator_microccd": "0",
     "merchant_evaluation_microccd": "52000000",
     "state": "SELLER_DELIVERED"
+  },
+  "x-merchant-admission": {
+    "issuer_agent": "1207",
+    "merchant_agent": "1206",
+    "network": "concordium:testnet",
+    "tool": "review_report_checkout",
+    "modes": [
+      "delegated_prepare",
+      "delegated_admission",
+      "delegated_recover",
+      "delegated_use"
+    ],
+    "required_principal": "enrolled merchant",
+    "maximum_debit_microccd": "0",
+    "payment_authorized": false,
+    "dispatch_authorized": false,
+    "expires_at_utc": "2027-01-01T00:00:00Z",
+    "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission"
   }
 }

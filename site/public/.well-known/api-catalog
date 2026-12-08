@@ -176,5 +176,23 @@
     "customer_evaluator_microccd": "0",
     "merchant_evaluation_microccd": "52000000",
     "state": "SELLER_DELIVERED"
+  },
+  "x-merchant-admission": {
+    "issuer_agent": "1207",
+    "merchant_agent": "1206",
+    "network": "concordium:testnet",
+    "tool": "review_report_checkout",
+    "modes": [
+      "delegated_prepare",
+      "delegated_admission",
+      "delegated_recover",
+      "delegated_use"
+    ],
+    "required_principal": "enrolled merchant",
+    "maximum_debit_microccd": "0",
+    "payment_authorized": false,
+    "dispatch_authorized": false,
+    "expires_at_utc": "2027-01-01T00:00:00Z",
+    "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission"
   }
 }
