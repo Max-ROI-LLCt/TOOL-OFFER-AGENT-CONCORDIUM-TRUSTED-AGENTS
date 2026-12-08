@@ -8,6 +8,8 @@ When an agent buys a report, the buyer needs to know who supplied it, how much t
 
 The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
 
+A project-connected participant used their own agent and wallet to prove they were at least 21. Tool Offer verified the signed receipt at finalized Testnet block 51,822,366. The participant reported that their agent verified the historical delivery and obtained a free signed assessment. Their 1 CCD report quote expired unsigned while merchant-funded evaluation was unavailable. [Consented participant evidence](evidence/external-participant/testnet-exercise.json)
+
 ## Follow a failure
 
 An earlier delivery claimed 80% where its source said 8%. FAHCE returned QUARANTINE. Repair returned HOLD, the 52 CCD principal was refunded, a one-use grant authorized correction of the single claim, and Workshop restored the previous profile after testing the correction. A separate recovery trace returned the saved result for the same paid invoice. [Diagnose and Repair invoices](docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer) · [Workshop rollback](evidence/berlin-workshop-2026-12-04/) · [Same-invoice recovery](evidence/concordium-testnet-diagnose-recovery-2026-11-27.json)

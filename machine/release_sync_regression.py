@@ -21,6 +21,8 @@ def exercise(contract,bodies):
         parent[path[-1]]=value
         return json.dumps(data).encode()
     cases=[
+        ('incorrect paid participant claim','participant exercise',['merchant_review','external_purchase_completed'],True,'participant unpaid quote'),
+        ('eligibility promoted to payment authority','participant exercise',['service_verified','payment_authorized'],True,'participant receipt boundary'),
         ('substituted accountability record','accountability record',['checkout'],'other','portable accountability record digest'),
         ('missing inspector link','863A verification',['accountability_record'],'https://example.invalid','inspection accountability link'),
         ('missing Glama maintainer','Glama maintainer declaration',['maintainers'],[],'Glama declared maintainer'),
@@ -40,6 +42,7 @@ def exercise(contract,bodies):
         ('stale public judging contract','judging machine/release-sync.json',['server','version'],'0.0.0','published judging contract')]
     for label,key,path,value,expected in cases:
         rejected(label,key,altered(key,path,value),expected)
+    rejected('missing public participant evidence','participant exercise',None,'participant evidence')
     rejected('missing Glama Registry reference','Glama overview',b'<main></main>','Glama Registry version link')
     rejected('missing Glama tool catalog','Glama schema',b'<main></main>','Glama tool catalog')
     for key in ['/','/machine/','/examples/','/instructions.md','/llms.txt','/machine/ markdown']:

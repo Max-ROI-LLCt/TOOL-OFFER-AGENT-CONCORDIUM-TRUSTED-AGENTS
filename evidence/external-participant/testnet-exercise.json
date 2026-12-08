@@ -1,0 +1,57 @@
+{
+  "schema": "tool-offer.external-participant-observation.v1",
+  "network": "Concordium Testnet",
+  "participant_scope": "One project-connected volunteer operating a separately controlled agent and wallet. The project owner relayed the consented participant observations.",
+  "service_verified": {
+    "eligibility": "21 or older",
+    "as_of_utc": "2026-12-08",
+    "predicate": {
+      "type": "AttributeInRange",
+      "attributeTag": "dob",
+      "lower": "00010101",
+      "upper": "20051209"
+    },
+    "finalized_block_height": 51822366,
+    "service_receipt_signature_valid": true,
+    "private_session_binding_verified": true,
+    "finalized_block_independently_checked": true,
+    "date_of_birth_disclosed": false,
+    "account_control_proven_by_age_receipt": false,
+    "payment_authorized": false,
+    "dispatch_authorized": false
+  },
+  "participant_reported": {
+    "matching_rest_and_mcp_receipts": true,
+    "customer_agent_verified_receipt_signature_predicate_and_session": true,
+    "wallet_holder_observed_identical_presentation_rejected_http": 409,
+    "agent_control_http": {
+      "unsupported_policy": 400,
+      "invalid_presentation": 422,
+      "expired_challenge": 410
+    },
+    "due_diligence": [
+      "Active Tool Offer registration #1206, Verified by Concordium badge and registered card hash",
+      "Historical finalized transfers, seller delivery signature and artifact hashes",
+      "Recomputed report findings"
+    ],
+    "free_signed_assessment_received_and_verified": true
+  },
+  "merchant_review": {
+    "service": "PUBLIC_SYNTHETIC_REPORT_V1",
+    "asset": "native Testnet CCD",
+    "maximum_buyer_microccd": 1000000,
+    "buyer_network_fee_microccd": 0,
+    "buyer_evaluator_debit_microccd": 0,
+    "reusable_allowance": false,
+    "intended_evaluation_purchaser": "Tool Offer #1206",
+    "independent_evaluator": "FAHCE #1207",
+    "release_status": "TOOL_OFFER_FUNDED_DIAGNOSE_REQUIRED",
+    "settlement_available": false,
+    "customer_signed": false,
+    "state_at_reconciliation": "expired",
+    "order_linked_payment_or_dispatch_found": false,
+    "external_purchase_completed": false
+  },
+  "evidence_scope": "Tool Offer checked its retained receipt and original merchant journal. The two records have separate machine principals. Their common participant, the client-side checks, HTTP observations and free assessment are attributed to the participant. The public historical purchase evidence belongs to 863A.",
+  "historical_comparison": "../facilitator-863a/accountability.json"
+}

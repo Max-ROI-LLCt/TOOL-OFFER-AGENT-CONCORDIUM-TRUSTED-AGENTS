@@ -6,6 +6,8 @@
 
 Start with the two Concordium registry checks and finalized payments. Follow the 52 CCD independent FAHCE invoice and the 1 CCD x402 seller transfer through signed fulfillment, ten buyer checks and issuer reconciliation. The buyer stayed 0.313700 CCD inside the authorized ceiling. The walkthrough below preserves the earlier native purchases and historical repair exercises. [863A case and public verification command](../evidence/facilitator-863a/README.md)
 
+One separately controlled participant completed the age-21 proof, verified the historical evidence and reviewed a merchant-funded quote for their own report. The service retained the eligible receipt and unsigned quote. [Participant observations and verification scope](../evidence/external-participant/testnet-exercise.json)
+
 ## December 6 reusable commercial release and second settlement
 
 The first Berlin purchase used checkout-specific admission. The reusable commercial release subsequently admitted a fresh seller quote and a distinct business order through authenticated MCP. Authenticated REST recovered that same checkout. One seller fulfillment passed all ten programmatic buyer acceptance checks at 09:04:05 UTC. The second purchase required operator-assisted Diagnose recovery and does not establish fully unattended execution. Both purchases used distinct buyer and seller accounts under common ownership. The product was a synthetic demonstration report.

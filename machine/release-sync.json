@@ -62,5 +62,9 @@
     "guide": "/machine/age21.md",
     "guide_sha256": "7e611b0eac331e3c3c34878d06a6b4e8a0a2eef3f44e062d69217dab24b4cde8",
     "policy_header": "Tool-Offer-Identity-Policy: age-21"
+  },
+  "participant_exercise": {
+    "judging": "evidence/external-participant/testnet-exercise.json",
+    "sha256": "5a7b5e3f3c5bafffb83062f1a80eef5cf2556e24a209dd37ccf80caf399d0549"
   }
 }

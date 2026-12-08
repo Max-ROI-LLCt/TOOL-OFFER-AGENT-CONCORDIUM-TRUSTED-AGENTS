@@ -10,6 +10,8 @@ Buyer #19433 paid 52 CCD for an independent FAHCE Diagnose and bought the Berlin
 
 The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
 
+A project-connected participant used their own agent and wallet to prove they were at least 21. Tool Offer verified the signed receipt at finalized Testnet block 51,822,366. The participant reported that their agent verified the historical delivery and obtained a free signed assessment. Their 1 CCD report quote expired unsigned while merchant-funded evaluation was unavailable. [Consented participant evidence](evidence/external-participant/testnet-exercise.json)
+
 ## Who stood behind the order?
 
 The owner’s wallet identifies Max ROI LLC. Finalized account records identify Global FinReg Testnet on account #19470 and Global FinReg on Mainnet account #104920. The Testnet account owns Tool Offer #1206 and FAHCE #1207. The Mainnet account owns Tool Offer #5135 and FAHCE #5134. Each registered card matches its on-chain hash. The buyer for 863A was Testnet account #19433. [Accounts, badges and original cards](evidence/facilitator-863a/registered-identities.json)

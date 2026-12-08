@@ -113,6 +113,7 @@ def sources(contract, head):
         'tools/list':(SITE+'/mcp',{'method':'tools/list','params':{}},None),
         'A2A method check':(SITE+'/a2a',{'method':'tools/list','params':{}},None),
     })
+    urls['participant exercise'] = (raw + contract['participant_exercise']['judging'], None, None)
     urls['optional age21 guide'] = (SITE+contract['age21']['guide'],None,None)
     entry = contract['accountability']
     urls['accountability record'] = (entry['url'],None,None)
@@ -257,6 +258,21 @@ def compare(contract, bodies):
             text=bodies['judging '+name].decode()
             for marker in [label,version_url,JUDGING+'README.md']:
                 equal('judging '+name+' '+marker,marker in text,True)
+    def participant():
+        record = contract['participant_exercise']
+        raw = bodies['participant exercise']
+        equal('participant evidence digest', sha256(raw).hexdigest(), record['sha256'])
+        data = json.loads(raw)
+        age, quote = data['service_verified'], data['merchant_review']
+        equal('participant receipt boundary', (age['service_receipt_signature_valid'], age['date_of_birth_disclosed'],
+              age['account_control_proven_by_age_receipt'], age['payment_authorized'], age['dispatch_authorized']),
+              (True, False, False, False, False))
+        equal('participant unpaid quote', (quote['customer_signed'], quote['settlement_available'],
+              quote['external_purchase_completed'], quote['maximum_buyer_microccd'], quote['buyer_network_fee_microccd'],
+              quote['buyer_evaluator_debit_microccd']), (False, False, False, 1000000, 0, 0))
+        for page in ('README.md', 'START-HERE.md'):
+            equal('participant link in '+page, ('('+record['judging']+')').encode() in bodies['judging '+page], True)
+    check('participant evidence', participant)
     check('judging evidence',judging)
     def commerce():
         record = contract['accountability']
