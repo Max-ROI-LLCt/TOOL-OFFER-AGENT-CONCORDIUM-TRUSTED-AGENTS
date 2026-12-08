@@ -53,6 +53,12 @@ Run `python3 machine/release_sync.py --exercise-drift --output /tmp/tool-offer-r
 
 For a new release, review the candidate definitions and hashes in `machine/release-sync.json` against staged source before updating production. The asset and schema commitments use SHA-256. JSON contracts use sorted keys, compact separators and UTF-8. Judging artifacts use exact file bytes. The live command reads public data and never enrolls a customer.
 
+## Glama directory
+
+Glama indexes this repository for the existing hosted Tool Offer Agent. Its overview should link to the current official Registry version and Streamable HTTP endpoint, explain scoped Bearer authentication, and point callers to the machine access guide. Its Schema tab should list the same tool names and protocol revision as public MCP discovery. [Listing](https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS) · [Indexed schema](https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/schema) · [Machine access](https://tooloffer.kinganlogic.com/machine/)
+
+For a release, update the Registry link and catalog information at the top of the README. Keep the maintainer declaration in the root `glama.json`. The release check reads the declaration from the judging commit and compares the signed-out directory overview and schema with the release contract. A missing tool or stale version remains visible in the scheduled check until Glama refreshes its index. To claim or request a sync, connect the GitHub account named in the declaration and use the existing listing’s Admin tab. Re-run the release check after the repository and tool schema refresh. [Glama Admin](https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/admin) · [Glama’s claim instructions](https://glama.ai/blog/2025-07-08-what-is-glamajson)
+
 ## Historical native discovery release procedure
 
 For presentation/metadata repairs that do not change product behavior:

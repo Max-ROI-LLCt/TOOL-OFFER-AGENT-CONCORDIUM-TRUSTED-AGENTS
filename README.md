@@ -1,5 +1,7 @@
 # Tool Offer — Accountable Agent Commerce
 
+**Use the hosted Tool Offer MCP service.** Public discovery lists 13 tools. Calls require an identity-bound, scoped Bearer credential obtained through OAuth client credentials with `private_key_jwt` or signed Fetch identity enrollment. Use the existing Streamable HTTP endpoint. [MCP endpoint](https://tooloffer.kinganlogic.com/mcp) · [Authentication and tool catalog](https://tooloffer.kinganlogic.com/machine/) · [Official Registry 1.5.0](https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0) · [Glama listing](https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS)
+
 **December 7 Testnet machine interface 1.5.0.** A real customer proved a credential predicate in Concordium Wallet. Judges can inspect the sanitized receipt, repeat the official Registry MCP checks, verify an A2A response from the original agent, and inspect a finalized third-party USDT transfer. [Demonstration and reproduction](evidence/testnet-protocols/README.md) · [Live evidence](https://tooloffer.kinganlogic.com/evidence/protocols/)
 
 An existing Agentverse agent turns API/MCP documentation and seller terms into source-attributed commercial offers. Concordium connects the registered identities, order-bound authority, independent FAHCE computation, settlement and seller-signed fulfillment in one inspectable purchase.

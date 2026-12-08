@@ -40,6 +40,39 @@ class Links(HTMLParser):
         if tag == 'meta' and a.get('name') == 'tool-offer-version':
             self.version = a.get('content')
 
+class DirectoryPage(HTMLParser):
+    """Read the visible listing and its links, excluding embedded application data."""
+
+    def __init__(self, raw, url):
+        super().__init__()
+        self.url = url
+        self.links = set()
+        self.words = []
+        self.in_main = False
+        self.hidden = 0
+        self.feed(raw.decode())
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'main':
+            self.in_main = True
+        if tag in ('script', 'style', 'template'):
+            self.hidden += 1
+        if self.in_main and not self.hidden and tag == 'a':
+            href = dict(attrs).get('href')
+            if href:
+                self.links.add(urljoin(self.url, href))
+
+    def handle_endtag(self, tag):
+        if tag == 'main':
+            self.in_main = False
+        if tag in ('script', 'style', 'template') and self.hidden:
+            self.hidden -= 1
+
+    def handle_data(self, data):
+        if self.in_main and not self.hidden:
+            self.words.extend(data.split())
+
 def request(url, rpc=None, accept=None):
     headers = {'User-Agent':'ToolOffer-public-read/1.0', 'Cache-Control':'no-cache', 'Accept':accept or 'application/json'}
     body = None
@@ -62,6 +95,7 @@ def sources(contract, head):
     version = server['version']
     ref = REGISTRY + quote(server['name'],safe='') + '/versions/'
     raw = f'https://raw.githubusercontent.com/{REPO}/{head}/'
+    listing = contract['glama']['listing']
     urls = {p:(SITE+'/'+p,None,None) for p in DOCUMENTS}
     for path in ['/', '/machine/', '/examples/']:
         urls[path] = (SITE+path,None,'text/html')
@@ -69,6 +103,10 @@ def sources(contract, head):
     for path in ['/instructions.md','/llms.txt','/.well-known/agent-card.json','/machine/concordium-holder-identity.json']:
         urls[path] = (SITE+path,None,None)
     urls.update({
+        'Glama overview':(listing,None,'text/html'),
+        'Glama schema':(listing+'/schema',None,'text/html'),
+        'Glama source':(listing+'/tree',None,'text/html'),
+        'Glama maintainer declaration':(raw+'glama.json',None,None),
         'official latest':(ref+'latest',None,None), 'official version':(ref+version,None,None),
         'Agentverse':('https://agentverse.ai/v1/agents/'+contract['agent_address']+'/profile',None,None),
         'initialize':(SITE+'/mcp',{'method':'initialize','params':{'protocolVersion':contract['mcp_protocol'],'capabilities':{},'clientInfo':{'name':'tool-offer-release-check','version':'1'}}},None),
@@ -113,6 +151,32 @@ def compare(contract, bodies):
         equal('default publisher manifest',doc('judging machine/registry-server.json'),server)
         equal('prepared server document',doc(PROOF+'registry-server.json'),server)
     check('official registry',registry)
+
+    def directory():
+        listing = contract['glama']['listing']
+        equal('Glama repository listing', listing, 'https://glama.ai/mcp/servers/'+REPO)
+        config = doc('Glama maintainer declaration')
+        equal('Glama declaration schema',config.get('$schema'),'https://glama.ai/mcp/schemas/server.json')
+        maintainers = config.get('maintainers')
+        equal('Glama declared maintainer',isinstance(maintainers,list) and contract['glama']['maintainer'] in maintainers,True)
+        source = DirectoryPage(bodies['Glama source'], listing+'/tree')
+        declaration = re.compile(re.escape(listing)+r'/blob/[^/]+/glama\.json')
+        equal('Glama indexed root declaration',any(declaration.fullmatch(url) for url in source.links),True)
+        overview = DirectoryPage(bodies['Glama overview'], listing)
+        for marker, url in [('repository','https://github.com/'+REPO),('Registry version',version_url),
+                            ('MCP endpoint',server['remotes'][0]['url']),('access guide',SITE+'/machine/')]:
+            equal('Glama '+marker+' link',url in overview.links,True)
+        overview_text = ' '.join(overview.words).lower()
+        for term in ['identity-bound','bearer','private_key_jwt','fetch']:
+            equal('Glama authentication '+term,term in overview_text,True)
+        schema = DirectoryPage(bodies['Glama schema'], listing+'/schema')
+        prefix = listing+'/tools/'
+        names = {url[len(prefix):] for url in schema.links if url.startswith(prefix)}
+        expected = set(contract['tool_sha256'])
+        if names != expected:
+            failures.append(f'Glama tool catalog: missing {sorted(expected - names)}, unexpected {sorted(names - expected)}')
+        equal('Glama MCP protocol','Protocol revision '+contract['mcp_protocol'] in ' '.join(schema.words),True)
+    check('Glama directory',directory)
 
     def interfaces():
         names = set(contract['tool_sha256'])

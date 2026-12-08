@@ -48,5 +48,9 @@
     "registry-publication.json": "19a9d29bd476db224dfbf0caff3cc7f717afb91b6f13b8deff8ec2fa41eb370a",
     "registry-server.json": "9f7ac5ade8f146134844ce721173eee25c8d9e90c02d3fe26becddf6b43deafb",
     "README.md": "a5db3a328338b731b090c2694a2d9f6afb98384ddbff4cd4a19ce05c2af89648"
+  },
+  "glama": {
+    "listing": "https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS",
+    "maintainer": "tlogandavis-crypto"
   }
 }
