@@ -1,0 +1,555 @@
+{
+  "schema": "tool-offer.testnet-funded-export-orders.v1",
+  "network": "Concordium Testnet",
+  "scope": "Two controlled purchases of the same seller-signed integration export. The independent evaluator and outside participant are separate exercises.",
+  "orders": [
+    {
+      "quote": {
+        "amount_atomic": "1000000",
+        "artifact": {
+          "bytes": 18241,
+          "commitment_sha256": "63733b4e17169be4c92cad525c6abd7715387bf3f5a215e20f7759ce7bf93163",
+          "export_id": "ccc4ae6fd21d811e7956f408f6faa40e1a37252890891a37a3c2989bbd4d51f9",
+          "export_sha256": "007eb9e104edb55d8ac5fd2c27e1840e7c4c919d54d0f655729eac96fef14b4d"
+        },
+        "asset": "EURQ",
+        "buyer": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+        "buyer_fee_microccd": "0",
+        "decimals": 6,
+        "dispatch_authorized": false,
+        "evaluation": "Source attribution and export integrity only. Optional holder proof and independent FAHCE computation are separate.",
+        "fee_payer": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+        "fulfillment": "Exact UTF-8 export and retained-source commitment plus company account-message delivery signature bound to this order and independently finalized sponsored transfer.",
+        "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+        "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+        "order_id": "90bdda19-c52e-42ca-baef-c422573a580a",
+        "payment_authorized": false,
+        "schema": "tool-offer.testnet-plt-export-quote.v1",
+        "seller": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "service": "Seller-signed customer-specific integration handoff for the optional Testnet holder interface",
+        "timeout_seconds": 300
+      },
+      "receipt": {
+        "buyer_fee_microccd": "0",
+        "buyer_nonce": "1",
+        "finalized_at": "2026-12-08T12:07:41.033Z",
+        "finalized_block": "538b5673447bb5a622eb4bed81148b835051ffb16e19a2193cf6c79e0d1950d4",
+        "order_id": "90bdda19-c52e-42ca-baef-c422573a580a",
+        "quote_sha256": "5e4134651aaf1fe35b9205210ef5b151135b7b18bef2a1d80b913c69eb6ff56c",
+        "sponsor_fee_microccd": "9090532",
+        "transaction_hash": "a0c1b1945fc921d29ba71ff151a80dc402b9712160cd7d962b957c9ec82963a5"
+      },
+      "authorization": {
+        "message": "{\"asset\":\"EURQ\",\"buyer_fee_microccd\":\"0\",\"decimals\":6,\"fee_payer\":\"3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1\",\"genesis\":\"4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796\",\"maximum_atomic\":\"1000000\",\"maximum_settlements\":1,\"network\":\"ccd:4221332d34e1694168c2a0c0b3fd0f27\",\"order\":\"90bdda19-c52e-42ca-baef-c422573a580a\",\"payer\":\"4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm\",\"quote_sha256\":\"5e4134651aaf1fe35b9205210ef5b151135b7b18bef2a1d80b913c69eb6ff56c\",\"recipient\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"schema\":\"tool-offer.testnet-plt-export-single-purchase.v1\",\"window\":{\"delivery_capability_sha256\":\"295d6183336ce1cedae9e054488e660a97ffcb99cbd6db4b6c26f1ffd3a91ba9\",\"expires\":1796731955,\"nonce\":\"1\",\"opened\":1796731655}}",
+        "signature": {
+          "0": {
+            "0": "8f610bd705e3d8ff768170860917ed16a167477408c2be0af6cb5ff0325bdabe83ad3b702c0f4bb378923e009b261b3889082a8e159e825ca8e3672405e3f80c"
+          }
+        },
+        "window": {
+          "delivery_capability_sha256": "295d6183336ce1cedae9e054488e660a97ffcb99cbd6db4b6c26f1ffd3a91ba9",
+          "expires": 1796731955,
+          "nonce": "1",
+          "opened": 1796731655
+        }
+      },
+      "facilitator": {
+        "verify": {
+          "isValid": true,
+          "payer": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm"
+        },
+        "settle": {
+          "success": true,
+          "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+          "transaction": "a0c1b1945fc921d29ba71ff151a80dc402b9712160cd7d962b957c9ec82963a5",
+          "payer": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm"
+        },
+        "verified_at": "2026-12-08T12:07:37.215Z",
+        "submitted_at": "2026-12-08T12:07:37.225Z",
+        "identical_request_sha256": "7f5cb6a24725792998eaefb27cfc7cb9f2376cc37e0ff15844dc205637c541f9"
+      },
+      "chain": {
+        "status": {
+          "status": "finalized",
+          "outcome": {
+            "blockHash": "538b5673447bb5a622eb4bed81148b835051ffb16e19a2193cf6c79e0d1950d4",
+            "summary": {
+              "index": "0",
+              "energyCost": {
+                "value": "864",
+                "__type": "ccd_energy"
+              },
+              "hash": "a0c1b1945fc921d29ba71ff151a80dc402b9712160cd7d962b957c9ec82963a5",
+              "type": "accountTransaction",
+              "cost": "0",
+              "sender": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+              "sponsor": {
+                "cost": "9090532",
+                "sponsor": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1"
+              },
+              "transactionType": "tokenUpdate",
+              "events": [
+                {
+                  "tag": "TokenTransfer",
+                  "tokenId": "EURQ",
+                  "from": {
+                    "type": "account",
+                    "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm"
+                  },
+                  "to": {
+                    "type": "account",
+                    "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY"
+                  },
+                  "amount": {
+                    "value": "1000000",
+                    "decimals": 6
+                  },
+                  "memo": "784035653431333436353161616631666533356239323035323130656635623135313133356237623138626566326131643830623931336336396562366666353663"
+                }
+              ]
+            }
+          }
+        },
+        "block_hash": "538b5673447bb5a622eb4bed81148b835051ffb16e19a2193cf6c79e0d1950d4",
+        "height": "51836244",
+        "time": "2026-12-08T12:07:41.033Z",
+        "parent": "58c09aa796dfbdccb51a2e3aed66ed807601419d5b5bcb23297dfffabf68e0fb",
+        "prior": {
+          "buyer": {
+            "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+            "index": "20645",
+            "next_nonce": "1",
+            "ccd_micro": "20000000000",
+            "tokens": {
+              "EURQ": "200000000",
+              "VCHF": "200000000"
+            }
+          },
+          "seller": {
+            "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+            "index": "19470",
+            "next_nonce": "18",
+            "ccd_micro": "20659305261",
+            "tokens": {
+              "EURQ": "0",
+              "VCHF": "0"
+            }
+          },
+          "fee_payer": {
+            "address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+            "index": "19003",
+            "next_nonce": "1",
+            "ccd_micro": "19235919438",
+            "tokens": {
+              "EURQ": "0",
+              "VCHF": "0"
+            }
+          }
+        },
+        "after": {
+          "buyer": {
+            "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+            "index": "20645",
+            "next_nonce": "2",
+            "ccd_micro": "20000000000",
+            "tokens": {
+              "EURQ": "199000000",
+              "VCHF": "200000000"
+            }
+          },
+          "seller": {
+            "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+            "index": "19470",
+            "next_nonce": "18",
+            "ccd_micro": "20659305261",
+            "tokens": {
+              "EURQ": "1000000",
+              "VCHF": "0"
+            }
+          },
+          "fee_payer": {
+            "address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+            "index": "19003",
+            "next_nonce": "1",
+            "ccd_micro": "19226828906",
+            "tokens": {
+              "EURQ": "0",
+              "VCHF": "0"
+            }
+          }
+        }
+      },
+      "accounts": {
+        "buyer": {
+          "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+          "account_bytes": "ff845e1855d88b00c7429b3db299876ff7b3ca6555cfef7b8f3c7ff875fa53e9",
+          "index": "20645",
+          "threshold": 1,
+          "credentials": {
+            "0": {
+              "threshold": 1,
+              "keys": {
+                "0": {
+                  "schemeId": "Ed25519",
+                  "verifyKey": "51e2cbd2a2c82c721dcd50788b5dc08b6d8f73a409658b9136d9202cd1ec58b3"
+                }
+              }
+            }
+          }
+        },
+        "seller": {
+          "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+          "account_bytes": "acb2a3c58e633f834b69fe2ce84fc790fed19a22122f50d0b5e28c8c4ca36cd9",
+          "index": "19470",
+          "threshold": 1,
+          "credentials": {
+            "0": {
+              "threshold": 1,
+              "keys": {
+                "0": {
+                  "schemeId": "Ed25519",
+                  "verifyKey": "98c38f8c3758a66f596dda604ef022571dda08de06b4d28b65adce04c4ea8c4b"
+                }
+              }
+            }
+          }
+        },
+        "fee_payer": {
+          "address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+          "account_bytes": "44ba8e11297e53629de836cee39fa15c198f260f57087c96ffbdb96db618be5a",
+          "index": "19003",
+          "threshold": 1,
+          "credentials": {
+            "0": {
+              "threshold": 1,
+              "keys": {
+                "0": {
+                  "schemeId": "Ed25519",
+                  "verifyKey": "d5dc9c7df56bbff25093f476c4d60c80d4f6102dd0356ee0484ff4837e1ede36"
+                }
+              }
+            }
+          }
+        }
+      },
+      "block_item_hex": "03010001000040fcd70b95302a09e17545b2e961a6996340271cbed8cc722a022c9aef0505785c96ae3db5f40488abe042cd4b39707be7ba85b576f8ca694d96c3887af64ade08010001000040478f7f7096dff9056cd95bd9508f742c7971a7f41a1dad0933a72590e2133af0273e1d6753294626cb814a153c6c184aa3366ab78d0f41a6991c196900adfb0e0001ff845e1855d88b00c7429b3db299876ff7b3ca6555cfef7b8f3c7ff875fa53e900000000000000010000000000000360000000aa000000006b17f42e44ba8e11297e53629de836cee39fa15c198f260f57087c96ffbdb96db618be5a1b0445555251000000a081a1687472616e73666572a3646d656d6fd818584278403565343133343635316161663166653335623932303532313065663562313531313335623762313862656632613164383062393133633639656236666635366366616d6f756e74c482251a000f424069726563697069656e74d99d73a201d99d71a101190397035820acb2a3c58e633f834b69fe2ce84fc790fed19a22122f50d0b5e28c8c4ca36cd9",
+      "delivery": {
+        "message": "{\"artifact\":{\"bytes\":18241,\"commitment_sha256\":\"63733b4e17169be4c92cad525c6abd7715387bf3f5a215e20f7759ce7bf93163\",\"export_id\":\"ccc4ae6fd21d811e7956f408f6faa40e1a37252890891a37a3c2989bbd4d51f9\",\"export_sha256\":\"007eb9e104edb55d8ac5fd2c27e1840e7c4c919d54d0f655729eac96fef14b4d\"},\"buyer\":\"4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm\",\"order_id\":\"90bdda19-c52e-42ca-baef-c422573a580a\",\"quote_sha256\":\"5e4134651aaf1fe35b9205210ef5b151135b7b18bef2a1d80b913c69eb6ff56c\",\"receipt\":{\"buyer_fee_microccd\":\"0\",\"buyer_nonce\":\"1\",\"finalized_at\":\"2026-12-08T12:07:41.033Z\",\"finalized_block\":\"538b5673447bb5a622eb4bed81148b835051ffb16e19a2193cf6c79e0d1950d4\",\"order_id\":\"90bdda19-c52e-42ca-baef-c422573a580a\",\"quote_sha256\":\"5e4134651aaf1fe35b9205210ef5b151135b7b18bef2a1d80b913c69eb6ff56c\",\"sponsor_fee_microccd\":\"9090532\",\"transaction_hash\":\"a0c1b1945fc921d29ba71ff151a80dc402b9712160cd7d962b957c9ec82963a5\"},\"schema\":\"tool-offer.testnet-plt-export-delivery.v1\",\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\"}",
+        "signature": {
+          "0": {
+            "0": "2db144e90a97a5c0603cb3da26dbdfec3f8b18c3082e10315955d00e37c2970ee5e1211d2a81be58d6d0540e5873ebe050156934be56a9fce08933ccfa26af07"
+          }
+        }
+      },
+      "acceptance": {
+        "message": "{\"artifact\":{\"bytes\":18241,\"commitment_sha256\":\"63733b4e17169be4c92cad525c6abd7715387bf3f5a215e20f7759ce7bf93163\",\"export_id\":\"ccc4ae6fd21d811e7956f408f6faa40e1a37252890891a37a3c2989bbd4d51f9\",\"export_sha256\":\"007eb9e104edb55d8ac5fd2c27e1840e7c4c919d54d0f655729eac96fef14b4d\"},\"buyer\":\"4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm\",\"decision\":\"accepted\",\"delivery_message_sha256\":\"4e7ed247000a58cf68e83bce52b97907c6ecf82d0e45ce69b36463470888eeaa\",\"order\":\"90bdda19-c52e-42ca-baef-c422573a580a\",\"quote_sha256\":\"5e4134651aaf1fe35b9205210ef5b151135b7b18bef2a1d80b913c69eb6ff56c\",\"receipt\":{\"buyer_fee_microccd\":\"0\",\"buyer_nonce\":\"1\",\"finalized_at\":\"2026-12-08T12:07:41.033Z\",\"finalized_block\":\"538b5673447bb5a622eb4bed81148b835051ffb16e19a2193cf6c79e0d1950d4\",\"order_id\":\"90bdda19-c52e-42ca-baef-c422573a580a\",\"quote_sha256\":\"5e4134651aaf1fe35b9205210ef5b151135b7b18bef2a1d80b913c69eb6ff56c\",\"sponsor_fee_microccd\":\"9090532\",\"transaction_hash\":\"a0c1b1945fc921d29ba71ff151a80dc402b9712160cd7d962b957c9ec82963a5\"},\"schema\":\"tool-offer.testnet-plt-export-buyer-acceptance.v1\",\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\"}",
+        "signature": {
+          "0": {
+            "0": "4e361d52620bf4bef3af7872574e3813db7036a2e35589cad5daea6294d8cc55c911737abd952cc7dc72c1a069f39429eca31abb2870d9987a7f8500fe8b2902"
+          }
+        },
+        "verified": true
+      },
+      "accepted_at": "2026-12-08T12:08:09.538+00:00",
+      "funding": {
+        "height": "51833294",
+        "at": "2026-12-08T10:29:21.033Z",
+        "receipt": {
+          "schema": "tool-offer.plt-transfer-observation.v1",
+          "payment_authorized": false,
+          "dispatch_authorized": false,
+          "settlement_enabled": false,
+          "network": "concordium:testnet",
+          "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+          "state": "verified",
+          "verified": true,
+          "transaction_hash": "44107459dbf8b7d8276911f474820597b7e5e1418b7907f2bab074602263e892",
+          "finalized_block": "ee36a89d6d2cf3dbf5803a1c72aa93cd94a8b48409cee92cc760db5a51c3ed18",
+          "token_id": "EURQ",
+          "amount_atomic": "200000000",
+          "decimals": 6,
+          "sender": "3wYaHjT8cSnmEbtQVfGZsULS9YpyJH8jNFt8qCuhptcB55Z2bU",
+          "recipient": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+          "fee_asset": "CCD",
+          "charged_microccd": "6877528",
+          "classification": "public chain observation; no association with a Tool Offer order"
+        }
+      },
+      "transaction_url": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/a0c1b1945fc921d29ba71ff151a80dc402b9712160cd7d962b957c9ec82963a5"
+    },
+    {
+      "quote": {
+        "amount_atomic": "1000000",
+        "artifact": {
+          "bytes": 18241,
+          "commitment_sha256": "63733b4e17169be4c92cad525c6abd7715387bf3f5a215e20f7759ce7bf93163",
+          "export_id": "ccc4ae6fd21d811e7956f408f6faa40e1a37252890891a37a3c2989bbd4d51f9",
+          "export_sha256": "007eb9e104edb55d8ac5fd2c27e1840e7c4c919d54d0f655729eac96fef14b4d"
+        },
+        "asset": "VCHF",
+        "buyer": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+        "buyer_fee_microccd": "0",
+        "decimals": 6,
+        "dispatch_authorized": false,
+        "evaluation": "Source attribution and export integrity only. Optional holder proof and independent FAHCE computation are separate.",
+        "fee_payer": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+        "fulfillment": "Exact UTF-8 export and retained-source commitment plus company account-message delivery signature bound to this order and independently finalized sponsored transfer.",
+        "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+        "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+        "order_id": "d7ff2b21-a559-4c9d-be36-2642c9c6c824",
+        "payment_authorized": false,
+        "schema": "tool-offer.testnet-plt-export-quote.v1",
+        "seller": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "service": "Seller-signed customer-specific integration handoff for the optional Testnet holder interface",
+        "timeout_seconds": 300
+      },
+      "receipt": {
+        "buyer_fee_microccd": "0",
+        "buyer_nonce": "2",
+        "finalized_at": "2026-12-08T12:08:17.033Z",
+        "finalized_block": "604ef5b1791a52358b9c6a1bd53304809cc450b69839af94fa88e268266f6a57",
+        "order_id": "d7ff2b21-a559-4c9d-be36-2642c9c6c824",
+        "quote_sha256": "241e6f27cc37daed2cc758e3e6bc9d698dd671f1159b6c212497aae9fcf5271d",
+        "sponsor_fee_microccd": "9090532",
+        "transaction_hash": "a51358a9898fce4d52108dc373d0b8a9f4fede0c446b4349fb12432e9d46aba7"
+      },
+      "authorization": {
+        "message": "{\"asset\":\"VCHF\",\"buyer_fee_microccd\":\"0\",\"decimals\":6,\"fee_payer\":\"3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1\",\"genesis\":\"4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796\",\"maximum_atomic\":\"1000000\",\"maximum_settlements\":1,\"network\":\"ccd:4221332d34e1694168c2a0c0b3fd0f27\",\"order\":\"d7ff2b21-a559-4c9d-be36-2642c9c6c824\",\"payer\":\"4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm\",\"quote_sha256\":\"241e6f27cc37daed2cc758e3e6bc9d698dd671f1159b6c212497aae9fcf5271d\",\"recipient\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"schema\":\"tool-offer.testnet-plt-export-single-purchase.v1\",\"window\":{\"delivery_capability_sha256\":\"b193e5f6efe6cd0fbb2dd470b8f30ca9a3d23612bcb4e433a9a929811b499689\",\"expires\":1796731991,\"nonce\":\"2\",\"opened\":1796731691}}",
+        "signature": {
+          "0": {
+            "0": "eeea1b5a93a726a0de1514d3747266a1d7cbf90dd5893885064bc1aae592e4b64c65ae6170decabc01b943df125bcd175711179ef014625d5306facff0283d09"
+          }
+        },
+        "window": {
+          "delivery_capability_sha256": "b193e5f6efe6cd0fbb2dd470b8f30ca9a3d23612bcb4e433a9a929811b499689",
+          "expires": 1796731991,
+          "nonce": "2",
+          "opened": 1796731691
+        }
+      },
+      "facilitator": {
+        "verify": {
+          "isValid": true,
+          "payer": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm"
+        },
+        "settle": {
+          "success": true,
+          "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+          "transaction": "a51358a9898fce4d52108dc373d0b8a9f4fede0c446b4349fb12432e9d46aba7",
+          "payer": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm"
+        },
+        "verified_at": "2026-12-08T12:08:13.229Z",
+        "submitted_at": "2026-12-08T12:08:13.284Z",
+        "identical_request_sha256": "031a85a79b52b79a4b09e061de76d83e43771337c8bc1f94ee4fb81de84b77b1"
+      },
+      "chain": {
+        "status": {
+          "status": "finalized",
+          "outcome": {
+            "blockHash": "604ef5b1791a52358b9c6a1bd53304809cc450b69839af94fa88e268266f6a57",
+            "summary": {
+              "index": "0",
+              "energyCost": {
+                "value": "864",
+                "__type": "ccd_energy"
+              },
+              "hash": "a51358a9898fce4d52108dc373d0b8a9f4fede0c446b4349fb12432e9d46aba7",
+              "type": "accountTransaction",
+              "cost": "0",
+              "sender": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+              "sponsor": {
+                "cost": "9090532",
+                "sponsor": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1"
+              },
+              "transactionType": "tokenUpdate",
+              "events": [
+                {
+                  "tag": "TokenTransfer",
+                  "tokenId": "VCHF",
+                  "from": {
+                    "type": "account",
+                    "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm"
+                  },
+                  "to": {
+                    "type": "account",
+                    "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY"
+                  },
+                  "amount": {
+                    "value": "1000000",
+                    "decimals": 6
+                  },
+                  "memo": "784032343165366632376363333764616564326363373538653365366263396436393864643637316631313539623663323132343937616165396663663532373164"
+                }
+              ]
+            }
+          }
+        },
+        "block_hash": "604ef5b1791a52358b9c6a1bd53304809cc450b69839af94fa88e268266f6a57",
+        "height": "51836262",
+        "time": "2026-12-08T12:08:17.033Z",
+        "parent": "76b7c21fcc6021ce60acbaba55ec7dbc79bcd3b772eb1c95377900ceaedc4fa4",
+        "prior": {
+          "buyer": {
+            "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+            "index": "20645",
+            "next_nonce": "2",
+            "ccd_micro": "20000000000",
+            "tokens": {
+              "EURQ": "199000000",
+              "VCHF": "200000000"
+            }
+          },
+          "seller": {
+            "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+            "index": "19470",
+            "next_nonce": "18",
+            "ccd_micro": "20659305261",
+            "tokens": {
+              "EURQ": "1000000",
+              "VCHF": "0"
+            }
+          },
+          "fee_payer": {
+            "address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+            "index": "19003",
+            "next_nonce": "1",
+            "ccd_micro": "19226828906",
+            "tokens": {
+              "EURQ": "0",
+              "VCHF": "0"
+            }
+          }
+        },
+        "after": {
+          "buyer": {
+            "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+            "index": "20645",
+            "next_nonce": "3",
+            "ccd_micro": "20000000000",
+            "tokens": {
+              "EURQ": "199000000",
+              "VCHF": "199000000"
+            }
+          },
+          "seller": {
+            "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+            "index": "19470",
+            "next_nonce": "18",
+            "ccd_micro": "20659305261",
+            "tokens": {
+              "EURQ": "1000000",
+              "VCHF": "1000000"
+            }
+          },
+          "fee_payer": {
+            "address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+            "index": "19003",
+            "next_nonce": "1",
+            "ccd_micro": "19217738374",
+            "tokens": {
+              "EURQ": "0",
+              "VCHF": "0"
+            }
+          }
+        }
+      },
+      "accounts": {
+        "buyer": {
+          "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+          "account_bytes": "ff845e1855d88b00c7429b3db299876ff7b3ca6555cfef7b8f3c7ff875fa53e9",
+          "index": "20645",
+          "threshold": 1,
+          "credentials": {
+            "0": {
+              "threshold": 1,
+              "keys": {
+                "0": {
+                  "schemeId": "Ed25519",
+                  "verifyKey": "51e2cbd2a2c82c721dcd50788b5dc08b6d8f73a409658b9136d9202cd1ec58b3"
+                }
+              }
+            }
+          }
+        },
+        "seller": {
+          "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+          "account_bytes": "acb2a3c58e633f834b69fe2ce84fc790fed19a22122f50d0b5e28c8c4ca36cd9",
+          "index": "19470",
+          "threshold": 1,
+          "credentials": {
+            "0": {
+              "threshold": 1,
+              "keys": {
+                "0": {
+                  "schemeId": "Ed25519",
+                  "verifyKey": "98c38f8c3758a66f596dda604ef022571dda08de06b4d28b65adce04c4ea8c4b"
+                }
+              }
+            }
+          }
+        },
+        "fee_payer": {
+          "address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+          "account_bytes": "44ba8e11297e53629de836cee39fa15c198f260f57087c96ffbdb96db618be5a",
+          "index": "19003",
+          "threshold": 1,
+          "credentials": {
+            "0": {
+              "threshold": 1,
+              "keys": {
+                "0": {
+                  "schemeId": "Ed25519",
+                  "verifyKey": "d5dc9c7df56bbff25093f476c4d60c80d4f6102dd0356ee0484ff4837e1ede36"
+                }
+              }
+            }
+          }
+        }
+      },
+      "block_item_hex": "03010001000040cd4d1ff855b976c2271b519fec19296f3827eaea38492283049cf8de4e8b2d9b4793b8a3b5a01be2eae10110fab552016751a7b4495318ab1f7d15d9325c670f0100010000401c1d759578250000a67f96153f51bdf0d3f3be7876b104d0d099b0762e7f4bfaee9e9b0b78c8f057aa06493e9905bc33f83d11cedf37c2346c5e44a680f9d10d0001ff845e1855d88b00c7429b3db299876ff7b3ca6555cfef7b8f3c7ff875fa53e900000000000000020000000000000360000000aa000000006b17f45244ba8e11297e53629de836cee39fa15c198f260f57087c96ffbdb96db618be5a1b0456434846000000a081a1687472616e73666572a3646d656d6fd818584278403234316536663237636333376461656432636337353865336536626339643639386464363731663131353962366332313234393761616539666366353237316466616d6f756e74c482251a000f424069726563697069656e74d99d73a201d99d71a101190397035820acb2a3c58e633f834b69fe2ce84fc790fed19a22122f50d0b5e28c8c4ca36cd9",
+      "delivery": {
+        "message": "{\"artifact\":{\"bytes\":18241,\"commitment_sha256\":\"63733b4e17169be4c92cad525c6abd7715387bf3f5a215e20f7759ce7bf93163\",\"export_id\":\"ccc4ae6fd21d811e7956f408f6faa40e1a37252890891a37a3c2989bbd4d51f9\",\"export_sha256\":\"007eb9e104edb55d8ac5fd2c27e1840e7c4c919d54d0f655729eac96fef14b4d\"},\"buyer\":\"4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm\",\"order_id\":\"d7ff2b21-a559-4c9d-be36-2642c9c6c824\",\"quote_sha256\":\"241e6f27cc37daed2cc758e3e6bc9d698dd671f1159b6c212497aae9fcf5271d\",\"receipt\":{\"buyer_fee_microccd\":\"0\",\"buyer_nonce\":\"2\",\"finalized_at\":\"2026-12-08T12:08:17.033Z\",\"finalized_block\":\"604ef5b1791a52358b9c6a1bd53304809cc450b69839af94fa88e268266f6a57\",\"order_id\":\"d7ff2b21-a559-4c9d-be36-2642c9c6c824\",\"quote_sha256\":\"241e6f27cc37daed2cc758e3e6bc9d698dd671f1159b6c212497aae9fcf5271d\",\"sponsor_fee_microccd\":\"9090532\",\"transaction_hash\":\"a51358a9898fce4d52108dc373d0b8a9f4fede0c446b4349fb12432e9d46aba7\"},\"schema\":\"tool-offer.testnet-plt-export-delivery.v1\",\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\"}",
+        "signature": {
+          "0": {
+            "0": "153ac7c99e1a4b4ba16b8dc794e08a16a084ba133a0036117d5dc639e3c473b5bc6791c21ac57312fa607da1b91d2792a1ce4bcc24c7db11f385317aaa6a4c0f"
+          }
+        }
+      },
+      "acceptance": {
+        "message": "{\"artifact\":{\"bytes\":18241,\"commitment_sha256\":\"63733b4e17169be4c92cad525c6abd7715387bf3f5a215e20f7759ce7bf93163\",\"export_id\":\"ccc4ae6fd21d811e7956f408f6faa40e1a37252890891a37a3c2989bbd4d51f9\",\"export_sha256\":\"007eb9e104edb55d8ac5fd2c27e1840e7c4c919d54d0f655729eac96fef14b4d\"},\"buyer\":\"4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm\",\"decision\":\"accepted\",\"delivery_message_sha256\":\"d627984e858efbfd94f1b7bd0fd70b8568b4b4a6148a628e857a363da7dd9825\",\"order\":\"d7ff2b21-a559-4c9d-be36-2642c9c6c824\",\"quote_sha256\":\"241e6f27cc37daed2cc758e3e6bc9d698dd671f1159b6c212497aae9fcf5271d\",\"receipt\":{\"buyer_fee_microccd\":\"0\",\"buyer_nonce\":\"2\",\"finalized_at\":\"2026-12-08T12:08:17.033Z\",\"finalized_block\":\"604ef5b1791a52358b9c6a1bd53304809cc450b69839af94fa88e268266f6a57\",\"order_id\":\"d7ff2b21-a559-4c9d-be36-2642c9c6c824\",\"quote_sha256\":\"241e6f27cc37daed2cc758e3e6bc9d698dd671f1159b6c212497aae9fcf5271d\",\"sponsor_fee_microccd\":\"9090532\",\"transaction_hash\":\"a51358a9898fce4d52108dc373d0b8a9f4fede0c446b4349fb12432e9d46aba7\"},\"schema\":\"tool-offer.testnet-plt-export-buyer-acceptance.v1\",\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\"}",
+        "signature": {
+          "0": {
+            "0": "4af04e74c6e0be31caa1c66f9d4346ea0555ec69f94592c574011bf7643428f8be8cf95e36b492868e63c1cca20338a1ddd9efb693e982a11aa89ccbaefd4600"
+          }
+        },
+        "verified": true
+      },
+      "accepted_at": "2026-12-08T12:08:26.350+00:00",
+      "funding": {
+        "height": "51833301",
+        "at": "2026-12-08T10:29:35.033Z",
+        "receipt": {
+          "schema": "tool-offer.plt-transfer-observation.v1",
+          "payment_authorized": false,
+          "dispatch_authorized": false,
+          "settlement_enabled": false,
+          "network": "concordium:testnet",
+          "genesis": "4221332d34e1694168c2a0c0b3fd0f273809612cb13d000d5c2e00e85f50f796",
+          "state": "verified",
+          "verified": true,
+          "transaction_hash": "f6199d16afd499f0b81f01062b7fd1bc8e28d1affd1cb1e79e9004d4eaf97867",
+          "finalized_block": "b1427eb59c984b4e1973ae471f1e9b3906d35ff1a1b4700033a3569c9c6c6a7d",
+          "token_id": "VCHF",
+          "amount_atomic": "200000000",
+          "decimals": 6,
+          "sender": "3wYaHjT8cSnmEbtQVfGZsULS9YpyJH8jNFt8qCuhptcB55Z2bU",
+          "recipient": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+          "fee_asset": "CCD",
+          "charged_microccd": "6877528",
+          "classification": "public chain observation; no association with a Tool Offer order"
+        }
+      },
+      "transaction_url": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/a51358a9898fce4d52108dc373d0b8a9f4fede0c446b4349fb12432e9d46aba7"
+    }
+  ]
+}

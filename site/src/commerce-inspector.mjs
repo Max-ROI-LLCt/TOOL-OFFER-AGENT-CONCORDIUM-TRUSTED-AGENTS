@@ -44,7 +44,7 @@ function html(result,query) {
 <section id="challenge"><h2>Challenge a property</h2><p>Each link runs the applicable check against an isolated change. The receipt challenge tests a digest commitment. The expiry challenge exercises the actual buyer wallet instruction check at its expiry boundary.</p><ul>${items}</ul>
 ${sim?`<p role="status"><strong>${escape(challenges[sim.property])} · ${escape(sim.status)}</strong> · ${escape(sim.detail)}</p>`:''}</section>
 <h2>When a delivery fails</h2><p>An earlier Berlin report claimed 80% where its source said 8%. FAHCE returned QUARANTINE, then HOLD on Repair. The 52 CCD principal was refunded. A one-use correction fixed the claim and Workshop later rolled back the change. <a href="${judging}docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer">Follow the adverse order, refund and rollback</a> · <a href="commercial-history.json">Commercial history</a></p>
-<h2>Source evidence</h2><p><a href="registered-identities.json">Six-agent registry record</a> · <a href="${judging}evidence/facilitator-863a/README.md#independent-issuer-reconciliation">Issuer reconciliation and limitations</a> · <a href="${judging}evidence/facilitator-863a/verify.py">Public CLI</a> · <a href="${judging}docs/PRODUCTION-PROGRAMME.md">Production and grant roadmap</a></p>
+<h2>Seller-signed export purchases</h2><p><a href="/evidence/orders/plt/">Verify the EURQ and VCHF orders</a>. The two orders bound the same export to separate transfers, signed deliveries and buyer acceptances.</p><h2>Source evidence</h2><p><a href="registered-identities.json">Six-agent registry record</a> · <a href="${judging}evidence/facilitator-863a/README.md#independent-issuer-reconciliation">Issuer reconciliation and limitations</a> · <a href="${judging}evidence/facilitator-863a/verify.py">Public CLI</a> · <a href="${judging}docs/PRODUCTION-PROGRAMME.md">Production and grant roadmap</a></p>
 <p>The settlement and acceptance belong to the December 6 Testnet purchase. Checking it requires no wallet. External paid settlement is closed.</p></main></body></html>`;
 }
 export async function commerceInspector(request,env) {
@@ -74,6 +74,7 @@ export async function commerceInspector(request,env) {
       return getBytes(response);
     },
     live:live==='1',challenge,expiryCheck});
+  result.funded_export_orders='https://tooloffer.kinganlogic.com/evidence/orders/plt/';
   const json=url.pathname.endsWith('.json');
   return new Response(request.method==='HEAD'?null:json?JSON.stringify(result):html(result,url.search),
     {headers:{...headers,'Content-Type':json?'application/json; charset=utf-8':'text/html; charset=utf-8'}});

@@ -7,7 +7,7 @@
       "path": "/",
       "file": "index.html",
       "content_type": "text/html",
-      "sha256": "d5dbfb4c038e7f91953b0dac7954915e7d44c796a6c2e9e416cb1b77e6699cdb"
+      "sha256": "b47df8ac34f2e100544d311f0893c5f30333a5b30603c062caf211203cea0549"
     },
     {
       "path": "/.well-known/agent-card-tool-offer-initial-v1.json",
@@ -19,13 +19,13 @@
       "path": "/.well-known/api-catalog",
       "file": ".well-known/api-catalog",
       "content_type": "application/json",
-      "sha256": "3c9bdcb1eb77139cf755ae16732ccf7e46eb3e892628d311d2a95439599c93e5"
+      "sha256": "d883a464cef010993098b9b91c32f4a48c1f50437bb40fe814094b24bf4073ed"
     },
     {
       "path": "/.well-known/mcp.json",
       "file": ".well-known/mcp.json",
       "content_type": "application/json",
-      "sha256": "bd2b73c125089b6f45de98b28495d6469112e9de260b135d7888f82da9a29fdf"
+      "sha256": "98b27cd640b24b11ab370afbcdbae332224fc3d2ad048b3be45d6e163f9a8b45"
     },
     {
       "path": "/.well-known/oauth-authorization-server",
@@ -83,7 +83,7 @@
       "path": "/capabilities/machines",
       "file": "capabilities/machines",
       "content_type": "application/json",
-      "sha256": "11e7e1fc9e1dcede70af1b8334d248e0a0d8d8b6b2d27404646f082dbaa17acc"
+      "sha256": "a40645b1e8b6fcdf7f6a20ba9862652a309037d8b8db1ca004838c8dc6835b73"
     },
     {
       "path": "/discovery-surfaces.json",
@@ -496,19 +496,19 @@
       "path": "/instructions.md",
       "file": "instructions.txt",
       "content_type": "text/markdown",
-      "sha256": "767af6ae0db28d699f670cf712ee59f1fc9ff617df8ee4ff4e35f2dc46bf53f6"
+      "sha256": "80f86fa944250f039cd00396673f2b5a8a970c1025c2af27bde040845a0cb19d"
     },
     {
       "path": "/instructions.txt",
       "file": "instructions.txt",
       "content_type": "text/plain",
-      "sha256": "767af6ae0db28d699f670cf712ee59f1fc9ff617df8ee4ff4e35f2dc46bf53f6"
+      "sha256": "80f86fa944250f039cd00396673f2b5a8a970c1025c2af27bde040845a0cb19d"
     },
     {
       "path": "/llms.txt",
       "file": "llms.txt",
       "content_type": "text/plain",
-      "sha256": "ccfded2b6dd452ff9a0bb6b3dd044a847fe194af308f06d1ed75a0d56d9304a5"
+      "sha256": "2bd6774dcbbeb0315c700b113f3b553804e37449213288451b3ddc540aefe8d9"
     },
     {
       "path": "/machine",
@@ -518,13 +518,13 @@
       "path": "/machine/",
       "file": "machine/index.html",
       "content_type": "text/html",
-      "sha256": "3d111d5cc216821e85267d2216c533a8be1f5319fb5aeec36905d56da675ca13"
+      "sha256": "f765cad0adcb1a2b6b6818748ad06c0b25481cfc262bb2d8beab3453374220b0"
     },
     {
       "path": "/machine/concordium-diagnose.md",
       "file": "machine/concordium-diagnose.md",
       "content_type": "text/markdown",
-      "sha256": "2a070b82d66d161fc2030aed534667aec4b86a936577a3ca543210b3ef11f8bd"
+      "sha256": "5c0763f6315a2fb5aed40ddb95a617f1cf9532177813c533f28851f53c9e3018"
     },
     {
       "path": "/machine/index.html",
@@ -534,7 +534,7 @@
       "path": "/manifest.json",
       "file": "manifest.json",
       "content_type": "application/json",
-      "sha256": "261d80ae3ca4e7603c5d262b8a29e2979ee6453ab31de6157054709cac613d88"
+      "sha256": "d8e90fe3a53afe141ba136cf33ff19dab48305e810c7e3d8876098023098d646"
     },
     {
       "path": "/mcp/.well-known/owners.json",
@@ -552,7 +552,7 @@
       "path": "/openapi.json",
       "file": "openapi.json",
       "content_type": "application/json",
-      "sha256": "0e9d92346eb9fc9ffff200d288d6e7806c4a1f916d2d40d23104f78317df3790"
+      "sha256": "ae16c4006fb109349d32eb30c7207249db439c96e81bc3ef691680ab37a02ef4"
     },
     {
       "path": "/product.css",
@@ -697,7 +697,7 @@
     {
       "path": "/evidence/protocols/",
       "file": "evidence/protocols/index.html",
-      "sha256": "ef6d612b953143546b94eb454e2cb718006efbfa6a2d9e2900993b40a3f91d33"
+      "sha256": "8280cb8e1065f220694b501daeb2b9250fbc72642f7cfa9b5a5cba83e3973b46"
     },
     {
       "path": "/evidence/protocols/live-registry.mjs",
@@ -773,6 +773,21 @@
       "file": "machine/age21.md",
       "path": "/machine/age21.md",
       "sha256": "7e611b0eac331e3c3c34878d06a6b4e8a0a2eef3f44e062d69217dab24b4cde8"
+    },
+    {
+      "file": "evidence/orders/plt/index.html",
+      "path": "/evidence/orders/plt/",
+      "sha256": "c54c7d357b43a45ea10149fa0a74173171ccb8fe69b8ad42dbae055cf4ef283f"
+    },
+    {
+      "file": "evidence/orders/plt/orders.json",
+      "path": "/evidence/orders/plt/orders.json",
+      "sha256": "c2607ff3c95bbfc568b6ff2e57f5d226051e05e71a5902d5f32d70eab0ccd260"
+    },
+    {
+      "file": "evidence/orders/plt/verify.mjs",
+      "path": "/evidence/orders/plt/verify.mjs",
+      "sha256": "317051f08c60abb17c301566e7204f4f2c376701761f98722ee45fb33d45bc8b"
     }
   ],
   "dynamic_discovery": [
@@ -811,5 +826,18 @@
     "schema": "https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.schema.json",
     "accountability_record": "https://tooloffer.kinganlogic.com/evidence/orders/accountability.json"
   },
-  "hosted_drafting_version": "1.4.9"
+  "hosted_drafting_version": "1.4.9",
+  "x-funded-export-orders": {
+    "evidence": "https://tooloffer.kinganlogic.com/evidence/orders/plt/",
+    "record": "https://tooloffer.kinganlogic.com/evidence/orders/plt/orders.json",
+    "asset_order": [
+      "EURQ",
+      "VCHF"
+    ],
+    "amount_atomic_each": "1000000",
+    "decimals": 6,
+    "buyer_fee_microccd": "0",
+    "controlled": true,
+    "external_paid_settlement": "CLOSED"
+  }
 }

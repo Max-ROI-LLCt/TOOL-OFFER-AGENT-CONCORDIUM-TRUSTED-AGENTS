@@ -1,5 +1,7 @@
 # Tool Offer Agent · Accountable agent commerce
 
+Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.
+
 When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery.
 
 **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect)** · [Portable accountability record](evidence/facilitator-863a/accountability.json) · [Judge walkthrough](START-HERE.md)

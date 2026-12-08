@@ -957,5 +957,18 @@
     "version": "1.5.0",
     "published_at": "2026-12-07T23:34:46.903332Z",
     "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0"
+  },
+  "x-funded-export-orders": {
+    "evidence": "https://tooloffer.kinganlogic.com/evidence/orders/plt/",
+    "record": "https://tooloffer.kinganlogic.com/evidence/orders/plt/orders.json",
+    "asset_order": [
+      "EURQ",
+      "VCHF"
+    ],
+    "amount_atomic_each": "1000000",
+    "decimals": 6,
+    "buyer_fee_microccd": "0",
+    "controlled": true,
+    "external_paid_settlement": "CLOSED"
   }
 }

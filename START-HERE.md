@@ -1,5 +1,7 @@
 # Judge walkthrough · One order from authority to acceptance
 
+Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.
+
 When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery. **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect).** The public inspector reads the evidence without a login or wallet.
 
 1. **Identify the parties.** The owner’s wallet identifies Max ROI LLC. Finalized account records identify Global FinReg Testnet on account #19470 and Global FinReg on Mainnet account #104920. The Testnet account owns Tool Offer #1206 and FAHCE #1207. The Mainnet account owns Tool Offer #5135 and FAHCE #5134. Each registered card matches its on-chain hash. [Identity evidence](evidence/facilitator-863a/registered-identities.json)

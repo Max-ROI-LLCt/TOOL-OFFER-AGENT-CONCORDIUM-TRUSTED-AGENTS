@@ -32,14 +32,14 @@
     "inspect_testnet_settlement_asset": "2c7e35a2d1f183f181644e800b9e1115df9543f6602f1655227e9c2386171ece"
   },
   "document_sha256": {
-    "manifest.json": "a2264f022eac264ddcd7f532fd85e6ee834a5f6d40529d6540a4e3e3754758bb",
-    "capabilities/machines": "f249e60278c9cf879f295709213966ab41164f17b00987b72cf09ac9146d522c",
-    ".well-known/mcp.json": "9af632f4bb693daee45f5d538feb3bd30cdd6f0a2f2d0c81a2acec941a1615b5",
-    ".well-known/api-catalog": "d63f15721abf5670cc4872a8ab26834449ca53b5d880780f6e99d19251bdfd5a",
-    "openapi.json": "6ab08d192489f19f6ec87f0d10d10e95b722df7672e2f9d89f0f56bee2279554",
-    "discovery-surfaces.json": "762e1e93ca1014f653b93ae435d48a1aba3dca14d16e6f507d8b8b380efc9f9a"
+    "manifest.json": "eb22fed29c85239a0d9af939c4a8a27a9f52b074614d1686f9356de4653557c0",
+    "capabilities/machines": "8e2329d27d7ec658d3478258d6fdb8b5202b15f6470edfee7bbf3e1d2e42eda2",
+    ".well-known/mcp.json": "a5c97c01ee74200fbd4f18359583effea721092aeaa71763984c79ceecb5968f",
+    ".well-known/api-catalog": "a5027d25db725c11de9ecc6476205833b707790a455b47e0bcbf4e29c1bdda62",
+    "openapi.json": "039d63d897549f554d72db9bebb84123bb1439433e9d0402f78e6432a5843faf",
+    "discovery-surfaces.json": "8deca5f3850d78953d965ac5d402877fdce1736c1105124fa4c019c566e64437"
   },
-  "a2a_card_sha256": "d8c5b360983919090b15ee2a708c93e146792b32b5a83e26a15c65f646c67357",
+  "a2a_card_sha256": "f57eec03c28a38cb30124b49ca008093a9b34e789c2411ee594733bb2009367b",
   "evidence_sha256": {
     "holder-receipt.json": "1fb2dc637ee6aa2b03bce95a17a0704edee46b3dca0591eb3b92b0c636b60ede",
     "a2a.json": "04b84e134780636b9d49dfb8d9298fb4d79fa3c936208ec02a9d6ab23f147375",
@@ -66,5 +66,12 @@
   "participant_exercise": {
     "judging": "evidence/external-participant/testnet-exercise.json",
     "sha256": "5a7b5e3f3c5bafffb83062f1a80eef5cf2556e24a209dd37ccf80caf399d0549"
+  },
+  "funded_export_orders": {
+    "page": "https://tooloffer.kinganlogic.com/evidence/orders/plt/",
+    "record": "https://tooloffer.kinganlogic.com/evidence/orders/plt/orders.json",
+    "judging": "evidence/funded-plt-orders/orders.json",
+    "sha256": "c2607ff3c95bbfc568b6ff2e57f5d226051e05e71a5902d5f32d70eab0ccd260",
+    "verifier_sha256": "317051f08c60abb17c301566e7204f4f2c376701761f98722ee45fb33d45bc8b"
   }
 }

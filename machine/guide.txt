@@ -225,3 +225,5 @@ Client ID Metadata Documents are not fetched or implemented. OAuth client-creden
 Start with /examples/ for the concise buyer demonstration or /examples/quickstart.json for compact JSON. /examples/fictional-seller.json remains the full multipart integrity fixture.
 
 [Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.
+
+Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.

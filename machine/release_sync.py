@@ -113,6 +113,10 @@ def sources(contract, head):
         'tools/list':(SITE+'/mcp',{'method':'tools/list','params':{}},None),
         'A2A method check':(SITE+'/a2a',{'method':'tools/list','params':{}},None),
     })
+    funded = contract['funded_export_orders']
+    for name, url in [('funded export record',funded['record']), ('funded export page',funded['page']),
+                      ('funded export verifier',funded['page']+'verify.mjs'), ('judging funded export',raw+funded['judging'])]:
+        urls[name]=(url,None,None)
     urls['participant exercise'] = (raw + contract['participant_exercise']['judging'], None, None)
     urls['optional age21 guide'] = (SITE+contract['age21']['guide'],None,None)
     entry = contract['accountability']
@@ -273,6 +277,27 @@ def compare(contract, bodies):
         for page in ('README.md', 'START-HERE.md'):
             equal('participant link in '+page, ('('+record['judging']+')').encode() in bodies['judging '+page], True)
     check('participant evidence', participant)
+    def funded_orders():
+        entry=contract['funded_export_orders']
+        body=bodies['funded export record']
+        equal('funded export record hash',sha256(body).hexdigest(),entry['sha256'])
+        equal('funded export mirror',body,bodies['judging funded export'])
+        equal('funded export verifier',sha256(bodies['funded export verifier']).hexdigest(),entry['verifier_sha256'])
+        orders=json.loads(body)['orders']
+        equal('funded export sequence',[o['quote']['asset'] for o in orders],['EURQ','VCHF'])
+        for o in orders:
+            summary=o['chain']['status']['outcome']['summary']
+            equal('funded export buyer debit',(o['receipt']['buyer_fee_microccd'],o['quote']['amount_atomic'],summary['cost']),('0','1000000','0'))
+            equal('funded export fee payer',summary['sponsor']['sponsor'],o['accounts']['fee_payer']['address'])
+            equal('funded export buyer acceptance',json.loads(o['acceptance']['message'])['decision'],'accepted')
+        for name in DOCUMENTS:
+            equal('funded order discovery '+name,doc(name)['x-funded-export-orders']['record'],entry['record'])
+        for name in ['Agentverse','initialize','/instructions.md','/llms.txt','863A verification','judging START-HERE.md','judging README.md']:
+            equal('funded order link '+name,entry['page'].encode() in bodies[name],True)
+        equal('funded order A2A guide',doc('/.well-known/agent-card.json')['documentationUrl'],entry['page'])
+        equal('funded order inspection page',b'verify.mjs' in bodies['funded export page'],True)
+    check('funded export evidence',funded_orders)
+
     check('judging evidence',judging)
     def commerce():
         record = contract['accountability']

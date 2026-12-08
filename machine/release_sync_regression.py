@@ -21,6 +21,8 @@ def exercise(contract,bodies):
         parent[path[-1]]=value
         return json.dumps(data).encode()
     cases=[
+        ('altered PLT buyer fee','funded export record',['orders',0,'receipt','buyer_fee_microccd'],'1','funded export buyer debit'),
+        ('lost PLT acceptance','funded export record',['orders',1,'acceptance','message'],'{"decision":"pending"}','funded export buyer acceptance'),
         ('incorrect paid participant claim','participant exercise',['merchant_review','external_purchase_completed'],True,'participant unpaid quote'),
         ('eligibility promoted to payment authority','participant exercise',['service_verified','payment_authorized'],True,'participant receipt boundary'),
         ('substituted accountability record','accountability record',['checkout'],'other','portable accountability record digest'),

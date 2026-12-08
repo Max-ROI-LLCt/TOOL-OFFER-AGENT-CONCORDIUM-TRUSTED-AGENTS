@@ -10,7 +10,136 @@
     "Draft, review and revise an offer within an isolated conversation.",
     "Explain the buyer offer and prepare listing guidance without publication.",
     "Assess retained offer readiness deterministically without inference or payment.",
-    "Export structured and human-readable records, with verified multipart retrieval when needed."
+    "Export structured and human-readable records, with verified multipart retrieval when needed.",
+    "Verify an optional, single-use Concordium Testnet holder predicate.",
+    "Resolve a Testnet counterparty through the official Concordium Agent Registry MCP and compare its badge and anchored card.",
+    "Inspect a PLT limit against the CCD offer and independently verify a historical Testnet token transfer."
   ],
-  "version": "1.4.9"
+  "version": "1.5.0",
+  "x-concordium-diagnose-guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md",
+  "x-commerce-status": {
+    "network": "concordium:testnet",
+    "completed_native_report_purchases": [
+      "CFF9",
+      "8DA4"
+    ],
+    "completed_facilitator_settled_report_purchase": "863A",
+    "evidence": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/tree/026c44bc5a402f70ea4a259087ce48e3c77621ca/evidence/facilitator-863a",
+    "customer_authority": "CONDITIONAL",
+    "authority_tool": "review_report_checkout",
+    "external_paid_settlement": "CLOSED",
+    "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md"
+  },
+  "x-commercial-evidence": {
+    "history": "https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json",
+    "inspector": "https://tooloffer.kinganlogic.com/evidence/orders/inspect",
+    "inspection_json": "https://tooloffer.kinganlogic.com/evidence/orders/inspect.json",
+    "registry": "https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json",
+    "schema": "https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.schema.json"
+  },
+  "x-customer-machine-client": {
+    "version": "1.0.0",
+    "guide": "https://tooloffer.kinganlogic.com/machine/customer-testnet.md",
+    "source_archive": "https://tooloffer.kinganlogic.com/machine/customer-testnet-v1.tgz",
+    "sha256": "549168f763fa8722a6cabe16122d6e41290aa6b0f4713901eaac945282b4c9a0",
+    "node": ">=24",
+    "concordium_web_sdk": "12.0.2",
+    "authority_tool": "review_report_checkout",
+    "customer_maximum_microccd": "1000000",
+    "customer_network_fee_microccd": "0",
+    "customer_evaluator_debit_microccd": "0",
+    "external_paid_settlement": "CLOSED",
+    "commands": [
+      "dry-run",
+      "enroll",
+      "review",
+      "authorize",
+      "status",
+      "recover",
+      "verify",
+      "verify-order"
+    ]
+  },
+  "x-offer-integrity": {
+    "version": 1,
+    "verification": "https://tooloffer.kinganlogic.com/evidence/offers/verify",
+    "verification_json": "https://tooloffer.kinganlogic.com/evidence/offers/verify.json",
+    "guide": "https://tooloffer.kinganlogic.com/evidence/offers/guide.md",
+    "commitment": "https://tooloffer.kinganlogic.com/evidence/offers/parcel-commitment.json",
+    "schema": "https://tooloffer.kinganlogic.com/evidence/offers/commitment.schema.json",
+    "export": "https://tooloffer.kinganlogic.com/evidence/offers/parcel-export.json",
+    "commitment_sha256": "7e0c8d3fc54e38085083bdf370a09827470310bf6633c97775449d8d448aa968",
+    "unsigned_testnet_intent": "https://tooloffer.kinganlogic.com/evidence/offers/anchor-intent.json",
+    "anchor_state": "finalized",
+    "finalized_transaction": "62564a4364ed5969e9ba2a8d71058d8f668241d66fa932f8778d2f88f5a09b90",
+    "finalized_registration": "https://tooloffer.kinganlogic.com/evidence/offers/anchor-finalized.json",
+    "live_anchor_verification": "https://tooloffer.kinganlogic.com/evidence/offers/anchor-live.json"
+  },
+  "x-customer-two-leg": {
+    "schema": "TOOL_OFFER_CUSTOMER_TWO_LEG_AUTHORITY_V2",
+    "client": "https://tooloffer.kinganlogic.com/machine/customer-testnet-v2.tgz",
+    "guide": "https://tooloffer.kinganlogic.com/machine/customer-two-leg.md",
+    "customer_maximum_microccd": "59000000",
+    "evaluator_principal_microccd": "52000000",
+    "maximum_evaluator_fee_microccd": "6000000",
+    "conditional_report_principal_microccd": "1000000",
+    "customer_report_fee_microccd": "0",
+    "external_paid_settlement": "CLOSED",
+    "modes": [
+      "customer_review_v2",
+      "customer_authorize_v2",
+      "customer_status_v2"
+    ]
+  },
+  "x-concordium-holder-identity": {
+    "service_document": "/machine/concordium-holder-identity.json",
+    "optional": true,
+    "network": "concordium:testnet",
+    "mcp_tool": "concordium_holder_identity"
+  },
+  "x-interface-release": {
+    "version": "1.5.0",
+    "hosted_drafting_contract": "1.4.9",
+    "evidence": "https://tooloffer.kinganlogic.com/evidence/protocols/",
+    "a2a": "https://tooloffer.kinganlogic.com/.well-known/agent-card.json",
+    "additional_tools": [
+      "concordium_holder_identity",
+      "verify_testnet_counterparty",
+      "inspect_testnet_settlement_asset"
+    ]
+  },
+  "tools": [
+    "start_session",
+    "send_message",
+    "get_status",
+    "assess_offer_readiness",
+    "export_offer",
+    "get_export_part",
+    "get_result",
+    "verify_seller_onboarding",
+    "review_testnet_report_decision",
+    "review_report_checkout",
+    "concordium_holder_identity",
+    "verify_testnet_counterparty",
+    "inspect_testnet_settlement_asset"
+  ],
+  "x-registry-publication": {
+    "name": "com.kinganlogic/tool-offer-agent",
+    "version": "1.5.0",
+    "published_at": "2026-12-07T23:34:46.903332Z",
+    "url": "https://registry.modelcontextprotocol.io/v0.1/servers/com.kinganlogic%2Ftool-offer-agent/versions/1.5.0"
+  },
+  "x-funded-export-orders": {
+    "evidence": "https://tooloffer.kinganlogic.com/evidence/orders/plt/",
+    "record": "https://tooloffer.kinganlogic.com/evidence/orders/plt/orders.json",
+    "asset_order": [
+      "EURQ",
+      "VCHF"
+    ],
+    "amount_atomic_each": "1000000",
+    "decimals": 6,
+    "buyer_fee_microccd": "0",
+    "controlled": true,
+    "external_paid_settlement": "CLOSED"
+  }
 }

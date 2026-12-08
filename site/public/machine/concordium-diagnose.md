@@ -1,0 +1,42 @@
+# Concordium Testnet report commerce
+
+
+[Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
+
+[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed.
+
+
+[No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
+
+In the controlled 863A purchase, Tool Offer #1206 bought independent Diagnose from FAHCE #1207. The Concordium x402 v2 exact facilitator settled the 1 CCD report transfer and paid its 6.724023 CCD network fee. One seller-signed delivery passed ten buyer checks. The demonstration buyer spent 58.686300 CCD against a 59 CCD maximum. Both signing accounts were under common private ownership. FAHCE independently reconciled the Testnet purchase. [Case, finalized payments and verifier](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/tree/026c44bc5a402f70ea4a259087ce48e3c77621ca/evidence/facilitator-863a)
+
+## Customer-specific authorization
+
+Customer-specific conditional authorization is live on Concordium Testnet. External paid settlement is closed. Discover `review_report_checkout` with `tools/list` at `POST https://tooloffer.kinganlogic.com/mcp`. Authenticated REST clients use `POST https://tooloffer.kinganlogic.com/api/machine/review_report_checkout`. Native ASI:One chat answers `report commerce`. [Machine access](https://tooloffer.kinganlogic.com/machine/) · [OpenAPI](https://tooloffer.kinganlogic.com/openapi.json)
+
+1. Use `customer_review` with a stable UUID v4 `request_id`, your registered canonical Testnet buyer address and signer `wallet` or `machine`. The server binds the order to your authenticated principal.
+2. Review the assigned order and exact 15-minute message. It covers at most 1 CCD for the report, zero buyer network fee, zero customer-funded Diagnose and no allowance. Sign the exact message using your own Concordium account.
+3. Submit `customer_authorize` with the order ID and account signature. Use `customer_status` with the original request ID, account and signer for recovery. Verified conditional authority leaves payment, dispatch and settlement disabled.
+
+## Funding and fulfillment
+
+Only the 863A order had owner consent for the demo buyer to fund both transfers. The native evaluator principal was 52 CCD, with a 5.686300 CCD buyer fee. The seller principal was 1 CCD, with a zero buyer fee. Tool Offer was FAHCE’s customer. The content checker supplied evidence to the buyer policy. Account authority and finalized settlement had separate proofs.
+
+External paid delivery still requires authorized merchant funding for Diagnose and order-bound execution and fulfillment. The browser wallet’s sponsor-first transaction interface is incompatible with the facilitator’s sender-first seller flow. The historical paid machine route supplies no standing customer authority.
+
+## Earlier Testnet purchases
+
+CFF9 and 8DA4 completed with native report payments. The earlier 4f47 checkout stopped after evaluator payment. [Purchase progression](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/tree/026c44bc5a402f70ea4a259087ce48e3c77621ca/evidence/facilitator-863a#how-the-system-reached-863a)
+
+## Historical Diagnose settlements
+
+
+On December 2 the seller recorded invoice `3c31fe11-03e8-468f-bec5-f7a775b640b3` as **PAID**. The owner-sponsored transfer finalized in block **51,574,856**. The buyer paid **52 CCD** and **zero network fee**. The sponsor paid **5.576501 CCD**. The signed computation receipt matched the original Diagnose input and returned **CLEAR_WITH_CEILING**, limited to a deterministic pilot heuristic. The payment observation and signed computation have separate verification records. [Finalized transfer](https://ccdexplorer.io/testnet/transaction/a16d59f7455ef0e4d96c5a18423f36885b6a05f84a6fb3b9cc049fd86487fa14) · [Public attestation and payment evidence](https://tooloffer.kinganlogic.com/evidence/concordium-testnet-diagnose-2026-12-02.json)
+
+On November 26 a separate facilitator-backed purchase paid 52 Testnet CCD on invoice `03b352b4-d915-4b45-91ac-1be894100b1a`. The facilitator paid 5.214944 CCD in fees. That transfer finalized in block 51,310,007. [November transfer](https://ccdexplorer.io/testnet/transaction/44b51cfb0aa49ca5ecdb751e19f092b970a5bd630301994b3b6c6dfbf0f61068) · [Historical purchase record](https://raw.githubusercontent.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/8865129172a16e2a296172418fcdc78588ecdc33/evidence/concordium-testnet-diagnose-2026-11-26.json)
+
+[Browse retained order evidence](/evidence/orders/) · [Order evidence index (JSON)](/evidence/orders/index.json). Each entry identifies a public invoice and links its buyer view and machine readout.
+
+Customer-funded two-leg Testnet review and recovery, up to 59 CCD. External paid execution is closed. https://tooloffer.kinganlogic.com/machine/customer-two-leg.md
+
+Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed. The existing inspect_testnet_settlement_asset tool and corresponding REST operation can check each finalized token transfer. Use the hash, sender, recipient, 1000000 atomic units and six decimals from https://tooloffer.kinganlogic.com/evidence/orders/plt/orders.json.
