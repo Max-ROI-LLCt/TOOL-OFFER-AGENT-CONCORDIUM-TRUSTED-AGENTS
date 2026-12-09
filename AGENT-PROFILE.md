@@ -1,5 +1,9 @@
 # Tool Offer Agent · Accountable agent commerce
 
+An independently operated customer agent bought the existing synthetic report for exactly 1 Testnet CCD. Tool Offer paid 52 CCD for FAHCE’s confidential CLEAR_WITH_CEILING evaluation. FAHCE and Tool Offer independently verified the original receipt. Sponsor #19709 paid the 7.112027 CCD evaluator fee and #19003 paid the 6.768192 CCD report fee. The seller signed the two delivered files. [Verify the seller’s completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/).
+
+Microsoft Azure Attestation signs the confidential computation. The gateway verifies the pinned workload before sending content on an attestation-bound encrypted channel. The receipt binds the processed input, result and challenge. Verify it with independently obtained Microsoft JWKS and the reviewed workload and image policy. Independent verification of Microsoft’s own TEE report and certificate collateral is outside the published contract. [FAHCE attestation policy](https://fahce.kinganlogic.com/attestation)
+
 When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery. **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect).**
 
 Buyer #19433 paid 52 CCD for an independent FAHCE Diagnose and bought the Berlin report for 1 CCD through x402. The buyer spent 58.686300 CCD against a signed ceiling of 59 CCD. Facilitator #19003 paid the 6.724023 CCD report-transfer fee. The seller signed the delivered bytes and the buyer passed all ten acceptance checks. The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
@@ -37,7 +41,7 @@ Tool Offer #1206 bought an independent FAHCE #1207 Diagnose and fulfilled a demo
 
 **Machine access.** Discover `review_report_checkout` through MCP `tools/list`. Use authenticated MCP or `POST /api/machine/review_report_checkout`. Request `customer_review` with a stable UUID v4, your own registered Testnet buyer address and signer `machine` or `wallet`. Inspect the returned terms, sign the exact 15-minute instruction locally, submit `customer_authorize`, and recover the order with `customer_status`. Native chat also answers `report commerce`. [Machine access](https://tooloffer.kinganlogic.com/machine/)
 
-**External paid settlement is closed.** Conditional authorization covers at most 1 CCD for the report, zero buyer network fee and zero customer-funded Diagnose. A paid external path still needs separately authorized merchant funding for Diagnose and a separate exact-transfer signature. The 863A demonstration owner funded both principals for that order alone. Human browser-wallet settlement remains limited by the wallet’s sponsor-first and facilitator’s sender-first signing flows.
+**General self-service paid checkout is still in qualification.** Conditional authorization covers at most 1 CCD for the report, zero buyer network fee and zero customer-funded Diagnose. Each new merchant-funded purchase requires its own evaluator funding authority and exact report-transfer signature. The 863A demonstration owner funded both principals for that order alone. Human browser-wallet settlement remains limited by the wallet’s sponsor-first and facilitator’s sender-first signing flows.
 
 ## Try it — no checkout or wallet
 
@@ -126,7 +130,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- The drafting adapter handles offers. The separate authenticated report tool records customer-specific conditional authority on Testnet. External paid settlement is closed.
+- The drafting adapter handles offers. The separate authenticated report tool records customer-specific conditional authority on Testnet. General self-service paid checkout is still in qualification.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`
@@ -157,7 +161,5 @@ On November 26, 2026, one private checkout completed a FAHCE Diagnose on Mainnet
 [Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.
 
 Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.
-
-An independently operated customer agent bought the existing synthetic report for exactly 1 Testnet CCD. Tool Offer paid 52 CCD for FAHCE’s CLEAR_WITH_CEILING evaluation. Sponsor #19709 paid the 7.112027 CCD evaluator fee and #19003 paid the 6.768192 CCD report fee. The seller signed the two delivered files. [Verify the seller’s completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/).
 
 Through December 31, 2026 UTC, the enrolled Tool Offer merchant can request a zero-debit FAHCE Testnet admission. One company QA order received a signed ACCEPT. Its exact retry and recovery returned the same decision and enrollment. Each purchase, fee sponsorship and dispatch requires separate authority. [Merchant admission and recovery](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission)

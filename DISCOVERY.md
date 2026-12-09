@@ -1,5 +1,9 @@
 # Discovery and synchronized release procedure
 
+An independently operated customer agent bought the existing synthetic report for exactly 1 Testnet CCD. Tool Offer paid 52 CCD for FAHCE’s confidential CLEAR_WITH_CEILING evaluation. FAHCE and Tool Offer independently verified the original receipt. Sponsor #19709 paid the 7.112027 CCD evaluator fee and #19003 paid the 6.768192 CCD report fee. The seller signed the two delivered files. [Verify the seller’s completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/).
+
+Microsoft Azure Attestation signs the confidential computation. The gateway verifies the pinned workload before sending content on an attestation-bound encrypted channel. The receipt binds the processed input, result and challenge. Verify it with independently obtained Microsoft JWKS and the reviewed workload and image policy. Independent verification of Microsoft’s own TEE report and certificate collateral is outside the published contract. [FAHCE attestation policy](https://fahce.kinganlogic.com/attestation)
+
 [Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Source and payment commitments, fulfillment and related history](https://tooloffer.kinganlogic.com/evidence/orders/accountability.json)
 
 **December 7 Testnet machine interface 1.5.0.** A real customer proved a credential predicate in Concordium Wallet. Judges can inspect the sanitized receipt, repeat the official Registry MCP checks, verify an A2A response from the original agent, and inspect a finalized third-party USDT transfer. [Demonstration and reproduction](evidence/testnet-protocols/README.md) · [Live evidence](https://tooloffer.kinganlogic.com/evidence/protocols/)
@@ -24,7 +28,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- The drafting tools prepare and export offers. Authenticated report operations review terms, record customer-local signed conditional instructions and recover status. Payment signatures, settlement and FAHCE dispatch require their separate authority. External paid settlement is closed.
+- The drafting tools prepare and export offers. Authenticated report operations review terms, record customer-local signed conditional instructions and recover status. Payment signatures, settlement and FAHCE dispatch require their separate authority. General self-service paid checkout is still in qualification.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`
@@ -142,7 +146,5 @@ extra-letter spelling in the initial request was a typo. DNS remains unchanged.
 [Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.
 
 Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.
-
-An independently operated customer agent bought the existing synthetic report for exactly 1 Testnet CCD. Tool Offer paid 52 CCD for FAHCE’s CLEAR_WITH_CEILING evaluation. Sponsor #19709 paid the 7.112027 CCD evaluator fee and #19003 paid the 6.768192 CCD report fee. The seller signed the two delivered files. [Verify the seller’s completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/).
 
 Through December 31, 2026 UTC, the enrolled Tool Offer merchant can request a zero-debit FAHCE Testnet admission. One company QA order received a signed ACCEPT. Its exact retry and recovery returned the same decision and enrollment. Each purchase, fee sponsorship and dispatch requires separate authority. [Merchant admission and recovery](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission)

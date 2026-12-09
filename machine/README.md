@@ -1,11 +1,15 @@
 # Tool Offer machine entrance: operator workflow
 
+On December 8, Tool Offer funded a 52 CCD confidential evaluation on Concordium Testnet. FAHCE and Tool Offer each verified the original CLEAR_WITH_CEILING receipt. The enrolled participant’s separate 1 CCD report payment finalized and the seller signed the delivery. [Seller-signed completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/)
+
+Microsoft Azure Attestation signs the confidential computation. The gateway verifies the pinned workload before sending content on an attestation-bound encrypted channel. The receipt binds the processed input, result and challenge. Verify it with independently obtained Microsoft JWKS and the reviewed workload and image policy. Independent verification of Microsoft’s own TEE report and certificate collateral is outside the published contract. [FAHCE attestation policy](https://fahce.kinganlogic.com/attestation)
+
 
 [Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
 
-[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed. [Qualification and commercial dependencies](../docs/CUSTOMER-COMMERCE.md)
+[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. General self-service paid checkout is still in qualification. [Qualification and commercial dependencies](../docs/CUSTOMER-COMMERCE.md)
 
-[Review a customer-funded Testnet order](https://tooloffer.kinganlogic.com/machine/customer-two-leg.md). The V2 client binds up to 58 CCD for the native FAHCE leg and 1 CCD for the conditional facilitator-sponsored report. External paid execution is closed.
+[Review a customer-funded Testnet order](https://tooloffer.kinganlogic.com/machine/customer-two-leg.md). The V2 client binds up to 58 CCD for the native FAHCE leg and 1 CCD for the conditional facilitator-sponsored report. This customer-funded review interface grants no payment or dispatch authority.
 
 
 [No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
@@ -34,7 +38,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- The drafting tools prepare and export offers. Authenticated report operations review terms, record customer-local signed conditional instructions and recover status. Payment signatures, settlement and FAHCE dispatch require their separate authority. External paid settlement is closed.
+- The drafting tools prepare and export offers. Authenticated report operations review terms, record customer-local signed conditional instructions and recover status. Payment signatures, settlement and FAHCE dispatch require their separate authority. General self-service paid checkout is still in qualification.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`

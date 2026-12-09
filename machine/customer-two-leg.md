@@ -1,6 +1,10 @@
 # Customer-funded Testnet report review
 
-A machine can inspect two obligations, approve their exact scope with its own Concordium AccountSigner, and recover the same checkout. External paid execution is closed. The service returns the original seller 402, order, source-use record and exact canonical customer instruction. The V1 client continues to authorize only the conditional 1 CCD report.
+On December 8, Tool Offer funded a 52 CCD confidential evaluation on Concordium Testnet. FAHCE and Tool Offer each verified the original CLEAR_WITH_CEILING receipt. The enrolled participant’s separate 1 CCD report payment finalized and the seller signed the delivery. [Seller-signed completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/)
+
+Microsoft Azure Attestation signs the confidential computation. The gateway verifies the pinned workload before sending content on an attestation-bound encrypted channel. The receipt binds the processed input, result and challenge. Verify it with independently obtained Microsoft JWKS and the reviewed workload and image policy. Independent verification of Microsoft’s own TEE report and certificate collateral is outside the published contract. [FAHCE attestation policy](https://fahce.kinganlogic.com/attestation)
+
+A machine can inspect two obligations, approve their exact scope with its own Concordium AccountSigner, and recover the same checkout. This customer-funded review interface grants no payment or dispatch authority. The service returns the original seller 402, order, source-use record and exact canonical customer instruction. The V1 client continues to authorize only the conditional 1 CCD report.
 
 The customer funds Tool Offer’s 52 CCD independent FAHCE Diagnose evaluation, with up to 6 CCD for the native transfer fee. The separate conditional Tool Offer report costs 1 CCD, with its network fee charged to facilitator #19003. Maximum aggregate customer debit is 59 CCD. A finalized evaluator transfer and fee remain spent if an adverse or expired receipt prevents report settlement. There is no automatic refund. The two principals have separate invoice and report bindings.
 
