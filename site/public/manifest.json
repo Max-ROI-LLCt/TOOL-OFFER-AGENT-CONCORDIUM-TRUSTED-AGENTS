@@ -600,7 +600,7 @@
     },
     {
       "name": "review_report_checkout",
-      "description": "Review or recover a Testnet report checkout. Existing customer orders use their registered buyer, signer and stable request_id with customer_review, customer_authorize or customer_status and the matching v2 modes. The enrolled merchant uses delegated_prepare with order_id and review to obtain the exact per-order caller proof and wallet messages. Retrieve a saved draft with order_id alone. After the merchant and holder sign, delegated_admission records the nonspending decision. Use delegated_recover with order_id and request_sha256 for the signed history, or delegated_use to check current authority. Standing admission authorizes zero debit and zero dispatch. Existing paid orders retain their own quoted limits, sponsor requirements and recovery paths.",
+      "description": "Review or recover a Testnet report checkout. Existing customer orders use their registered buyer, signer and stable request_id with customer_review, customer_authorize or customer_status and the matching v2 modes. The enrolled merchant uses delegated_prepare with order_id and review to obtain the exact per-order caller proof and wallet messages. Retrieve a saved draft with order_id alone. After the merchant and holder sign, delegated_admission records the nonspending decision. Use delegated_recover with order_id and request_sha256 for the signed history, or delegated_use to check current authority. For ordinary nonspending merchant review, use ordinary_prepare with request_id and review. It returns the stable order and both wallet messages. Submit the signed packet with ordinary_submit, request_id and order_id. Recover progress through customer_status. For an enrolled prepared order, read its current grant with ordinary_grant_status, request_id and order_id. Deliver a separately signed payer or release-owner record with ordinary_deliver_record, request_id, order_id, context_sha256, grant_sha256, action and record. Delivery is journaled before forwarding. A QUEUED or IN_FLIGHT response includes record_sha256. Read its delivery state with ordinary_grant_status, request_id, order_id, action and record_sha256. Omit action and record_sha256 to read the live grant. Standing admission authorizes zero debit and zero dispatch. Existing paid orders retain their own quoted limits, sponsor requirements and recovery paths.",
       "inputSchema": {
         "type": "object",
         "additionalProperties": false,
@@ -611,6 +611,10 @@
           "mode": {
             "type": "string",
             "enum": [
+              "ordinary_grant_status",
+              "ordinary_deliver_record",
+              "ordinary_prepare",
+              "ordinary_submit",
               "customer_review",
               "customer_authorize",
               "customer_status",
@@ -630,6 +634,31 @@
               "delegated_recover",
               "delegated_use"
             ]
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "payer-proof",
+              "owner-accept",
+              "payer-revoke",
+              "owner-revoke"
+            ]
+          },
+          "record_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "context_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "grant_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "record": {
+            "type": "object",
+            "description": "Independently signed nontransactional payer or release-owner record for this grant."
           },
           "review": {
             "type": "object",
@@ -1029,5 +1058,14 @@
     "dispatch_authorized": false,
     "expires_at_utc": "2027-01-01T00:00:00Z",
     "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission"
+  },
+  "x-fahce-receipt-verification": {
+    "policy": "https://fahce.kinganlogic.com/attestation",
+    "receipt_instructions": "https://tooloffer.kinganlogic.com/machine/fahce-receipts.md",
+    "machine_contract": "https://tooloffer.kinganlogic.com/machine/fahce-verification.json",
+    "authority": "Microsoft Azure Attestation",
+    "signer_keys": "independently acquired Microsoft JWKS",
+    "fail_closed": true,
+    "completed_purchase": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/"
   }
 }

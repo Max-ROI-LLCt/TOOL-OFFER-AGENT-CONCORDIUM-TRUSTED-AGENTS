@@ -1,0 +1,47 @@
+{
+  "schema": "tool-offer.fahce-receipt-verification.v1",
+  "published_policy": "https://fahce.kinganlogic.com/attestation",
+  "instructions": "https://tooloffer.kinganlogic.com/machine/fahce-receipts.md",
+  "completed_testnet_purchase": {
+    "evidence": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/",
+    "evaluation_microccd": "52000000",
+    "customer_report_debit_microccd": "1000000",
+    "seller_account_index": 19470,
+    "receipt_recovered": true,
+    "signed_delivery_recovered": true
+  },
+  "attestation_authority": "Microsoft Azure Attestation",
+  "acquire_signer_keys": "Independently from the Microsoft attestation HTTPS endpoint or a caller-managed retained Microsoft JWKS",
+  "workload_policy": "Pin the reviewed workload policy, image and engine for the intended enrolled release",
+  "computation_bindings": [
+    "processed input",
+    "result or profile-defined response projection",
+    "fresh challenge"
+  ],
+  "mismatch_or_missing_required_evidence": "fail_closed",
+  "retain_for_independent_request_comparison": [
+    "original challenge",
+    "original request"
+  ],
+  "formats": {
+    "full_result": {
+      "verifier": "https://fahce.kinganlogic.com/attestation/verify-fahce-receipt.mjs",
+      "trust_discovery": "https://fahce.kinganlogic.com/api/v1/attestation/trust",
+      "historical_verification": "original issuance"
+    },
+    "tool_offer_rc2_projection": {
+      "profile_id": "TOOL_OFFER_FAHCE_RC2_PROJECTED_RESPONSE_V1",
+      "profile_role": "Select the enrolled profile for that release",
+      "response_schema": "FAHCE_MACHINE_RESPONSE_V1",
+      "response_hash_scheme": "SHA256_SORTED_JSON_RESPONSE_WITHOUT_ATTESTATION_V3",
+      "public_verifier_source": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/b2e781038f68a5d454de0bb8d12945185cfd67a4/bridge/checkout/attestation-verifier.mjs",
+      "public_verifier_sha256": "18490f66db1611d4622110478f4695a54b281e75728254dac910a77217f72648",
+      "original_request_comparison": "profile-bound merchant adapter and original serialized request",
+      "original_caller_challenge_verified": false,
+      "full_result_preimage_verified": false
+    }
+  },
+  "provider_service_tee_collateral": "outside_published_verifier_scope",
+  "settlement_and_spending_authority": "separate",
+  "fresh_execution_on_recovery": false
+}

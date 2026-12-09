@@ -1,5 +1,5 @@
 {
-  "description": "By Kingan Logic: free, source-attributed API/MCP offer drafting, revision, readiness and export. Separate buyer-authorized FAHCE evaluation. Machine-readable profile: https://tooloffer.kinganlogic.com/manifest.json",
+  "description": "By Kingan Logic. Free API/MCP offer drafting. Concordium Testnet #1206. Independently verified FAHCE computation, a 1 CCD report purchase and signed delivery. External paid settlement is closed. https://tooloffer.kinganlogic.com/manifest.json",
   "starter_prompts": [
     "Help me turn my API documentation into a commercial offer draft.",
     "I have an MCP tool. What information do you need to prepare its listing?",

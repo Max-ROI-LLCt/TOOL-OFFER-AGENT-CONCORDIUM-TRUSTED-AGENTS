@@ -169,5 +169,14 @@
     "dispatch_authorized": false,
     "expires_at_utc": "2027-01-01T00:00:00Z",
     "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission"
+  },
+  "x-fahce-receipt-verification": {
+    "policy": "https://fahce.kinganlogic.com/attestation",
+    "receipt_instructions": "https://tooloffer.kinganlogic.com/machine/fahce-receipts.md",
+    "machine_contract": "https://tooloffer.kinganlogic.com/machine/fahce-verification.json",
+    "authority": "Microsoft Azure Attestation",
+    "signer_keys": "independently acquired Microsoft JWKS",
+    "fail_closed": true,
+    "completed_purchase": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/"
   }
 }

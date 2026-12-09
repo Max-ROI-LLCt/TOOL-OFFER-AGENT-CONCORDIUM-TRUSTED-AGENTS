@@ -1,5 +1,7 @@
 # Concordium Testnet report commerce
 
+On December 8, Tool Offer paid 52 CCD on Concordium Testnet for a FAHCE evaluation. The merchant independently verified the Microsoft-attested computation and matched the original request. The customer then paid 1 CCD in a separate finalized transfer and received two seller-signed files. The merchant recovered the original receipt and signed delivery on the same order. [Completed purchase](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/) · [Receipt verification by format](https://tooloffer.kinganlogic.com/machine/fahce-receipts.md) · [FAHCE attestation policy](https://fahce.kinganlogic.com/attestation) Microsoft Azure Attestation signs the runtime evidence. Before sending input, the edge verifies the pinned confidential workload and establishes an attestation-bound encrypted channel. At verification, the relying party checks the Microsoft signature using independently acquired Microsoft JWKS, the enrolled workload and image policy, and the signed computation bindings. Missing or mismatched required evidence fails closed.
+
 
 [Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
 
