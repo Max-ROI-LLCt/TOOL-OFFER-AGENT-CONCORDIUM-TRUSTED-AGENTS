@@ -71,6 +71,15 @@ def exercise(contract,bodies,unavailable=None):
     else:
         missing_control('checkout missing ordinary_paid_history')
         missing_control('checkout missing fee-permit')
+    if 'Glama connector' in bodies:
+        labels = sorted(contract['tool_sha256']) + ['undeclared_tool']
+        changed = ('<main>' + ''.join('<h3>' + name + '</h3>' for name in labels) + '</main>').encode()
+        rejected('unexpected connector tool label', 'Glama connector', changed, 'Glama connector catalog')
+        prose = ('<main><p>Documentation mentions ' + ', '.join(labels[:-1]) + '.</p></main>').encode()
+        rejected('connector tool names only in prose', 'Glama connector', prose, 'Glama connector catalog')
+    else:
+        missing_control('unexpected connector tool label')
+        missing_control('connector tool names only in prose')
     rejected('missing connector catalog', 'Glama connector', b'<main></main>', 'Glama connector catalog')
     if 'Glama schema' in bodies:
         extra = ('<a href="' + contract['glama']['listing'] + '/tools/undeclared_tool">undeclared_tool</a></main>').encode()

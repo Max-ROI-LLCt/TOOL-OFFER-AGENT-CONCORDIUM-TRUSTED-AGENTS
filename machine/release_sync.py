@@ -142,6 +142,39 @@ def sources(contract, head):
         urls['judging '+path]=(raw+path,None,None)
     return urls
 
+class ConnectorPage(DirectoryPage):
+    """Identify repeated tool labels, without treating mentions in descriptive prose as listings."""
+
+    def __init__(self, raw, url):
+        self.context = []
+        self.labels = {}
+        super().__init__(raw, url)
+
+    def handle_starttag(self, tag, attrs):
+        super().handle_starttag(tag, attrs)
+        if tag not in ('area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'):
+            self.context.append((tag, dict(attrs).get('class', '')))
+
+    def handle_endtag(self, tag):
+        super().handle_endtag(tag)
+        for index in range(len(self.context) - 1, -1, -1):
+            if self.context[index][0] == tag:
+                del self.context[index:]
+                break
+
+    def handle_data(self, data):
+        super().handle_data(data)
+        label = data.strip()
+        if self.in_main and not self.hidden and self.context and re.fullmatch(r'[a-z][a-z0-9_.-]{0,127}', label):
+            self.labels.setdefault(self.context[-1], set()).add(label)
+
+    def listed_names(self, expected):
+        names = set()
+        for labels in self.labels.values():
+            if len(labels & expected) >= 2:
+                names.update(labels)
+        return names
+
 def glama_catalogs(contract, bodies):
     """Describe the two directory observations independently, including unavailable pages."""
     directory = contract['glama']
@@ -152,14 +185,12 @@ def glama_catalogs(contract, bodies):
         if key not in bodies:
             result[key] = {'status': 'unavailable'}
             continue
-        page = DirectoryPage(bodies[key], url)
+        page = ConnectorPage(bodies[key], url) if key == 'Glama connector' else DirectoryPage(bodies[key], url)
         prefixes = (directory['listing'] + '/tools/', directory['connector'] + '/tools/')
         names = {link[len(prefix):].split('?')[0].strip('/') for link in page.links
                  for prefix in prefixes if link.startswith(prefix)}
         if key == 'Glama connector':
-            # Connector pages can render tool names as plain text rather than linked repository rows.
-            tokens = set(re.findall(r'(?<![A-Za-z0-9_])[a-z][a-z0-9]*(?:_[a-z0-9]+)+(?![A-Za-z0-9_])', ' '.join(page.words)))
-            names.update(tokens & expected)
+            names.update(page.listed_names(expected))
         missing, extra = sorted(expected - names), sorted(names - expected)
         status = 'complete' if not missing and not extra else 'different'
         if key == 'Glama schema' and not extra and missing == directory['repository_index_lag_at_review']:

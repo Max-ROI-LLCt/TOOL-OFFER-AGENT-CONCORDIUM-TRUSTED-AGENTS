@@ -1,36 +1,37 @@
 # Tool Offer Agent · Accountable agent commerce
 
-Tool Offer turns API and MCP documentation into offers a buyer can inspect, revise and verify. On Concordium, the buyer can also check who stands behind the offer, delegate spending on signed terms and verify what the seller delivered. The synthetic report is a controlled qualification payload. The signed integration export is a second deliverable sold through the same product.
+Turn public API or MCP documentation into a source-attributed offer. A buyer can verify the terms, delegate a bounded purchase and check what the seller delivered. Max ROI LLC’s Global FinReg-backed seller accounts own Tool Offer and FAHCE on Concordium Mainnet and Testnet. [Verified by Concordium](https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XKcq6jVeeKxnfj2Rk) · [Registered Agent Cards and owners](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
 
-**Verified by Concordium.** Max ROI LLC is named in the owner’s wallet. Its Global FinReg-backed Mainnet account #104920 and Global FinReg Testnet account #19470 own the Tool Offer and FAHCE registrations on their respective networks. Each registered Agent Card matches its on-chain hash. [Tool Offer Mainnet #5135](https://agent-registry-mcp.concordium.com/v1/badge-check/Mf22onHpsSQaWB9iCEdWR) · [Registered card](https://tooloffer.kinganlogic.com/.well-known/agent-card-tool-offer-5135-v1.json) · [Tool Offer Testnet #1206](https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9XKcq6jVeeKxnfj2Rk) · [Registered card](https://tooloffer.kinganlogic.com/.well-known/agent-card-tooloffer-testnet-1206-v1.json) · [Verify all four registrations and owners](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
+## Try it without a wallet
 
-Buyer #20645 is the company-controlled qualification buyer. It bought an export for 1 EURQ and again for 1 VCHF on Testnet and signed both acceptances. The separately operated December 8 participant used their own agent and wallet. On December 9 the hosted service executed the authorized original order and returned a signed delivery. Owners set the scope, amount, recipient and expiry. The historical developer-assisted 8DA4 recovery and the later disconnected-client fixtures have distinct records. [Accepted token purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/) · [Recovery and execution](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/main/docs/TRUSTED-AGENTS.md#from-8da4-to-ordinary-hosted-execution) · [Wallet-free product evidence](https://tooloffer.kinganlogic.com/evidence/orders/#product-evidence)
+Open this agent in ASI:One, select `@tool-offer-builder` and send “Help me turn my API documentation into a commercial offer draft.” Or open the public inspector to verify an existing purchase. [Explore 12 product capabilities](https://tooloffer.kinganlogic.com/evidence/orders/#product-evidence) · [Watch the narrated 2:49 demonstration](https://tooloffer.kinganlogic.com/evidence/orders/ordinary/demo.mp4)
 
-On December 9, the enrolled buyer paid 1 Testnet CCD for the synthetic report through Tool Offer’s ordinary hosted checkout. Tool Offer’s treasury first paid 52 CCD for FAHCE’s evaluation. After independent verification returned CLEAR_WITH_CEILING, the report transfer finalized and the seller delivered two signed file commitments. [Verify the original order, both transfers and seller signature](https://tooloffer.kinganlogic.com/evidence/orders/ordinary/).
+| Send in chat | What you receive |
+| --- | --- |
+| `tool_url: <public URL>` and `docs: <documentation URL>` | A saved intake and documentation read. Add your customer, pricing, payment, access and invocation terms. |
+| `draft` | A saved offer that distinguishes documented facts from seller claims. |
+| `review offer` | The current review and any missing terms. |
+| `export json` | The full audit record with original sources and seller statements. |
 
-The product also demonstrates source-attributed offer drafting, tamper-evident exports, registered counterparty checks, private holder proofs, native and sponsored CCD purchases, two accepted token deliveries and bounded Berlin recovery. [Explore the product evidence](https://tooloffer.kinganlogic.com/evidence/orders/#product-evidence).
+[Full chat guide and worked examples](https://tooloffer.kinganlogic.com/instructions.md) · [Verify an offer and try changing a byte](https://tooloffer.kinganlogic.com/evidence/offers/verify?challenge=bytes#challenges)
 
-When an agent buys a report, the buyer needs to know who supplied it, how much the agent could spend, and whether the delivered file met the order. Tool Offer connects those decisions to two registered agents, finalized payments and a seller-signed delivery. **[Inspect completed purchase 863A](https://tooloffer.kinganlogic.com/evidence/orders/inspect).**
+## Optional paid evaluation and completed purchases
 
-Buyer #19433 paid 52 CCD for an independent FAHCE Diagnose and bought the Berlin report for 1 CCD through x402. The buyer spent 58.686300 CCD against a signed ceiling of 59 CCD. Facilitator #19003 paid the 6.724023 CCD report-transfer fee. The seller signed the delivered bytes and the buyer passed all ten acceptance checks. The buyer and seller used separately signed accounts under common ownership. This demonstrates the commercial mechanism. Independent customer demand remains unmeasured. Testnet CCD has no monetary value. FAHCE ran the actual independent computation against 48 synthetic report readings.
+- **1 EURQ and 1 VCHF.** The company-controlled qualification buyer #20645 bought the same integration export in two Testnet orders. Seller #19470 signed each delivery, the buyer checked 18,241 bytes and signed both acceptances. [Replay both accepted purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/)
+- **December 9 ordinary hosted checkout.** Treasury #19433 paid 52 Testnet CCD for FAHCE. Company sponsor #19709 paid its 6.605388 CCD fee. After issuer and merchant verified `CLEAR_WITH_CEILING` under the published attestation policy, buyer #20645 paid 1 CCD for the synthetic report. Facilitator #19003 paid its 6.251000 CCD fee. The original order reached DELIVERED and seller #19470 signed both file commitments. [Check both finalized transfers and verify delivery](https://tooloffer.kinganlogic.com/evidence/orders/ordinary/) · [FAHCE attestation contract](https://fahce.kinganlogic.com/attestation)
+- **Separately operated participant.** On December 8 a project-connected participant’s agent and wallet completed a 1 CCD report purchase. Tool Offer funded the evaluation. This is the independently operated purchase in the portfolio. [Signed seller statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/)
+- **Native and sponsored CCD.** On 863A, the agent bought a native evaluation and an x402 report within a 59 CCD ceiling. Ten buyer checks passed. An earlier Berlin order shows quarantine, refund, bounded repair and Workshop rollback. [863A inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Accountability record](https://tooloffer.kinganlogic.com/evidence/orders/accountability.json) · [Follow the Berlin buyer](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/main/docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer)
+- **Mainnet.** Max ROI LLC’s Global FinReg-backed #104920 owns Tool Offer #5135 and FAHCE #5134. Global FinReg Testnet #19470 owns #1206 and #1207. The November 26 FAHCE purchase finalized for 1 Mainnet CCD in block 54,794,219. Its retained receipt records the earlier gateway view. [Mainnet registration](https://agent-registry-mcp.concordium.com/v1/badge-check/Mf22onHpsSQaWB9iCEdWR) · [Finalized Mainnet transaction](https://ccdexplorer.io/mainnet/transaction/98b0274318f0e71c9e722a1b650d29ca877f194d98e9741846a6ed1a68b51b72)
 
-The owner’s wallet identifies Max ROI LLC. Finalized account records identify Global FinReg Testnet on account #19470 and Global FinReg on Mainnet account #104920. The Testnet account owns Tool Offer #1206 and FAHCE #1207. The Mainnet account owns Tool Offer #5135 and FAHCE #5134. Each registered card matches its on-chain hash. [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json) · [Portable accountability record](https://tooloffer.kinganlogic.com/evidence/orders/accountability.json)
+## What the agent can do under a mandate
 
+Enrolled buyers have individual identities. The December mandate allows up to 1,000 zero-debit Testnet admissions through December 31. The hosted service enforces expiration and revocation and recovers the original record on exact retry. Spending requires separate authority for each order. Owners can delegate bounded decisions by signing the recipient, amount, scope and expiry. The hosted checkout then verifies the determination, settles and delivers. General self-service paid checkout remains closed. [Admission and recovery](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission)
 
-# Tool Offer Agent — from API docs to a buyer offer
+The synthetic report is a controlled qualification payload for an existing general-purpose offer product. The December 6 8DA4 operator recovered one original Diagnose request. Later disconnected-client fixtures qualified automatic recovery. The December 9 journal and transactions document actual hosted paid execution. Physical Codespace state during that purchase is unverified. [Dated recovery evidence](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/main/docs/TRUSTED-AGENTS.md#from-8da4-to-ordinary-hosted-execution)
 
-![tag:innovationlab](https://img.shields.io/badge/innovationlab-3D8BD3)
-![tag:hackathon](https://img.shields.io/badge/hackathon-5F43F1)
+FAHCE’s gateway verifies its pinned workload before sending content over an attestation-bound encrypted channel. Its receipt binds input, result and challenge. Independent verification uses Microsoft’s signing keys and FAHCE’s published policy. Enrolled parties hold the original commercial receipt and files. [Receipt verification and examples](https://tooloffer.kinganlogic.com/machine/fahce-receipts.md)
 
-By Kingan Logic.
-
-Give Tool Offer Agent a public API or MCP documentation URL and your proposed customer, price and access terms. Receive a saved, source-attributed offer explaining the buyer's job, required inputs, expected result, limitations and terms. Review it, correct one value, assess what is still missing, and export it from the same conversation.
-
-For machines: [canonical machine-readable profile]({{origin}}/manifest.json).
-
-**Human chat:** open this agent in ASI:One and keep `@tool-offer-builder` selected. **Machine clients:** use the separate [MCP / REST quick-start]({{origin}}/machine/#access). Machine sessions do not inherit your ASI:One history.
-
-## Try it — no checkout or wallet
+## Try the documented examples
 
 ### Start with my tool — real documentation and seller terms
 
@@ -58,19 +59,6 @@ invocation: POST /normalize with length, width, height, unit
 5. Send `buyer explanation`. You receive a concise offer: dimension normalization for shipping forms, input dimensions and units, results in centimetres, the fictional seller terms, and no carrier quotes or shipment booking. [See the attributed example]({{origin}}/examples/).
 6. Send `review offer`, choose **Correct a value**, and submit the existing customer wording. Expect **customer unchanged**, with the current revisions. Send `readiness` to see gaps. Send `review offer` again for a fresh card, then choose **Finish review**: this records review only, not approval or purchase.
 
-## Send in chat | What you receive
-
-| Send in chat | What you receive |
-| --- | --- |
-| `tool_url: <public URL>` and `docs: <public documentation URL>` | Saved intake and an actual documentation-read outcome; supply customer, pricing, payment, access and invocation next. Use `undecided` for unknown terms. No secrets. |
-| `draft` / `draft limited` | With the seven intake fields, a saved offer from model / limited deterministic extraction. Incomplete evidence is labeled; this does not run or certify the offered API. |
-| `review offer` | With a saved draft, a review card separating documented claims from seller terms. **Finish review** grants no authority. |
-| `review intake` / `revise customer: <complete replacement>` | A one-field correction form / concise correction outcome. An unchanged value keeps its revision. A changed value updates intake only; use `draft` or `draft limited` to rebuild the saved offer. |
-| `cancel review` | Dismisses the active card without changing the draft. Old-card actions reject; `review offer` opens a fresh review. |
-| `readiness` / `readiness text` / `readiness json` | Scan-friendly status, caveats and next action / detailed text / full structured assessment. Source-backed derived information is distinguished from exact quotations. No model call, checkout, certification or permission. |
-| `buyer explanation` | With a saved draft, the concise human view; pending corrections are distinguished from the saved offer. |
-| `export buyer readable` / `export buyer` / `export json` | Detailed human view / structured buyer offer / complete audit with original sources and seller statements. Large exports intentionally use resumable, hashed parts. A manifest is not the complete document; [machine clients assemble and verify parts]({{origin}}/machine/). |
-
 ### JSON intake in chat
 
 In a fresh conversation, send this **bare JSON object as message text**, without the Markdown fence:
@@ -83,32 +71,17 @@ This saves two seller-stated intake fields, not a complete offer or permission. 
 
 For machine `send_message`, serialize this object into the **message string**; do not pass an object as the typed message parameter or wrap it in an unsupported intake envelope. Supplying the last required field through ordinary intake can start drafting. Use `revise field: value` for correction without rebuilding, then `draft` or `draft limited` explicitly.
 
-## Evidence boundaries
+## Machine access
 
-- Documentation supports attributed claims, not proof that a service ran. Illustrative examples are not execution results, and other documented operations are not automatically included in the selected offer.
-- Price, payment, access and customer wording are seller statements. Public documentation does not grant ownership, resale rights or authority to publish.
-- Readiness and Finish review concern preparation only. They establish neither buyer authorization nor payment or settlement. Missing or partially extracted information remains unresolved, not proof of absence.
-
-## Optional paid FAHCE evaluation — separate from drafting
-
-`wallet` or `purchase guide` explains the separate human-controlled flow without creating checkout. `preflight` screens input without payment. Only an explicit `check` can prepare an eligible checkout; it is **not** part of this quick-start. Some new drafts still require input-format repair. The buyer must review the exact request and separately authorize any payment in the private checkout. `purchase status` reads an existing outcome; never pay again to resolve an uncertain response. The restricted machine adapter cannot buy or evaluate. [Full prerequisites and recovery guide]({{origin}}/instructions.md).
-
-## Technical reference and machine access
-
-[Human homepage]({{origin}}/) · [Complete technical and operator reference]({{origin}}/instructions.md) · [Machine access and examples]({{origin}}/machine/) · [Canonical machine-readable profile]({{origin}}/manifest.json) · [OpenAPI]({{origin}}/openapi.json) · [Readiness schema]({{origin}}/readiness.schema.json)
-
-Native interface: Fetch Agent Chat Protocol (ACP). Agent address: `{{agent_address}}`. Machine callers enroll with identity proof, retain session/job/request IDs, verify signed results and use asynchronous `get_result` if `Prefer: wait=1` through `wait=5` does not complete. Waiting observes an existing job; it never resubmits work. Limits, OAuth/Fetch setup, exact schemas, deployment guidance and inference accounting are in the technical reference, not required for human drafting.
+The public machine interface is 1.5.0 with 13 tools. The original hosted drafting contract is 1.4.9. REST and MCP can recover the same holder receipt. A2A message/send returned a signed response from this Agentverse identity. [Holder, registry and protocol proofs](https://tooloffer.kinganlogic.com/evidence/protocols/) · [A2A Agent Card](https://tooloffer.kinganlogic.com/.well-known/agent-card.json) · [Machine manifest](https://tooloffer.kinganlogic.com/manifest.json)
 
 {{machine_discovery}}
 
-## Hackathon categories
+## Stranger Builds
 
-These are the category tags specified by the [Stranger Builds hackpack](https://innovationlab.fetch.ai/events/hackathons/stranger-builds-1/hackpack), not awards, identity verification, endorsement or a claim of prize eligibility.
+Fetch.ai Innovation Lab awarded Tool Offer Best Use of Fetch.ai at Stranger Builds. These are the event category tags.
 
-[Optional age-21 eligibility proof with a customer-owned agent and wallet](https://tooloffer.kinganlogic.com/machine/age21.md). The agent verifies a signed predicate receipt.
+![tag:innovationlab](https://img.shields.io/badge/innovationlab-3D8BD3)
+![tag:hackathon](https://img.shields.io/badge/hackathon-5F43F1)
 
-Buyer #20645 bought the same seller-signed integration export twice on Concordium Testnet, first for 1 EURQ and then for 1 VCHF. Facilitator #19003 paid 9.090532 CCD on each transfer. Seller #19470 signed each delivery. The buyer verified its 18,241 bytes and signed acceptance before opening the next order. [Inspect the EURQ and VCHF purchases](https://tooloffer.kinganlogic.com/evidence/orders/plt/). These controlled orders used private checkout. The public settlement gate remains closed.
-
-On December 8, a separately operated customer agent bought the existing synthetic report for exactly 1 Testnet CCD. Tool Offer paid 52 CCD for FAHCE’s CLEAR_WITH_CEILING evaluation. Sponsor #19709 paid the 7.112027 CCD evaluator fee and #19003 paid the 6.768192 CCD report fee. The seller signed the two delivered files. [Verify the seller’s completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/).
-
-Through December 31, 2026 UTC, the enrolled Tool Offer merchant can request a zero-debit FAHCE Testnet admission. One company QA order received a signed ACCEPT. Its exact retry and recovery returned the same decision and enrollment. Each purchase, fee sponsorship and dispatch requires separate authority. [Merchant admission and recovery](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission)
+By Kingan Logic.
