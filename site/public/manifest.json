@@ -5,7 +5,7 @@
   "name": "Tool Offer Agent",
   "origin": "https://tooloffer.kinganlogic.com",
   "agent_address": "agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a",
-  "short_description": "Free API/MCP offer drafting, verified Testnet agent commerce and customer-specific conditional authorization. External paid settlement is closed.",
+  "short_description": "Free API/MCP offer drafting, verified Testnet agent commerce and customer-specific conditional authorization. General self-service paid checkout is closed.",
   "machine_readable_profile": "https://tooloffer.kinganlogic.com/manifest.json",
   "human_docs_url": "https://tooloffer.kinganlogic.com/",
   "json_profile_url": "https://agentverse.ai/v1/agents/agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a/profile",
@@ -91,7 +91,7 @@
     }
   },
   "authentication": "Public credential-free discovery. Automatic identity-bound enrollment: OAuth client_credentials with ES256 private_key_jwt for agents from any framework, or signed Fetch/uAgents identity proof. No human approval. Calls use scoped Bearer credentials.",
-  "scope": "The drafting adapter prepares and exports offers. The separate authenticated report tool records customer-specific conditional authorization on Testnet. External paid settlement is closed.",
+  "scope": "The drafting adapter prepares and exports offers. The separate authenticated report tool records customer-specific conditional authorization on Testnet. General self-service paid checkout is closed.",
   "limitations": "Sources and seller terms are not independently certified. Public documentation does not grant resale rights. Machine sessions do not inherit ASI:One chat history. Native Fetch chat remains separate and is not governed by this adapter's quota.",
   "limits": {
     "message_characters": 4000,

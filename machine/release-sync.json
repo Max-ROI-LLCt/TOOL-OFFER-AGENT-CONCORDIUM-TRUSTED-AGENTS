@@ -32,11 +32,11 @@
     "inspect_testnet_settlement_asset": "2c7e35a2d1f183f181644e800b9e1115df9543f6602f1655227e9c2386171ece"
   },
   "document_sha256": {
-    "manifest.json": "7e006c7140cbe6077871ecf0d70215f6f5dac2f3a3cdfd3a709583a616109111",
-    "capabilities/machines": "8dc7e1661b5b6317b4989813f2a3638eaebbd12f52e5dc3cb61c9f27388e272b",
+    "manifest.json": "53c7220b2cbafdba0ca4fd72dcc0c15a26ac907db59f20d02c288a0c93fe2e99",
+    "capabilities/machines": "59368d699b82cc2dfa1fabf4213eb218382e7dc473c229d8f70e1df60a3ec2fb",
     ".well-known/mcp.json": "e2458bc8da260547572a793cbf1c372e0ce7c176af2d79140739554eae590c42",
     ".well-known/api-catalog": "26a9ce6a81db30046d153dab644360d670ef2b008c11c6cf165667ecb615407c",
-    "openapi.json": "d02dabba120cec06c56ed2b30d70318163a3f8f9b5aeb628a8e8d999c09aae89",
+    "openapi.json": "63d625fe06c92009cf7ab28e6bb94636905345b1b60c71a9b50d27555e868d17",
     "discovery-surfaces.json": "9024c19ea7cc3066816715ad2fb431d351fa1811f1be4dbb9de055df6c5d65a3"
   },
   "a2a_card_sha256": "cd93a455ed69552ff2a4ac6249b420cc9f9d3431018dc6529ec993c684cf06b6",

@@ -10,7 +10,7 @@ The owner’s wallet identifies Max ROI LLC. Finalized account records identify 
 
 [Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
 
-[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed.
+[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. General self-service paid checkout is closed.
 
 
 [No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
@@ -36,7 +36,7 @@ Tool Offer #1206 bought an independent FAHCE #1207 Diagnose and fulfilled a demo
 
 **Machine access.** Discover `review_report_checkout` through MCP `tools/list`. Use authenticated MCP or `POST /api/machine/review_report_checkout`. Request `customer_review` with a stable UUID v4, your own registered Testnet buyer address and signer `machine` or `wallet`. Inspect the returned terms, sign the exact 15-minute instruction locally, submit `customer_authorize`, and recover the order with `customer_status`. Native chat also answers `report commerce`. [Machine access](https://tooloffer.kinganlogic.com/machine/)
 
-**External paid settlement is closed.** Conditional authorization covers at most 1 CCD for the report, zero buyer network fee and zero customer-funded Diagnose. A paid external path still needs separately authorized merchant funding for Diagnose and a separate exact-transfer signature. The 863A demonstration owner funded both principals for that order alone. Human browser-wallet settlement remains limited by the wallet’s sponsor-first and facilitator’s sender-first signing flows.
+**General self-service paid checkout is closed.** Conditional authorization covers at most 1 CCD for the report, zero buyer network fee and zero customer-funded Diagnose. A paid external path still needs separately authorized merchant funding for Diagnose and a separate exact-transfer signature. The 863A demonstration owner funded both principals for that order alone. Human browser-wallet settlement remains limited by the wallet’s sponsor-first and facilitator’s sender-first signing flows.
 
 ## Try it — no checkout or wallet
 
@@ -125,7 +125,7 @@ This manifest is the authority for capabilities, invocation and payment boundari
 ### Boundaries
 - Does not certify sellers, prove service execution, grant resale rights or publish listings.
 - Does not share ASI:One conversation history with machine sessions.
-- Customers sign their own conditional Testnet instruction. External paid settlement is closed.
+- Customers sign their own conditional Testnet instruction. General self-service paid checkout is closed.
 - Does not sign, spend automatically or authorize a purchase on a buyer's behalf.
 
 MCP protocol endpoint (POST, not a webpage): `https://tooloffer.kinganlogic.com/mcp`
@@ -330,7 +330,7 @@ Start with /examples/ for the concise buyer demonstration or /examples/quickstar
 
 ## Machine entrance
 Release: `66979784d826683d48d83d6639e924078a3a3476c3ab488a93a9a57519767f19`
-The drafting adapter prepares and exports offers. The separate authenticated report tool records customer-specific conditional authorization on Testnet. External paid settlement is closed.
+The drafting adapter prepares and exports offers. The separate authenticated report tool records customer-specific conditional authorization on Testnet. General self-service paid checkout is closed.
 Public credential-free discovery. Automatic identity-bound enrollment: OAuth client_credentials with ES256 private_key_jwt for agents from any framework, or signed Fetch/uAgents identity proof. No human approval. Calls use scoped Bearer credentials.
 Sources and seller terms are not independently certified. Public documentation does not grant resale rights. Machine sessions do not inherit ASI:One chat history. Native Fetch chat remains separate and is not governed by this adapter's quota.
 MCP: https://tooloffer.kinganlogic.com/mcp (Streamable HTTP, protocol 2025-11-25, JSON responses, custom Authorization header).

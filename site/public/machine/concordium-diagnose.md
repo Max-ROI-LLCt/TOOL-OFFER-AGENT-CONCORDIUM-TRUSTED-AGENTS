@@ -5,7 +5,7 @@ On December 8, Tool Offer paid 52 CCD on Concordium Testnet for a FAHCE evaluati
 
 [Verify a source-attributed offer](https://tooloffer.kinganlogic.com/evidence/offers/verify). Check the exact export, revision and seller terms, then verify the finalized Concordium Testnet registration at block 51,805,054.
 
-[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. External paid settlement is closed.
+[Run the customer-owned Testnet client](https://tooloffer.kinganlogic.com/machine/customer-testnet.md). Discover the seller, review a 1 CCD conditional report instruction, sign locally and recover the same order. General self-service paid checkout is closed.
 
 
 [No-wallet inspector](https://tooloffer.kinganlogic.com/evidence/orders/inspect) · [Commercial history JSON](https://tooloffer.kinganlogic.com/evidence/orders/commercial-history.json) · [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
@@ -14,7 +14,7 @@ In the controlled 863A purchase, Tool Offer #1206 bought independent Diagnose fr
 
 ## Customer-specific authorization
 
-Customer-specific conditional authorization is live on Concordium Testnet. External paid settlement is closed. Discover `review_report_checkout` with `tools/list` at `POST https://tooloffer.kinganlogic.com/mcp`. Authenticated REST clients use `POST https://tooloffer.kinganlogic.com/api/machine/review_report_checkout`. Native ASI:One chat answers `report commerce`. [Machine access](https://tooloffer.kinganlogic.com/machine/) · [OpenAPI](https://tooloffer.kinganlogic.com/openapi.json)
+Customer-specific conditional authorization is live on Concordium Testnet. General self-service paid checkout is closed. Discover `review_report_checkout` with `tools/list` at `POST https://tooloffer.kinganlogic.com/mcp`. Authenticated REST clients use `POST https://tooloffer.kinganlogic.com/api/machine/review_report_checkout`. Native ASI:One chat answers `report commerce`. [Machine access](https://tooloffer.kinganlogic.com/machine/) · [OpenAPI](https://tooloffer.kinganlogic.com/openapi.json)
 
 1. Use `customer_review` with a stable UUID v4 `request_id`, your registered canonical Testnet buyer address and signer `wallet` or `machine`. The server binds the order to your authenticated principal.
 2. Review the assigned order and exact 15-minute message. It covers at most 1 CCD for the report, zero buyer network fee, zero customer-funded Diagnose and no allowance. Sign the exact message using your own Concordium account.

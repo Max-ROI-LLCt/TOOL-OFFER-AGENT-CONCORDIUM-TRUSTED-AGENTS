@@ -24,7 +24,7 @@
   "info": {
     "title": "Tool Offer Agent restricted machine adapter",
     "version": "1.5.0",
-    "description": "The drafting adapter prepares and exports offers. The separate authenticated report tool records customer-specific conditional authorization on Testnet. External paid settlement is closed."
+    "description": "The drafting adapter prepares and exports offers. The separate authenticated report tool records customer-specific conditional authorization on Testnet. General self-service paid checkout is closed."
   },
   "x-machine-readable-profile": "https://tooloffer.kinganlogic.com/manifest.json",
   "x-capabilities": [

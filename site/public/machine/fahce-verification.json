@@ -43,5 +43,10 @@
   },
   "provider_service_tee_collateral": "outside_published_verifier_scope",
   "settlement_and_spending_authority": "separate",
-  "fresh_execution_on_recovery": false
+  "fresh_execution_on_recovery": false,
+  "checkout_availability": {
+    "completed_participant_purchase": "FINALIZED",
+    "ordinary_enrolled_release": "IN_QUALIFICATION",
+    "general_self_service_paid_checkout": "CLOSED"
+  }
 }
