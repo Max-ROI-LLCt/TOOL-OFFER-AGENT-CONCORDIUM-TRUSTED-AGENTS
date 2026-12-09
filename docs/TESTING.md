@@ -1,4 +1,8 @@
-# Credential-free reproduction
+# Verification by evidence date
+
+For the December 9 submission, run `python3 machine/release_sync.py --exercise-drift --output release-sync-result.json` and `node evidence/ordinary-hosted-order/verify.mjs`. The first compares the public release surfaces and records unavailable inputs. The second checks both finalities and the seller signature. The token verifier replays both buyer acceptances. [Publication reconciliation](RELEASE-READINESS.md#december-9-publication-reconciliation) · [Token verifier](../evidence/funded-plt-orders/README.md)
+
+## November 7 selected package
 
 Use Python 3.12 and Node 24 in a disposable extracted package. Dependency installation needs package-registry access; tests require no production credentials, purchases or inference. Do not run Node tests before the Python install completes: the signature cross-check intentionally invokes the real Python SDK.
 

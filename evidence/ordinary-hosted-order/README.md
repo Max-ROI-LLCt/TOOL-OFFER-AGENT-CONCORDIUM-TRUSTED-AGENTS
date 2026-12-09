@@ -27,7 +27,7 @@ The first invoice expired before reservation. The second signed candidate expire
 - **Seller and buyer identity.** The seller’s owner identifies as Max ROI LLC. Global FinReg backs Mainnet account #104920 (Tool Offer #5135, FAHCE #5134). Global FinReg Testnet backs #19470 (Tool Offer #1206, FAHCE #1207). Each enrolled buyer is identified individually. The buyer, treasury, company sponsor and facilitator have separate financial authority. [Evidence](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json)
 - **Admission and authority.** Hosted admission supports expiration, revocation, exact retry and recovery. The December operating mandate permits up to 1,000 zero-debit Testnet admissions through December 31. Each paid order requires its own financial authorization. [Evidence](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission)
 - **December 8 participant purchase.** A separately operated participant’s agent bought the report for 1 CCD. Tool Offer funded the 52 CCD evaluation. The company and facilitator paid fees of 7.112027 and 6.768192 CCD respectively. [Evidence](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/)
-- **EURQ and VCHF purchases.** Buyer #20645 bought the same 18,241-byte export for 1 EURQ and then for 1 VCHF on Testnet. The seller signed both deliveries. The buyer checked the bytes and signed acceptance for each purchase. [Evidence](https://tooloffer.kinganlogic.com/evidence/orders/plt/)
+- **EURQ and VCHF purchases.** Company-controlled qualification buyer #20645 bought the same 18,241-byte export for 1 EURQ and then for 1 VCHF on Testnet. The seller signed both deliveries. The buyer checked the bytes and signed acceptance for each purchase. [Evidence](https://tooloffer.kinganlogic.com/evidence/orders/plt/)
 - **Berlin quarantine and refund.** FAHCE quarantined an 80% claim against an 8% source. Repair returned HOLD, the 52 CCD principal was refunded, a one-use grant bounded the correction and Workshop restored the prior profile. [Evidence](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/main/docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer)
 - **November 26 Mainnet purchase.** The existing 1 CCD FAHCE Diagnose pilot finalized on Mainnet at block 54,794,219. The December 9 report purchase used Testnet. [Evidence](https://ccdexplorer.io/mainnet/transaction/98b0274318f0e71c9e722a1b650d29ca877f194d98e9741846a6ed1a68b51b72)
 
@@ -41,7 +41,9 @@ The first invoice expired before reservation. The second signed candidate expire
 | Testnet | [#19470](https://ccdexplorer.io/testnet/account/19470/alias/TomNBePZ25YQ2oJTqXpTY) | Registered seller and recipient of both December 9 transfers |
 | Testnet | [#19709](https://ccdexplorer.io/testnet/account/19709/alias/EiJHV6iG2ArHU4knzQE3B) | Company sponsor of the evaluation fee on December 9 |
 | Testnet | [#19433](https://ccdexplorer.io/testnet/account/19433/alias/ynTdQSDLkg63Mo8Pbgt6n) | Treasury that paid for the evaluation on December 9 |
-| Testnet | [#20645](https://ccdexplorer.io/testnet/account/20645/alias/kuwtg6EFSVDxh1xeEUVDm) | Report buyer on December 9 and buyer of the two earlier export orders |
+| Testnet | [#20645](https://ccdexplorer.io/testnet/account/20645/alias/kuwtg6EFSVDxh1xeEUVDm) | Company-controlled qualification buyer on December 9 and both token orders |
 | Testnet | [#19003](https://ccdexplorer.io/testnet/account/19003) | Facilitator that sponsored the December 9 report fee |
 
 [Complete product evidence](../../docs/PRODUCT-EVIDENCE.md)
+
+The company-controlled qualification buyer was #20645. A separately operated participant used their own wallet for the December 8 purchase. [Historical recovery, qualification and hosted execution](../../docs/TRUSTED-AGENTS.md#from-8da4-to-ordinary-hosted-execution)

@@ -1,5 +1,7 @@
 # Tool Offer customer client · Concordium Testnet
 
+Tool Offer turns documented APIs and MCP tools into buyer-readable offers. The synthetic report is a controlled qualification payload. Owners delegate bounded authority to an agent by signing an amount, recipient, order and expiry. On December 9 the hosted checkout executed the authorized evaluation, conditional report payment and signed delivery. The December 6 same-order developer recovery and the later disconnected-client qualification have their own records. [From 8DA4 to ordinary hosted execution](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/main/docs/TRUSTED-AGENTS.md#from-8da4-to-ordinary-hosted-execution).
+
 On December 9, the enrolled buyer paid 1 Testnet CCD for the synthetic report through Tool Offer’s ordinary hosted checkout. Tool Offer’s treasury first paid 52 CCD for FAHCE’s evaluation. After independent verification returned CLEAR_WITH_CEILING, the report transfer finalized and the seller delivered two signed file commitments. [Verify the original order, both transfers and seller signature](https://tooloffer.kinganlogic.com/evidence/orders/ordinary/).
 
 Use Node.js 24 and npm. The download contains the client source and a dependency lockfile. Extract it in a customer-controlled directory. The dry run reads the live machine manifest, registered seller and card bytes, exact report catalog and commercial history. Verification of a completed checkout runs the public evidence checks locally.

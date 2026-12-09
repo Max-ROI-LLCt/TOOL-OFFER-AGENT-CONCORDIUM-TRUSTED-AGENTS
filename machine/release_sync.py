@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
+import os
 from pathlib import Path
 import re
 import sys
@@ -103,6 +104,7 @@ def sources(contract, head):
     for path in ['/instructions.md','/llms.txt','/.well-known/agent-card.json','/machine/concordium-holder-identity.json']:
         urls[path] = (SITE+path,None,None)
     urls.update({
+        'Glama connector':(contract['glama']['connector'],None,'text/html'),
         'Glama overview':(listing,None,'text/html'),
         'Glama schema':(listing+'/schema',None,'text/html'),
         'Glama source':(listing+'/tree',None,'text/html'),
@@ -113,6 +115,11 @@ def sources(contract, head):
         'tools/list':(SITE+'/mcp',{'method':'tools/list','params':{}},None),
         'A2A method check':(SITE+'/a2a',{'method':'tools/list','params':{}},None),
     })
+    order = contract['ordinary_hosted_order']
+    urls['ordinary paid order'] = (order['record'], None, None)
+    urls['judging ordinary paid order'] = (raw + order['judging'], None, None)
+    for path in ('manifest.json', 'capabilities/machines', '.well-known/mcp.json', 'openapi.json'):
+        urls['judging mirror ' + path] = (raw + 'site/public/' + path, None, None)
     report = contract['merchant_funded_report']
     urls.update({'completed report page':(report['page'],None,None),'completed report statement':(report['statement'],None,None),
                  'completed report verifier':(report['page']+'verify.mjs',None,None),'judging completed report':(raw+report['judging'],None,None)})
@@ -134,6 +141,31 @@ def sources(contract, head):
     for path in ['machine/release-sync.json','machine/registry-server.json','README.md','DISCOVERY.md','AGENT-PROFILE.md','AGENT-PROFILE.txt']:
         urls['judging '+path]=(raw+path,None,None)
     return urls
+
+def glama_catalogs(contract, bodies):
+    """Describe the two directory observations independently, including unavailable pages."""
+    directory = contract['glama']
+    expected = set(contract['tool_sha256'])
+    result = {}
+    for key, url in [('Glama schema', directory['listing'] + '/schema'),
+                     ('Glama connector', directory['connector'])]:
+        if key not in bodies:
+            result[key] = {'status': 'unavailable'}
+            continue
+        page = DirectoryPage(bodies[key], url)
+        prefixes = (directory['listing'] + '/tools/', directory['connector'] + '/tools/')
+        names = {link[len(prefix):].split('?')[0].strip('/') for link in page.links
+                 for prefix in prefixes if link.startswith(prefix)}
+        if key == 'Glama connector':
+            # Connector pages can render tool names as plain text rather than linked repository rows.
+            tokens = set(re.findall(r'(?<![A-Za-z0-9_])[a-z][a-z0-9]*(?:_[a-z0-9]+)+(?![A-Za-z0-9_])', ' '.join(page.words)))
+            names.update(tokens & expected)
+        missing, extra = sorted(expected - names), sorted(names - expected)
+        status = 'complete' if not missing and not extra else 'different'
+        if key == 'Glama schema' and not extra and missing == directory['repository_index_lag_at_review']:
+            status = 'reviewed repository index lag'
+        result[key] = {'status': status, 'observed': sorted(names), 'missing': missing, 'unexpected': extra}
+    return result
 
 def compare(contract, bodies):
     failures = []
@@ -174,9 +206,15 @@ def compare(contract, bodies):
         equal('Glama declaration schema',config.get('$schema'),'https://glama.ai/mcp/schemas/server.json')
         maintainers = config.get('maintainers')
         equal('Glama declared maintainer',isinstance(maintainers,list) and contract['glama']['maintainer'] in maintainers,True)
+    check('Glama declaration', directory)
+    def directory_source():
+        listing = contract['glama']['listing']
         source = DirectoryPage(bodies['Glama source'], listing+'/tree')
         declaration = re.compile(re.escape(listing)+r'/blob/[^/]+/glama\.json')
         equal('Glama indexed root declaration',any(declaration.fullmatch(url) for url in source.links),True)
+    check('Glama source index', directory_source)
+    def directory_overview():
+        listing = contract['glama']['listing']
         overview = DirectoryPage(bodies['Glama overview'], listing)
         for marker, url in [('repository','https://github.com/'+REPO),('Registry version',version_url),
                             ('MCP endpoint',server['remotes'][0]['url']),('access guide',SITE+'/machine/')]:
@@ -184,14 +222,19 @@ def compare(contract, bodies):
         overview_text = ' '.join(overview.words).lower()
         for term in ['identity-bound','bearer','private_key_jwt','fetch']:
             equal('Glama authentication '+term,term in overview_text,True)
-        schema = DirectoryPage(bodies['Glama schema'], listing+'/schema')
-        prefix = listing+'/tools/'
-        names = {url[len(prefix):] for url in schema.links if url.startswith(prefix)}
-        expected = set(contract['tool_sha256'])
-        if names != expected:
-            failures.append(f'Glama tool catalog: missing {sorted(expected - names)}, unexpected {sorted(names - expected)}')
-        equal('Glama MCP protocol','Protocol revision '+contract['mcp_protocol'] in ' '.join(schema.words),True)
-    check('Glama directory',directory)
+    check('Glama overview', directory_overview)
+    catalogs = glama_catalogs(contract, bodies)
+    connector = catalogs['Glama connector']
+    if connector['status'] != 'complete':
+        failures.append('Glama connector catalog: ' + str(connector))
+    schema = catalogs['Glama schema']
+    if schema['status'] != 'complete' and not (schema['status'] == 'reviewed repository index lag' and connector['status'] == 'complete'):
+        failures.append('Glama tool catalog: ' + str(schema))
+    def schema_protocol():
+        listing = contract['glama']['listing']
+        page = DirectoryPage(bodies['Glama schema'], listing + '/schema')
+        equal('Glama MCP protocol', 'Protocol revision ' + contract['mcp_protocol'] in ' '.join(page.words), True)
+    check('Glama schema protocol', schema_protocol)
 
     def interfaces():
         names = set(contract['tool_sha256'])
@@ -230,6 +273,21 @@ def compare(contract, bodies):
         equal('holder guide and MCP schema',guide['tool'],definitions['concordium_holder_identity'])
         equal('holder authority',(guide['optional'],guide['payment_authorized'],guide['dispatch_authorized']),(True,False,False))
     check('machine contract',interfaces)
+
+    def ordinary_order():
+        entry = contract['ordinary_hosted_order']
+        raw = bodies['ordinary paid order']
+        equal('ordinary public evidence digest', sha256(raw).hexdigest(), entry['sha256'])
+        equal('ordinary judging evidence mirror', bodies['judging ordinary paid order'], raw)
+        order = doc('ordinary paid order')
+        equal('ordinary delivered order', (order['order'], order['state']), (entry['order'], 'DELIVERED'))
+        for leg, expected in [('evaluation', (19433, 19709, '52000000')), ('report', (20645, 19003, '1000000'))]:
+            payment = order['payments'][leg]
+            equal('ordinary ' + leg + ' authorities', (payment['payer'], payment['fee_sponsor'], payment['amount_microccd']), expected)
+        for path in ('manifest.json', 'capabilities/machines', '.well-known/mcp.json', 'openapi.json'):
+            equal('judging machine mirror ' + path, doc('judging mirror ' + path), doc(path))
+            equal('ordinary proof discovery ' + path, doc(path)['x-ordinary-hosted-completion']['public_record'], entry['record'])
+    check('ordinary hosted order', ordinary_order)
 
     def agents():
         card=doc('/.well-known/agent-card.json')
@@ -353,6 +411,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,help='Write a JSON readback including each URL, UTC time and digest')
     parser.add_argument('--exercise-drift',action='store_true',help='Also verify that each integration rejects an isolated stale or missing observation')
+    parser.add_argument('--strict-directory-parity', action='store_true', help='Require every tool on the repository-indexed listing as well as the connector')
     args=parser.parse_args()
     contract=json.loads(CONTRACT.read_bytes())
     result={'started_utc':utc(),'reads':{},'failures':[]}
@@ -383,12 +442,24 @@ def main():
                 else:
                     bodies[key]=raw
         result['failures'].extend(compare(contract,bodies))
-        if args.exercise_drift and not result['failures']:
+        result['directory_catalogs'] = glama_catalogs(contract, bodies)
+        for surface, observation in result['directory_catalogs'].items():
+            print(surface + ': ' + json.dumps(observation, sort_keys=True))
+        if args.strict_directory_parity and result['directory_catalogs']['Glama schema']['status'] != 'complete':
+            result['failures'].append('Strict Glama repository tool parity failed')
+        if args.exercise_drift:
             from release_sync_regression import exercise
-            result['adverse_checks']=exercise(contract,bodies)
+            skipped = []
+            result['adverse_checks'] = exercise(contract, bodies, skipped)
+            result['adverse_checks_unavailable'] = skipped
+            print(f"Adverse checks rejected {len(result['adverse_checks'])} changes; {len(skipped)} unavailable.")
+            if skipped:
+                result['failures'].append('Adverse controls unavailable: ' + ', '.join(skipped))
     except (ValueError,OSError,KeyError,RuntimeError) as exc:
         result['failures'].append(str(exc))
     result.update(completed_utc=utc(),passed=not result['failures'])
+    if os.environ.get('GITHUB_ACTIONS') == 'true':
+        print(json.dumps(result, indent=2))
     if args.output:
         args.output.write_text(json.dumps(result,indent=2)+'\n')
     if result['failures']:

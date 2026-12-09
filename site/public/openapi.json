@@ -6727,7 +6727,7 @@
     "/api/machine/review_report_checkout": {
       "post": {
         "operationId": "review_report_checkout",
-        "description": "Review or recover a Testnet report checkout. Existing customer orders use their registered buyer, signer and stable request_id with customer_review, customer_authorize or customer_status and the matching v2 modes. The enrolled merchant uses delegated_prepare with order_id and review to obtain the exact per-order caller proof and wallet messages. Retrieve a saved draft with order_id alone. After the merchant and holder sign, delegated_admission records the nonspending decision. Use delegated_recover with order_id and request_sha256 for the signed history, or delegated_use to check current authority. For ordinary nonspending merchant review, use ordinary_prepare with request_id and review. It returns the stable order and both wallet messages. Submit the signed packet with ordinary_submit, request_id and order_id. Recover progress through customer_status. For an enrolled prepared order, read its current grant with ordinary_grant_status, request_id and order_id. Deliver a separately signed payer or release-owner record with ordinary_deliver_record, request_id, order_id, context_sha256, grant_sha256, action and record. Delivery is journaled before forwarding. A QUEUED or IN_FLIGHT response includes record_sha256. Read its delivery state with ordinary_grant_status, request_id, order_id, action and record_sha256. Omit action and record_sha256 to read the live grant. Standing admission authorizes zero debit and zero dispatch. Existing paid orders retain their own quoted limits, sponsor requirements and recovery paths.",
+        "description": "Review or recover a Testnet report checkout. Existing customer orders use their registered buyer, signer and stable request_id with customer_review, customer_authorize or customer_status and the matching v2 modes. The enrolled merchant uses delegated_prepare with order_id and review to obtain the exact per-order caller proof and wallet messages. Retrieve a saved draft with order_id alone. After the merchant and holder sign, delegated_admission records the nonspending decision. Use delegated_recover with order_id and request_sha256 for the signed history, or delegated_use to check current authority. For ordinary nonspending merchant review, use ordinary_prepare with request_id and review. It returns the stable order and both wallet messages. Submit the signed packet with ordinary_submit, request_id and order_id. Recover progress through customer_status. For the enrolled original paid order, ordinary_paid_status returns durable progress. Use ordinary_paid_history with record.kind to recover receipt, evidence, trust or delivery from the completed checkout. ordinary_paid_prepare obtains the same-order review after paired release. ordinary_paid_authorize takes independently signed proofs in record. All four require the registered request_id and order_id. For an enrolled prepared order, read its current grant with ordinary_grant_status, request_id and order_id. Deliver a separately signed payer or release-owner record with ordinary_deliver_record, request_id, order_id, context_sha256, grant_sha256, action and record. Delivery is journaled before forwarding. A QUEUED or IN_FLIGHT response includes record_sha256. Read its delivery state with ordinary_grant_status, request_id, order_id, action and record_sha256. Omit action and record_sha256 to read the live grant. Standing admission authorizes zero debit and zero dispatch. Existing paid orders retain their own quoted limits, sponsor requirements and recovery paths.",
         "requestBody": {
           "required": true,
           "content": {
@@ -6742,6 +6742,10 @@
                   "mode": {
                     "type": "string",
                     "enum": [
+                      "ordinary_paid_status",
+                      "ordinary_paid_history",
+                      "ordinary_paid_prepare",
+                      "ordinary_paid_authorize",
                       "ordinary_grant_status",
                       "ordinary_deliver_record",
                       "ordinary_prepare",
@@ -6772,7 +6776,8 @@
                       "payer-proof",
                       "owner-accept",
                       "payer-revoke",
-                      "owner-revoke"
+                      "owner-revoke",
+                      "fee-permit"
                     ]
                   },
                   "record_sha256": {
@@ -6789,7 +6794,7 @@
                   },
                   "record": {
                     "type": "object",
-                    "description": "Independently signed nontransactional payer or release-owner record for this grant."
+                    "description": "Independently signed grant record or company fee permit and account-message proof for this order."
                   },
                   "review": {
                     "type": "object",

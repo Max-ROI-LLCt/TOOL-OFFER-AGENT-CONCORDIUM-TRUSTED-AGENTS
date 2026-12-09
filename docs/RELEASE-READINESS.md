@@ -4,6 +4,24 @@ On December 9, the enrolled buyer paid 1 Testnet CCD for the synthetic report th
 
 For the current confidential-computation receipt, completed Testnet purchase and December 9 ordinary paid completion, see the [evidence guide](EVIDENCE.md#verify-a-fahce-receipt) and [production programme](PRODUCTION-PROGRAMME.md).
 
+The current hosted commercial evidence includes the December 9 ordinary paid execution, both signed token acceptances and the separately operated participant. The December 6 native order and subsequent qualification describe earlier stages of the same recovery capability. [Historical-to-current reconciliation](TRUSTED-AGENTS.md#from-8da4-to-ordinary-hosted-execution) · [Current judging entry](../START-HERE.md)
+
+## December 9 publication reconciliation
+
+[Original failed GitHub Actions job](https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/actions/runs/48325250736/job/148378448327) · [Reviewed synchronization contract](../machine/release-sync.json) · [Current check](../.github/workflows/release-sync.yml)
+
+| Failed observation on public revision `38282133` | Reconciliation |
+| --- | --- |
+| MCP definition for `review_report_checkout` | The selected v108 checkout added four enrolled ordinary-paid operations and the independently signed fee-permit action. The live wire definition, manifests, REST request schema and ordinary order record corroborate the change. The other 12 tool pins stay at their reviewed values. |
+| Manifest, capabilities, MCP descriptor and OpenAPI | The December 9 publication added the ordinary completion and product evidence extensions. Three repository mirrors also still exposed the older checkout definition. The four document pins now describe the reviewed public documents. The check compares each mirror to the live response. |
+| Agentverse and both profile mirrors | The public profile previously served earlier copy. Authenticated publication updated the running agent’s profile and a signed-out read matched both judging mirrors at Agentverse revision 123. |
+| Participant link and commerce entrance in START-HERE | The entry now links the initial eligibility record, the later completed participant sale and the historical 863A accountability record directly. |
+| Glama directory | The repository-indexed schema returned seven tools in the original job. The coordinating operator separately observed 13 on the canonical connector. The verifier reads both surfaces. Only the exact reviewed six-tool indexing delay can be classified separately, and only with a complete connector. Unavailable pages, further omissions and unexpected linked tools fail the check. Use `--strict-directory-parity` to require all 13 on both surfaces. [Connector](https://glama.ai/mcp/connectors/com.kinganlogic/tool-offer-agent) · [Repository schema](https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/schema) |
+
+The live check records each URL, digest, time and access error. It also exercises changed checkout authority, altered settlement roles and missing evidence. A negative control runs only when its underlying observation is available and clean. The workflow retains the complete result in its job log. [Synchronization verifier](../machine/release_sync.py) · [Adverse cases](../machine/release_sync_regression.py)
+
+## Archived November 7 engineering review
+
 Working review date: November 7, 2026 (UTC). The dated engineering report below is not a signed execution attestation, organizer decision or public repository announcement.
 
 The bounded November 7 live-findings correction is a **local, undeployed candidate** based on commit `03c58e64c890b53bdcc9b003de42f8d3567eb403`. See `docs/CORRECTIONS-2026-11-07.md` for each finding, source correspondence, verification and the separate revised package. The frozen judging ZIP and original release receipts remain unchanged. Registry 1.4.9 publication is complete; it is not a remaining blocker. No new Agentverse or Cloudflare deployment is claimed by these local corrections.

@@ -26,17 +26,17 @@
     "get_result": "8df3b4cc83a3de6ffd815154e240643de6c0000c6358b952d5f96bf9fccc97ac",
     "verify_seller_onboarding": "a8b4ae164e07a2b8e961a07b0e85ff8abc5228c479e572b425008fe5e0869bc8",
     "review_testnet_report_decision": "df13a36cbb3ebcf431cfc032260c9b26f6bafef8a502901c32180974f941351f",
-    "review_report_checkout": "d5470d2a766ac69201158b3ef1f4c0fd34cc479d0685697ef82a7af0aa787dab",
+    "review_report_checkout": "54ee1d783f91cf8df5eb2d572e6c51e31cd43682d8d38ca002df222dfd3ed0d9",
     "concordium_holder_identity": "9684c69840b5b94b3b51c4a5d50e9af337f5b3057c03545ff874378f000685fd",
     "verify_testnet_counterparty": "05425c6859068a37dffe102f940217ee99d5347bf47663f515d5234414ee6318",
     "inspect_testnet_settlement_asset": "2c7e35a2d1f183f181644e800b9e1115df9543f6602f1655227e9c2386171ece"
   },
   "document_sha256": {
-    "manifest.json": "53c7220b2cbafdba0ca4fd72dcc0c15a26ac907db59f20d02c288a0c93fe2e99",
-    "capabilities/machines": "59368d699b82cc2dfa1fabf4213eb218382e7dc473c229d8f70e1df60a3ec2fb",
-    ".well-known/mcp.json": "e2458bc8da260547572a793cbf1c372e0ce7c176af2d79140739554eae590c42",
+    "manifest.json": "9f886430871e7c7b8c03a077e69b2282633b012e8fc9815e1960e884a57c5dab",
+    "capabilities/machines": "0ba071bcf941de91a841f84a04b7758dbf49279128b0d1611be158e40d6328e9",
+    ".well-known/mcp.json": "ce36b3ee6c935d742c65b4c494d12faa73dd93d557d63e61fb9c04a5ac0acbe5",
     ".well-known/api-catalog": "26a9ce6a81db30046d153dab644360d670ef2b008c11c6cf165667ecb615407c",
-    "openapi.json": "63d625fe06c92009cf7ab28e6bb94636905345b1b60c71a9b50d27555e868d17",
+    "openapi.json": "ea86503cf21b1ffaa5caf48e2520882e26706cc1dc998b528297a909fd77dfed",
     "discovery-surfaces.json": "9024c19ea7cc3066816715ad2fb431d351fa1811f1be4dbb9de055df6c5d65a3"
   },
   "a2a_card_sha256": "cd93a455ed69552ff2a4ac6249b420cc9f9d3431018dc6529ec993c684cf06b6",
@@ -51,7 +51,16 @@
   },
   "glama": {
     "listing": "https://glama.ai/mcp/servers/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS",
-    "maintainer": "tlogandavis-crypto"
+    "maintainer": "tlogandavis-crypto",
+    "connector": "https://glama.ai/mcp/connectors/com.kinganlogic/tool-offer-agent",
+    "repository_index_lag_at_review": [
+      "concordium_holder_identity",
+      "inspect_testnet_settlement_asset",
+      "review_report_checkout",
+      "review_testnet_report_decision",
+      "verify_seller_onboarding",
+      "verify_testnet_counterparty"
+    ]
   },
   "accountability": {
     "url": "https://tooloffer.kinganlogic.com/evidence/orders/accountability.json",
@@ -104,5 +113,11 @@
     "dispatch_authorized": false,
     "expires_at_utc": "2027-01-01T00:00:00Z",
     "guide": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission"
+  },
+  "ordinary_hosted_order": {
+    "record": "https://tooloffer.kinganlogic.com/evidence/orders/ordinary/completion.json",
+    "judging": "evidence/ordinary-hosted-order/completion.json",
+    "sha256": "214b6525444aea123da8e8a20cc0dde93f7053e504c9f3f0384ad5754a76723e",
+    "order": "2386254b-927c-4d99-b8cb-73d344975b4b"
   }
 }
