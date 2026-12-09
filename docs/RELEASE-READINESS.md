@@ -1,6 +1,8 @@
 # Tool Offer Agent: release and judging readiness
 
-Working review date: November 7, 2026 (UTC). This is a current engineering report, not a signed execution attestation, organizer decision or public repository announcement.
+For the current confidential-computation receipt, completed Testnet purchase and ordinary paid qualification, see the [evidence guide](EVIDENCE.md#verify-a-fahce-receipt) and [production programme](PRODUCTION-PROGRAMME.md).
+
+Working review date: November 7, 2026 (UTC). The dated engineering report below is not a signed execution attestation, organizer decision or public repository announcement.
 
 The bounded November 7 live-findings correction is a **local, undeployed candidate** based on commit `03c58e64c890b53bdcc9b003de42f8d3567eb403`. See `docs/CORRECTIONS-2026-11-07.md` for each finding, source correspondence, verification and the separate revised package. The frozen judging ZIP and original release receipts remain unchanged. Registry 1.4.9 publication is complete; it is not a remaining blocker. No new Agentverse or Cloudflare deployment is claimed by these local corrections.
 
