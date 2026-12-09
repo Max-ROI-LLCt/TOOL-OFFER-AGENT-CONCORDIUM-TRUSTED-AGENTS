@@ -1,0 +1,12 @@
+{
+  "order": "2386254b-927c-4d99-b8cb-73d344975b4b",
+  "network": "concordium:testnet",
+  "state": "DELIVERED",
+  "observed_at": "2026-12-09T13:43:32.710Z",
+  "evidence": "https://tooloffer.kinganlogic.com/evidence/orders/ordinary/",
+  "public_record": "https://tooloffer.kinganlogic.com/evidence/orders/ordinary/completion.json",
+  "determination": "CLEAR_WITH_CEILING",
+  "buyer_debit_microccd": "1000000",
+  "evaluation_ccdexplorer": "https://ccdexplorer.io/testnet/transaction/fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9",
+  "report_ccdexplorer": "https://ccdexplorer.io/testnet/transaction/a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961"
+}

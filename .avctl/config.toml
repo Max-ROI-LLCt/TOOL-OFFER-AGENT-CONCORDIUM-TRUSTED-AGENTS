@@ -2,5 +2,5 @@
 address = "agent1qg0p9zy9rxqz83l5p8tr7vevguk3hny963luv4pd8nu8hp87qc0syk3c88a"
 include = ""
 readme_path = "AGENT-PROFILE.txt"
-description = "By Kingan Logic. Free API/MCP offer drafting. Concordium Testnet #1206. Independently verified FAHCE computation, a 1 CCD report purchase and signed delivery. General self-service paid checkout is closed. https://tooloffer.kinganlogic.com/manifest.json"
+description = "By Kingan Logic. December 9 ordinary hosted checkout delivered a 1 CCD report after a verified 52 CCD FAHCE evaluation on Concordium Testnet. Verify both transfers and the seller signature. https://tooloffer.kinganlogic.com/evidence/orders/ordinary/"
 starter_prompts = ["Help me turn my API documentation into a commercial offer draft.", "I have an MCP tool. What information do you need to prepare its listing?", "Show me how to revise my offer and export the structured record.", "What can Tool Offer Agent verify, and what remains seller-supplied?"]

@@ -178,5 +178,71 @@
     "signer_keys": "independently acquired Microsoft JWKS",
     "fail_closed": true,
     "completed_purchase": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/"
+  },
+  "x-ordinary-hosted-completion": {
+    "order": "2386254b-927c-4d99-b8cb-73d344975b4b",
+    "network": "concordium:testnet",
+    "state": "DELIVERED",
+    "observed_at": "2026-12-09T13:43:32.710Z",
+    "evidence": "https://tooloffer.kinganlogic.com/evidence/orders/ordinary/",
+    "public_record": "https://tooloffer.kinganlogic.com/evidence/orders/ordinary/completion.json",
+    "determination": "CLEAR_WITH_CEILING",
+    "buyer_debit_microccd": "1000000",
+    "evaluation_ccdexplorer": "https://ccdexplorer.io/testnet/transaction/fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9",
+    "report_ccdexplorer": "https://ccdexplorer.io/testnet/transaction/a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961"
+  },
+  "x-product-evidence": {
+    "product_evidence": "https://tooloffer.kinganlogic.com/evidence/orders/#product-evidence",
+    "walkthrough": "https://tooloffer.kinganlogic.com/evidence/orders/ordinary/demo.mp4",
+    "records": [
+      {
+        "label": "Offer drafting and provenance",
+        "url": "https://tooloffer.kinganlogic.com/evidence/offers/verify?challenge=bytes#challenges"
+      },
+      {
+        "label": "Business-backed sellers and individual buyers",
+        "url": "https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json"
+      },
+      {
+        "label": "Scoped machine access and counterparty checks",
+        "url": "https://tooloffer.kinganlogic.com/evidence/protocols/"
+      },
+      {
+        "label": "Wallet holder proofs",
+        "url": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/main/evidence/external-participant/testnet-exercise.json"
+      },
+      {
+        "label": "Reusable hosted admission",
+        "url": "https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission"
+      },
+      {
+        "label": "Native and facilitator-funded CCD purchases",
+        "url": "https://tooloffer.kinganlogic.com/evidence/orders/inspect?challenge=amount#challenge"
+      },
+      {
+        "label": "Separately operated participant purchase",
+        "url": "https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/"
+      },
+      {
+        "label": "Two token sales with signed buyer acceptance",
+        "url": "https://tooloffer.kinganlogic.com/evidence/orders/plt/"
+      },
+      {
+        "label": "Ordinary hosted paid completion",
+        "url": "https://tooloffer.kinganlogic.com/evidence/orders/ordinary/"
+      },
+      {
+        "label": "Confidential computation",
+        "url": "https://tooloffer.kinganlogic.com/machine/fahce-receipts.md"
+      },
+      {
+        "label": "Berlin refund, bounded repair and rollback",
+        "url": "https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS/blob/main/docs/TRUSTED-AGENTS.md#follow-the-berlin-buyer"
+      },
+      {
+        "label": "Existing Mainnet commercial settlement",
+        "url": "https://ccdexplorer.io/mainnet/transaction/98b0274318f0e71c9e722a1b650d29ca877f194d98e9741846a6ed1a68b51b72"
+      }
+    ]
   }
 }

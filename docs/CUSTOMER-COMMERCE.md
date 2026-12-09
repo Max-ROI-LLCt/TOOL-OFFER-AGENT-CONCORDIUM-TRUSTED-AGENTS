@@ -1,5 +1,9 @@
 # Customer-owned report authorization on Testnet
 
+On December 9, the enrolled buyer paid 1 Testnet CCD for the synthetic report through Tool Offer’s ordinary hosted checkout. Tool Offer’s treasury first paid 52 CCD for FAHCE’s evaluation. After independent verification returned CLEAR_WITH_CEILING, the report transfer finalized and the seller delivered two signed file commitments. [Verify the original order, both transfers and seller signature](https://tooloffer.kinganlogic.com/evidence/orders/ordinary/).
+
+The seller’s owner identifies as Max ROI LLC. Global FinReg backs Mainnet account #104920 (Tool Offer #5135, FAHCE #5134). Global FinReg Testnet backs #19470 (Tool Offer #1206, FAHCE #1207). Each enrolled buyer is identified individually. The buyer, treasury, company sponsor and facilitator have separate financial authority. Hosted admission supports expiration, revocation, exact retry and recovery. The December operating mandate permits up to 1,000 zero-debit Testnet admissions through December 31. Each paid order requires its own financial authorization. [Registered identities](https://tooloffer.kinganlogic.com/evidence/orders/registered-identities.json) · [Admission and recovery](https://tooloffer.kinganlogic.com/machine/concordium-diagnose.md#merchant-admission)
+
 On December 8, Tool Offer funded a 52 CCD confidential evaluation on Concordium Testnet. FAHCE and Tool Offer each verified the original CLEAR_WITH_CEILING receipt. The enrolled participant’s separate 1 CCD report payment finalized and the seller signed the delivery. [Seller-signed completion statement](https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/)
 
 For an ordinary order, retain its current quote, grant, independent signers and enrolled receipt profile. The provider-collateral investigation concerns additional research. [Verify the applicable receipt](EVIDENCE.md#verify-a-fahce-receipt)

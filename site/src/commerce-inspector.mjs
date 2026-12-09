@@ -1,3 +1,4 @@
+import ordinaryCompletion from './ordinary-hosted-completion.json';
 import {offerIntegrity} from './offer-integrity.mjs';
 import {checkInstruction} from './public-instruction-verifier.mjs';
 import {base,checkout,challenges,EvidenceUnavailable,inspect,order} from './commerce-inspection.mjs';
@@ -28,9 +29,9 @@ function html(result,query) {
   const items=Object.entries(challenges).map(([key,label])=>`<li><a href="?challenge=${key}#challenge">${label}</a></li>`).join('');
   const sim=result.simulation;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>863A commercial evidence inspector | Tool Offer</title><link rel="stylesheet" href="${base}orders.css"><link rel="alternate" type="application/json" href="inspect.json${escape(query)}"></head>
+<title>Commercial evidence inspector | Tool Offer</title><link rel="stylesheet" href="${base}orders.css"><link rel="alternate" type="application/json" href="inspect.json${escape(query)}"></head>
 <body><a class="skip" href="#main">Skip to evidence</a><header><div><a href="/">Tool Offer</a><span>Concordium Testnet</span></div></header>
-<main id="main"><p class="meta"><a href="${base}">Order evidence</a> / Completed purchase 863A</p><h1>Accountable agent commerce</h1>
+<main id="main"><p class="meta"><a href="${base}">Order evidence</a> / Completed purchase 863A</p><h1>Accountable agent commerce</h1><section aria-label="December 9 ordinary purchase"><h2>December 9 · Paid and delivered</h2><p>On December 9, the enrolled buyer paid 1 Testnet CCD for the synthetic report through Tool Offer’s ordinary hosted checkout. Tool Offer’s treasury first paid 52 CCD for FAHCE’s evaluation. After independent verification returned CLEAR_WITH_CEILING, the report transfer finalized and the seller delivered two signed file commitments.</p><p><a href="https://tooloffer.kinganlogic.com/evidence/orders/ordinary/">Inspect the original order and verify delivery</a> · <a href="https://ccdexplorer.io/testnet/transaction/fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9">52 CCD evaluation</a> · <a href="https://ccdexplorer.io/testnet/transaction/a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961">1 CCD report</a></p></section><p><a href="https://tooloffer.kinganlogic.com/evidence/orders/#product-evidence">Explore the complete product evidence</a></p><h2>Historical checkout 863A</h2>
 <p class="intro">Could the buyer prove who supplied the report, stay within its spending limit, and verify what arrived? Follow completed purchase 863A from the signed instruction to the accepted delivery.</p>
 <p><strong>58.686300 CCD spent of 59 CCD authorized.</strong> The buyer and seller used separately signed accounts under common ownership. Testnet CCD has no monetary value. Independent customer demand remains unmeasured.</p>
 <ol>
@@ -74,6 +75,7 @@ export async function commerceInspector(request,env) {
       return getBytes(response);
     },
     live:live==='1',challenge,expiryCheck});
+  result.ordinary_hosted_completion=ordinaryCompletion;
   result.merchant_funded_report='https://tooloffer.kinganlogic.com/evidence/orders/merchant-funded/';
   result.funded_export_orders='https://tooloffer.kinganlogic.com/evidence/orders/plt/';
   const json=url.pathname.endsWith('.json');

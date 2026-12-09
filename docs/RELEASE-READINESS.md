@@ -1,6 +1,8 @@
 # Tool Offer Agent: release and judging readiness
 
-For the current confidential-computation receipt, completed Testnet purchase and ordinary paid qualification, see the [evidence guide](EVIDENCE.md#verify-a-fahce-receipt) and [production programme](PRODUCTION-PROGRAMME.md).
+On December 9, the enrolled buyer paid 1 Testnet CCD for the synthetic report through Tool Offer’s ordinary hosted checkout. Tool Offer’s treasury first paid 52 CCD for FAHCE’s evaluation. After independent verification returned CLEAR_WITH_CEILING, the report transfer finalized and the seller delivered two signed file commitments. [Verify the original order, both transfers and seller signature](https://tooloffer.kinganlogic.com/evidence/orders/ordinary/).
+
+For the current confidential-computation receipt, completed Testnet purchase and December 9 ordinary paid completion, see the [evidence guide](EVIDENCE.md#verify-a-fahce-receipt) and [production programme](PRODUCTION-PROGRAMME.md).
 
 Working review date: November 7, 2026 (UTC). The dated engineering report below is not a signed execution attestation, organizer decision or public repository announcement.
 

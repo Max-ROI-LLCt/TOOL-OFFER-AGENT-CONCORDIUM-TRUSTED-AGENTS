@@ -1,5 +1,7 @@
 # Tool Offer customer client · Concordium Testnet
 
+On December 9, the enrolled buyer paid 1 Testnet CCD for the synthetic report through Tool Offer’s ordinary hosted checkout. Tool Offer’s treasury first paid 52 CCD for FAHCE’s evaluation. After independent verification returned CLEAR_WITH_CEILING, the report transfer finalized and the seller delivered two signed file commitments. [Verify the original order, both transfers and seller signature](https://tooloffer.kinganlogic.com/evidence/orders/ordinary/).
+
 Use Node.js 24 and npm. The download contains the client source and a dependency lockfile. Extract it in a customer-controlled directory. The dry run reads the live machine manifest, registered seller and card bytes, exact report catalog and commercial history. Verification of a completed checkout runs the public evidence checks locally.
 
 ```bash

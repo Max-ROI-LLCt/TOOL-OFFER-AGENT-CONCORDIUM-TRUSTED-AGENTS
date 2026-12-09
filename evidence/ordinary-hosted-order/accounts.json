@@ -1,0 +1,62 @@
+{
+  "accounts": [
+    {
+      "network": "mainnet",
+      "index": 104920,
+      "address": "4VgCemxxqBmz5nzxPWYQUqFgKtLkecFb6Jdx4D73bBTCfiQXEc",
+      "role": "Registered seller and recipient of the November 26 Diagnose payment",
+      "ccdexplorer": "https://ccdexplorer.io/mainnet/account/104920/alias/cFb6Jdx4D73bBTCfiQXEc"
+    },
+    {
+      "network": "mainnet",
+      "index": 104964,
+      "address": "4j12sobzogPbU2eDsTxERfwf2dXvPM7tqcWj3cfJtAM53NprXf",
+      "role": "Network fee sponsor on the November 26 Diagnose payment",
+      "ccdexplorer": "https://ccdexplorer.io/mainnet/account/104964/alias/M7tqcWj3cfJtAM53NprXf"
+    },
+    {
+      "network": "mainnet",
+      "index": 104916,
+      "address": "4VsfB4VqnYLAY57EC76LpRoZLeb7X11ddJvKPkFEGd572VtGCu",
+      "role": "Buyer on the November 26 Diagnose payment",
+      "ccdexplorer": "https://ccdexplorer.io/mainnet/account/104916/alias/11ddJvKPkFEGd572VtGCu"
+    },
+    {
+      "network": "testnet",
+      "index": 19470,
+      "address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "role": "Registered seller and recipient of both December 9 transfers",
+      "ccdexplorer": "https://ccdexplorer.io/testnet/account/19470/alias/TomNBePZ25YQ2oJTqXpTY"
+    },
+    {
+      "network": "testnet",
+      "index": 19709,
+      "address": "4c7oWnX7vnmVyHUBNFotnoqvWiSsQEiJHV6iG2ArHU4knzQE3B",
+      "role": "Company sponsor of the evaluation fee on December 9",
+      "ccdexplorer": "https://ccdexplorer.io/testnet/account/19709/alias/EiJHV6iG2ArHU4knzQE3B"
+    },
+    {
+      "network": "testnet",
+      "index": 19433,
+      "address": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+      "role": "Treasury that paid for the evaluation on December 9",
+      "ccdexplorer": "https://ccdexplorer.io/testnet/account/19433/alias/ynTdQSDLkg63Mo8Pbgt6n"
+    },
+    {
+      "network": "testnet",
+      "index": 20645,
+      "address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+      "role": "Report buyer on December 9 and buyer of the two earlier export orders",
+      "ccdexplorer": "https://ccdexplorer.io/testnet/account/20645/alias/kuwtg6EFSVDxh1xeEUVDm"
+    },
+    {
+      "network": "testnet",
+      "index": 19003,
+      "address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+      "role": "Facilitator that sponsored the December 9 report fee",
+      "ccdexplorer": "https://ccdexplorer.io/testnet/account/19003"
+    }
+  ],
+  "november_mainnet_finality": "https://wallet-proxy.mainnet.concordium.software/v0/submissionStatus/98b0274318f0e71c9e722a1b650d29ca877f194d98e9741846a6ed1a68b51b72",
+  "december_testnet_finality": "completion.json"
+}

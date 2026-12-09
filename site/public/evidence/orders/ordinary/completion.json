@@ -1,0 +1,126 @@
+{
+  "schema": "tool-offer.ordinary-commercial-completion.v1",
+  "network": "concordium:testnet",
+  "order": "2386254b-927c-4d99-b8cb-73d344975b4b",
+  "execution_attempt": "68555c97-3831-416e-b45e-2c8727c26e2b",
+  "state": "DELIVERED",
+  "observed_at": "2026-12-09T13:43:32.710Z",
+  "product": "Tool Offer synthetic report",
+  "checkout": "ordinary enrolled hosted v108",
+  "payments": {
+    "evaluation": {
+      "transaction_hash": "fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9",
+      "block_height": "51882150",
+      "block_hash": "329a15546b82a159baad533b53c000924f74a2d43b12994ccdbb7787ad312573",
+      "block_time": "2026-12-09T13:42:48.361Z",
+      "payer": 19433,
+      "recipient": 19470,
+      "amount_microccd": "52000000",
+      "payer_fee_microccd": "0",
+      "fee_sponsor": 19709,
+      "sponsor_fee_microccd": "6605388",
+      "sender_address": "3bDWLBquVuSCSPMfq248YYnL8a5yxynTdQSDLkg63Mo8Pbgt6n",
+      "seller_address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "sponsor_address": "4c7oWnX7vnmVyHUBNFotnoqvWiSsQEiJHV6iG2ArHU4knzQE3B",
+      "ccdexplorer": "https://ccdexplorer.io/testnet/transaction/fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9",
+      "finality_api": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9"
+    },
+    "report": {
+      "transaction_hash": "a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961",
+      "block_height": "51882161",
+      "block_hash": "27f19b84461f8dc4f830d6bac87f316bfde68bad2377330efbfc20ad9897c684",
+      "block_time": "2026-12-09T13:43:10.361Z",
+      "payer": 20645,
+      "recipient": 19470,
+      "amount_microccd": "1000000",
+      "payer_fee_microccd": "0",
+      "fee_sponsor": 19003,
+      "sponsor_fee_microccd": "6251000",
+      "sender_address": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+      "seller_address": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+      "sponsor_address": "3U1m4EhpixbWB3d4qqNZkTzapzcWFjVobwkV1kEyLjiQFGGrS1",
+      "ccdexplorer": "https://ccdexplorer.io/testnet/transaction/a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961",
+      "finality_api": "https://wallet-proxy.testnet.concordium.com/v0/submissionStatus/a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961"
+    }
+  },
+  "invoice_sha256": "8145cf300b858e567c678cc768a678646ad711dbe75edd58556996e0293f624c",
+  "determination": {
+    "value": "CLEAR_WITH_CEILING",
+    "ceiling": "PILOT_DETERMINISTIC_HEURISTIC_ONLY_NO_MODEL_ANALYSIS",
+    "claim_count": 48,
+    "receipt_sha256": "ba6be787cbb09203ac7b5b0cf0ac6262294dc3a6b6e0ca84e3455b5411b6694f",
+    "issuer_state": "VERIFIED",
+    "verified_before_report_signature": true,
+    "verification_scope": "Enrolled commercial receipt profile and original request, Microsoft Azure Attestation signing keys, pinned policy, finalized invoice payment and order-bound decision ceiling.",
+    "policy": "https://fahce.kinganlogic.com/attestation",
+    "verification_guide": "https://tooloffer.kinganlogic.com/machine/fahce-receipts.md"
+  },
+  "delivery": {
+    "seller_account_index": 19470,
+    "verification_block": "27f19b84461f8dc4f830d6bac87f316bfde68bad2377330efbfc20ad9897c684",
+    "binding_sha256": "f3c85116d528e771c641219f4a35e6595e651bf51c8954718fb34b2cab0afa5e",
+    "signed_commitment_sha256": "db7dd65ea299b112a4abd2d61605cc4a99bfc3742c8b0f3da9084e3e5706c69a",
+    "seller_proof_sha256": "abf69ce39e2e6ca023f398f24a6205245f1ea07924d8eda04956d0a5caebe89c",
+    "full_delivery_sha256": "68f630c827f3377e0381d7fbace4b326ba39a30754e9e985c0241da4d198db10",
+    "file_sha256": {
+      "forecast-source.json": "c05da2b3c19cdd0f0f49730a6ec85ae2954b4c66c9c1995f33ef7442f3864349",
+      "report.json": "71527a56e802e9fefcf9f5610bf88faa317754035b191a8b850475c12dd41ec0"
+    },
+    "verification": "Tool Offer and FAHCE separately verified the seller signature and both original files. The enrolled buyer can recover the originals with ordinary_paid_status on the original checkout.",
+    "detached_signed_commitment": {
+      "binding": {
+        "business_order": "TESTNET_PUBLIC_CUSTOMER_2386254b-927c-4d99-b8cb-73d344975b4b",
+        "buyer": "4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm",
+        "checkout": "2386254b-927c-4d99-b8cb-73d344975b4b",
+        "evaluator_transaction": "fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9",
+        "execution_attempt_id": "68555c97-3831-416e-b45e-2c8727c26e2b",
+        "file_sha256": {
+          "forecast-source.json": "c05da2b3c19cdd0f0f49730a6ec85ae2954b4c66c9c1995f33ef7442f3864349",
+          "report.json": "71527a56e802e9fefcf9f5610bf88faa317754035b191a8b850475c12dd41ec0"
+        },
+        "predecessor_permit_sha256": "2840c0dc27f7ef757ee4bcabda6b858fa7d228dc9505ccc529213c8bb42adfe5",
+        "quote_sha256": "ec2e10d0e69d3f99f7a7af37c478c891662776878e63159202758292724da9a3",
+        "receipt_sha256": "ba6be787cbb09203ac7b5b0cf0ac6262294dc3a6b6e0ca84e3455b5411b6694f",
+        "report_transaction": "a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961",
+        "schema": "TOOL_OFFER_FINALIZED_REPORT_DELIVERY_V1",
+        "seller": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "source_sha256": "c05da2b3c19cdd0f0f49730a6ec85ae2954b4c66c9c1995f33ef7442f3864349"
+      },
+      "seller_proof": {
+        "account": "4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY",
+        "message": "{\"business_order\":\"TESTNET_PUBLIC_CUSTOMER_2386254b-927c-4d99-b8cb-73d344975b4b\",\"buyer\":\"4tH1yUk3LBir5Seif3zHF42XP5rWhkuwtg6EFSVDxh1xeEUVDm\",\"checkout\":\"2386254b-927c-4d99-b8cb-73d344975b4b\",\"evaluator_transaction\":\"fbee64fdeb82e74faece4a796d307f94046231bf3527c44272eb730a4ee418c9\",\"execution_attempt_id\":\"68555c97-3831-416e-b45e-2c8727c26e2b\",\"file_sha256\":{\"forecast-source.json\":\"c05da2b3c19cdd0f0f49730a6ec85ae2954b4c66c9c1995f33ef7442f3864349\",\"report.json\":\"71527a56e802e9fefcf9f5610bf88faa317754035b191a8b850475c12dd41ec0\"},\"predecessor_permit_sha256\":\"2840c0dc27f7ef757ee4bcabda6b858fa7d228dc9505ccc529213c8bb42adfe5\",\"quote_sha256\":\"ec2e10d0e69d3f99f7a7af37c478c891662776878e63159202758292724da9a3\",\"receipt_sha256\":\"ba6be787cbb09203ac7b5b0cf0ac6262294dc3a6b6e0ca84e3455b5411b6694f\",\"report_transaction\":\"a7dc06c13b99ec74b708992ac7c64936ed56469b84d3575bfcbcdd18d06f0961\",\"schema\":\"TOOL_OFFER_FINALIZED_REPORT_DELIVERY_V1\",\"seller\":\"4FoWbP7qANwED5SkWgiEt7UEYgGuBTomNBePZ25YQ2oJTqXpTY\",\"source_sha256\":\"c05da2b3c19cdd0f0f49730a6ec85ae2954b4c66c9c1995f33ef7442f3864349\"}",
+        "signature": {
+          "0": {
+            "0": "2adca82bfe8929cd1caa8e2063275ed35aace63c6adf9a962b8c6a44a28ddfa0d71f57e4e430a563ad45b8cefd7654b8e3b02585ac2a154e28960ecdea18f906"
+          }
+        },
+        "verified_at_block": "27f19b84461f8dc4f830d6bac87f316bfde68bad2377330efbfc20ad9897c684"
+      }
+    }
+  },
+  "prior_attempts": [
+    {
+      "ordinal": 1,
+      "end": "Invoice expired before a native reservation",
+      "charge_microccd": "0"
+    },
+    {
+      "ordinal": 2,
+      "end": "Signed candidate expired unsubmitted. Both operators checked absence and the finalized treasury nonce remained 24 after expiry.",
+      "candidate_hash": "1756d0940519064f02709a819c8558626c474af9b4951c2afad4ffaccdb37d8a",
+      "finalized_nonce_check_height": 51881431,
+      "charge_microccd": "0"
+    }
+  ],
+  "hosting_evidence": "The ordinary checkout journal and both operators recorded execution on the hosted path. Stopped-client evidence applies to separate qualification fixtures. Physical Codespace state during this purchase is unverified.",
+  "custody": {
+    "private_revision": "14f9b5c15b83c67aa9ff24e5db9c47287196ec18",
+    "reconciliation_comment_ids": [
+      7553043382,
+      7553049672,
+      7553080386,
+      7553210499
+    ],
+    "issuer_delivery_verified_at": "2026-12-09T13:49:02.242Z"
+  }
+}
